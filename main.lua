@@ -1,7 +1,7 @@
-local function myVeryLongFunctionName(a)
+local function calculatePlayerBonusScore(a)
 local b=100
-print("Player name:",a.Name)
+print("Processing player:",a.Name)
 return b
 end
 
-myVeryLongFunctionName(game.Players.LocalPlayer)
+calculatePlayerBonusScore(game.Players.LocalPlayer)
