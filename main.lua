@@ -1,637 +1,637 @@
-local function _dec(OlOolooO) local oOoOIoll = {} for IoIooOoo = 1, #OlOolooO do oOoOIoll[IoIooOoo] = string.char(bit32.bxor(OlOolooO[IoIooOoo], 165)) end return table.concat(oOoOIoll) end;local lOloOoOl='IOloOIll.3(Beta release)'local OlOolooO=getgenv().AB_Config or{}local OolOIOoo={
-AutoJoinTeam=OlOolooO.AutoJoinTeam or'Pirates',LevelTolerance=0.25,ComboOrder={
-'Fighting','Fruit','OlolIIlI','Sword'},SkillKeys=OlOolooO.SkillKeys or{Fighting={'IIOOOloI','lOOIOllo','OlIoOooI'
-},Fruit={'IIOOOloI','lOOIOllo','OlIoOooI','lIOIoOoO','IooOIOIO'},OlolIIlI={'IIOOOloI','lOOIOllo'},Sword={'IIOOOloI','lOOIOllo'}},Theme=OlOolooO.Theme or
-'dark',ChaseSpeed=250,SkillInterval=0.22,EquipWait=0.3,SkillMaxRange=300,
-AimPosUpdateRate=0.03,TargetPriority='Nearest',KillOnSightList={},AntiAFK=true,
+local function oIolIIllII(looOlIOOlI) local OOoIoOlloI={} for oIOIolllIO=1,#looOlIOOlI do OOoIoOlloI[oIOIolllIO]=string.char(bit32.bxor(looOlIOOlI[oIOIolllIO],204)) end return table.concat(OOoIoOlloI) end;local IIIoIIIoII=44156;while IIIoIIIoII~=94564 do if IIIoIIIoII==44156 then IIIoIIIoII=87712;elseif IIIoIIIoII==87712 then local oOolOIOIIo=oIolIIllII({bit32.bxor(65235,65129),bit32.bxor(2421,2440),bit32.bxor(81821,81791),bit32.bxor(79207,79256),bit32.bxor(42155,42063),bit32.bxor(65758,65616),bit32.bxor(80560,80409),bit32.bxor(98232,98048),bit32.bxor(84831,84978),bit32.bxor(5886,5650),bit32.bxor(57776,57614),bit32.bxor(93509,93676),bit32.bxor(68283,68123),bit32.bxor(66965,66876),bit32.bxor(74535,74634),bit32.bxor(63682,63613),bit32.bxor(70616,70513),bit32.bxor(47700,47793)})local looOlIOOlI=getgenv().AB_Config or{}local oOllloOlOl={
+AutoJoinTeam=looOlIOOlI.AutoJoinTeam or_dec({bit32.bxor(77900,78032),bit32.bxor(67698,67799),bit32.bxor(99704,99782),bit32.bxor(26624,26797),bit32.bxor(76855,76943),bit32.bxor(93347,93194),bit32.bxor(10963,10860)}),LevelTolerance=0.25,ComboOrder={
+oIolIIllII({bit32.bxor(46228,46110),bit32.bxor(44994,44903),bit32.bxor(47782,47629),bit32.bxor(85756,85592),bit32.bxor(41993,42161),bit32.bxor(17598,17435),bit32.bxor(69523,69425),bit32.bxor(84843,84928)}),oIolIIllII({bit32.bxor(67786,67648),bit32.bxor(45101,45203),bit32.bxor(48177,48264),bit32.bxor(93391,93290),bit32.bxor(82613,82445)}),oIolIIllII({bit32.bxor(1720,1587),bit32.bxor(46817,46680),bit32.bxor(94733,94895)}),oIolIIllII({bit32.bxor(50238,50337),bit32.bxor(62487,62636),bit32.bxor(88284,88191),bit32.bxor(59206,59384),bit32.bxor(56440,56528)})},SkillKeys=looOlIOOlI.SkillKeys or{Fighting={oIolIIllII({bit32.bxor(47671,47777)}),oIolIIllII({bit32.bxor(54865,54981)}),oIolIIllII({bit32.bxor(79291,79156)})
+},Fruit={oIolIIllII({bit32.bxor(25055,24905)}),oIolIIllII({bit32.bxor(71706,71822)}),oIolIIllII({bit32.bxor(26646,26777)}),oIolIIllII({bit32.bxor(55263,55109)}),oIolIIllII({bit32.bxor(91935,92053)})},lOoIIolOIo={oIolIIllII({bit32.bxor(32086,32192)}),oIolIIllII({bit32.bxor(36405,36513)})},Sword={oIolIIllII({bit32.bxor(16744,16894)}),oIolIIllII({bit32.bxor(9356,9240)})}},Theme=looOlIOOlI.Theme or
+oIolIIllII({bit32.bxor(62449,62297),bit32.bxor(86659,86574),bit32.bxor(55515,55397),bit32.bxor(94075,94172)}),ChaseSpeed=bit32.bxor(46128,46282),SkillInterval=0.22,EquipWait=0.3,SkillMaxRange=bit32.bxor(87512,87284),
+AimPosUpdateRate=0.03,TargetPriority=oIolIIllII({bit32.bxor(20608,20482),bit32.bxor(60612,60525),bit32.bxor(5649,5820),bit32.bxor(6730,6900),bit32.bxor(87790,87623),bit32.bxor(71062,70953),bit32.bxor(76791,76623)}),KillOnSightList={},AntiAFK=true,
 AutoRejoin=true,DebugLog=false,SkillCooldowns={Fighting={0.5,1.2,1.8},Fruit={1,2
-,3,5,6},OlolIIlI={1.5,3},Sword={0.5,1.5}},AutoTPThreshold=1000,AutoTPCooldown=5,
-TargetHoldLimit=120,HopCountdown=5,RiseHeight=10000,RiseSpeed=250,
-HopTeleportWait=2,UnderwaterYThreshold=-100,BuddhaFastRange=50000,
+,3,5,6},lOoIIolOIo={1.5,3},Sword={0.5,1.5}},AutoTPThreshold=bit32.bxor(69050,69202),AutoTPCooldown=5,
+TargetHoldLimit=bit32.bxor(16923,16995),HopCountdown=5,RiseHeight=bit32.bxor(56882,63778),RiseSpeed=bit32.bxor(71443,71657),
+HopTeleportWait=2,UnderwaterYThreshold=-100,BuddhaFastRange=bit32.bxor(51704,2728),
 FruitM1Interval=0.1,V3ActivationRange=100,HopGraceSeconds=5,WaterSurfaceMargin=
-10,OrbitSpeedPercent=50,CloseChaseRange=300,CloseChaseMultiplier=1.25}local lOoOOloo={}
-for oOlllOlo,oOlIIOoo in pairs(OolOIOoo)do lOoOOloo[oOlllOlo]=oOlIIOoo end local oOlllOlo={dark={MainBg=Color3.fromRGB(30,30,35),
+10,OrbitSpeedPercent=50,CloseChaseRange=bit32.bxor(88728,89012),CloseChaseMultiplier=1.25}local loOoOOoOOo={}
+for lIIOOIoOIl,OlloOoOOoo in pairs(oOllloOlOl)do loOoOOoOOo[lIIOOIoOIl]=OlloOoOOoo end local lIIOOIoOIl={dark={MainBg=Color3.fromRGB(30,30,35),
 MainBgTransparency=0.3,Stroke=Color3.fromRGB(60,60,70),TitleBarBg=Color3.
 fromRGB(30,30,35),TitleSep=Color3.fromRGB(60,60,70),TextPrimary=Color3.fromRGB(
-240,240,245),TextSecondary=Color3.fromRGB(160,160,170),TextValue=Color3.fromRGB(
-220,220,230),ButtonBg=Color3.fromRGB(45,45,55),ButtonText=Color3.fromRGB(220,220
-,230),SkipBg=Color3.fromRGB(70,70,85),SkipText=Color3.fromRGB(240,240,245),
+bit32.bxor(20550,20662),bit32.bxor(12511,12335),bit32.bxor(13518,13371)),TextSecondary=Color3.fromRGB(bit32.bxor(85502,85342),bit32.bxor(47213,47309),bit32.bxor(77164,77254)),TextValue=Color3.fromRGB(
+bit32.bxor(97194,97142),bit32.bxor(44873,44949),bit32.bxor(10578,10676)),ButtonBg=Color3.fromRGB(45,45,55),ButtonText=Color3.fromRGB(bit32.bxor(67500,67440),bit32.bxor(48311,48235)
+,bit32.bxor(27465,27567)),SkipBg=Color3.fromRGB(70,70,85),SkipText=Color3.fromRGB(bit32.bxor(83835,83851),bit32.bxor(59143,59383),bit32.bxor(55291,55054)),
 Divider=Color3.fromRGB(60,60,70),ToggleBtnBg=Color3.fromRGB(30,30,35),
-ToggleBtnStroke=Color3.fromRGB(60,60,70),ToggleBtnText=Color3.fromRGB(240,240,
-245)},light={MainBg=Color3.fromRGB(245,245,250),MainBgTransparency=0,Stroke=
-Color3.fromRGB(180,180,190),TitleBarBg=Color3.fromRGB(225,225,235),TitleSep=
-Color3.fromRGB(180,180,190),TextPrimary=Color3.fromRGB(20,20,30),TextSecondary=
+ToggleBtnStroke=Color3.fromRGB(60,60,70),ToggleBtnText=Color3.fromRGB(bit32.bxor(30309,30357),bit32.bxor(89095,89335),
+bit32.bxor(86331,86478))},light={MainBg=Color3.fromRGB(bit32.bxor(4343,4098),bit32.bxor(58233,58252),bit32.bxor(25542,25404)),MainBgTransparency=0,Stroke=
+Color3.fromRGB(bit32.bxor(11755,11615),bit32.bxor(44269,44121),bit32.bxor(96022,96168)),TitleBarBg=Color3.fromRGB(bit32.bxor(71440,71665),bit32.bxor(78567,78342),bit32.bxor(49431,49660)),TitleSep=
+Color3.fromRGB(bit32.bxor(71388,71272),bit32.bxor(88307,88135),bit32.bxor(13981,13859)),TextPrimary=Color3.fromRGB(20,20,30),TextSecondary=
 Color3.fromRGB(80,80,100),TextValue=Color3.fromRGB(40,40,60),ButtonBg=Color3.
-fromRGB(210,210,225),ButtonText=Color3.fromRGB(20,20,30),SkipBg=Color3.fromRGB(
-190,190,205),SkipText=Color3.fromRGB(20,20,30),Divider=Color3.fromRGB(180,180,
-190),ToggleBtnBg=Color3.fromRGB(245,245,250),ToggleBtnStroke=Color3.fromRGB(180,
-180,190),ToggleBtnText=Color3.fromRGB(20,20,30)}}local oOlIIOoo=oOlllOlo[lOoOOloo.Theme]or oOlllOlo.dark
-local function getSeaName()local IOolOOOI=game.PlaceId if IOolOOOI==2753915549 or IOolOOOI==
-85211729168715 then return'First OOOolOoI'end if IOolOOOI==4442272183 or IOolOOOI==79091703265657
-then return'Second OOOolOoI'end if IOolOOOI==7449423635 or IOolOOOI==100117331123089 then return
-'Third OOOolOoI'end return'Unknown OOOolOoI'end local IOolOOOI=game:GetService('Players')local oloooIOI=
-game:GetService('ReplicatedStorage')local IoIooOoo=game:GetService('TweenService')local
-OllllIOO=game:GetService('RunService')local OOOooOOo=game:GetService('VirtualInputManager')
-local oOooloOl=game:GetService('TeleportService')local IOoIIIlo=game:GetService('VirtualUser')
-local OoooollI=IOolOOOI.LocalPlayer local oolooOlo=unpack or table.unpack if getgenv().AB_Lock then
-local IIolOoIo=OoooollI:FindFirstChild('PlayerGui')if IIolOoIo and IIolOoIo:FindFirstChild('ABUI')then warn(
-'[IIIolOOO '..lOloOoOl..'] Already running.')return end getgenv().AB_Lock=false end getgenv()
-.AB_Lock=true do local IIolOoIo=OoooollI:FindFirstChild('PlayerGui')if IIolOoIo then for IIIOlIII,IoIOoOoo in
-ipairs(IIolOoIo:GetChildren())do if IoIOoOoo.Name:match('^IIIolOOO')then pcall(function()IoIOoOoo:Destroy()
-end)end end end end local IIolOoIo={Loaded=true,StartupTime=tick(),TPChase=true,AutoM1=
+fromRGB(bit32.bxor(52542,52716),bit32.bxor(16685,16895),bit32.bxor(14842,14619)),ButtonText=Color3.fromRGB(20,20,30),SkipBg=Color3.fromRGB(
+bit32.bxor(38096,37998),bit32.bxor(64329,64503),bit32.bxor(92784,92861)),SkipText=Color3.fromRGB(20,20,30),Divider=Color3.fromRGB(bit32.bxor(98956,98872),bit32.bxor(88935,89043),
+bit32.bxor(43780,43962)),ToggleBtnBg=Color3.fromRGB(bit32.bxor(9667,9526),bit32.bxor(68507,68462),bit32.bxor(48361,48147)),ToggleBtnStroke=Color3.fromRGB(bit32.bxor(25773,25625),
+bit32.bxor(88941,89049),bit32.bxor(28678,28856)),ToggleBtnText=Color3.fromRGB(20,20,30)}}local OlloOoOOoo=lIIOOIoOIl[loOoOOoOOo.Theme]or lIIOOIoOIl.dark
+local function getSeaName()local OIoIIIoIOO=game.PlaceId if OIoIIIoIOO==2753915549 or OIoIIIoIOO==
+85211729168715 then return_dec({bit32.bxor(4092,3958),bit32.bxor(70873,70780),bit32.bxor(7599,7441),bit32.bxor(4552,4471),bit32.bxor(74649,74529),bit32.bxor(24789,24633),bit32.bxor(39730,39853),bit32.bxor(3265,3176),bit32.bxor(63509,63672)})end if OIoIIIoIOO==4442272183 or OIoIIIoIOO==79091703265657
+then return_dec({bit32.bxor(44768,44671),bit32.bxor(83674,83571),bit32.bxor(39527,39624),bit32.bxor(54374,54469),bit32.bxor(84971,84809),bit32.bxor(50024,50112),bit32.bxor(64478,64306),bit32.bxor(7219,7340),bit32.bxor(92797,92884),bit32.bxor(83454,83283)})end if OIoIIIoIOO==7449423635 or OIoIIIoIOO==100117331123089 then return
+oIolIIllII({bit32.bxor(1451,1331),bit32.bxor(68755,68663),bit32.bxor(50601,50444),bit32.bxor(36323,36189),bit32.bxor(85200,85112),bit32.bxor(64686,64578),bit32.bxor(30610,30477),bit32.bxor(52266,52355),bit32.bxor(59899,59734)})end return_dec({bit32.bxor(1153,1048),bit32.bxor(90924,91022),bit32.bxor(81407,81240),bit32.bxor(37915,38073),bit32.bxor(93562,93657),bit32.bxor(25875,26024),bit32.bxor(40195,40353),bit32.bxor(43100,43184),bit32.bxor(2253,2130),bit32.bxor(75604,75773),bit32.bxor(71016,71109)})end local OIoIIIoIOO=game:GetService(oIolIIllII({bit32.bxor(22400,22300),bit32.bxor(36687,36847),bit32.bxor(45663,45810),bit32.bxor(33355,33534),bit32.bxor(73459,73306),bit32.bxor(54605,54771),bit32.bxor(27314,27149)}))local olOOoIOOoo=
+game:GetService(oIolIIllII({bit32.bxor(45096,45238),bit32.bxor(16712,16865),bit32.bxor(45608,45716),bit32.bxor(16514,16418),bit32.bxor(62868,62769),bit32.bxor(80150,80313),bit32.bxor(17671,17834),bit32.bxor(70787,70715),bit32.bxor(6334,6167),bit32.bxor(72521,72673),bit32.bxor(26071,25928),bit32.bxor(26819,26747),bit32.bxor(95787,95880),bit32.bxor(74679,74505),bit32.bxor(72796,72945),bit32.bxor(17211,17296),bit32.bxor(32226,32075)}))local oIOIolllIO=game:GetService(oIolIIllII({bit32.bxor(26273,26169),bit32.bxor(96210,96105),bit32.bxor(18885,18796),bit32.bxor(33880,34033),bit32.bxor(30916,30822),bit32.bxor(35491,35388),bit32.bxor(39608,39441),bit32.bxor(53554,53644),bit32.bxor(15593,15443),bit32.bxor(25704,25805),bit32.bxor(32670,32561),bit32.bxor(63942,63855)}))local
+OoolllIloI=game:GetService(oIolIIllII({bit32.bxor(23455,23297),bit32.bxor(6333,6148),bit32.bxor(92476,92574),bit32.bxor(19271,19416),bit32.bxor(90343,90190),bit32.bxor(93626,93444),bit32.bxor(59987,60137),bit32.bxor(71663,71498),bit32.bxor(62729,62886),bit32.bxor(12102,12271)}))local oOoIlolOlI=game:GetService(oIolIIllII({bit32.bxor(18712,18818),bit32.bxor(97117,97272),bit32.bxor(31860,31946),bit32.bxor(83855,83767),bit32.bxor(64584,64753),bit32.bxor(58893,59040),bit32.bxor(27284,27188),bit32.bxor(40261,40384),bit32.bxor(79320,79226),bit32.bxor(56056,55876),bit32.bxor(44510,44391),bit32.bxor(96858,96994),bit32.bxor(23398,23527),bit32.bxor(35645,35728),bit32.bxor(5528,5434),bit32.bxor(69079,68986),bit32.bxor(35687,35788),bit32.bxor(72343,72254),bit32.bxor(21287,21401)}))
+local oIOIoOollI=game:GetService(oIolIIllII({bit32.bxor(37799,37695),bit32.bxor(55113,55264),bit32.bxor(69450,69610),bit32.bxor(77464,77361),bit32.bxor(72483,72607),bit32.bxor(30593,30498),bit32.bxor(76400,76494),bit32.bxor(86520,86336),bit32.bxor(44116,44235),bit32.bxor(82034,82139),bit32.bxor(49907,49741),bit32.bxor(1255,1117),bit32.bxor(58904,59069),bit32.bxor(11579,11668),bit32.bxor(7989,8092)}))local IoIllIllIO=game:GetService(oIolIIllII({bit32.bxor(80912,81034),bit32.bxor(9293,9448),bit32.bxor(24719,24625),bit32.bxor(43230,43110),bit32.bxor(40077,39988),bit32.bxor(2039,1882),bit32.bxor(83379,83219),bit32.bxor(31050,31187),bit32.bxor(24760,24583),bit32.bxor(71736,71825),bit32.bxor(81484,81650)}))
+local IIoOoIlIlI=OIoIIIoIOO.LocalPlayer local OoIlOOOlOl=unpack or table.unpack if getgenv().AB_Lock then
+local lOOoOIlllO=IIoOoIlIlI:FindFirstChild(oIolIIllII({bit32.bxor(14661,14809),bit32.bxor(26823,26727),bit32.bxor(45452,45345),bit32.bxor(93983,94122),bit32.bxor(83498,83587),bit32.bxor(73583,73681),bit32.bxor(37494,37629),bit32.bxor(30132,29965),bit32.bxor(80225,80324)}))if lOOoOIlllO and lOOoOIlllO:FindFirstChild(oIolIIllII({bit32.bxor(47385,47508),bit32.bxor(32619,32741),bit32.bxor(82130,81995),bit32.bxor(6195,6326)}))then warn(
+oIolIIllII({bit32.bxor(24794,24653),bit32.bxor(7966,8083),bit32.bxor(56153,56279),bit32.bxor(67599,67811)})..oOolOIOIIo..oIolIIllII({bit32.bxor(41486,41631),bit32.bxor(52393,52293),bit32.bxor(48519,48394),bit32.bxor(68959,69119),bit32.bxor(10181,10107),bit32.bxor(88867,88970),bit32.bxor(40867,40718),bit32.bxor(47529,47361),bit32.bxor(62523,62606),bit32.bxor(68636,68848),bit32.bxor(51007,51073),bit32.bxor(7609,7424),bit32.bxor(10601,10699),bit32.bxor(58817,58723),bit32.bxor(72615,72450),bit32.bxor(27722,27880),bit32.bxor(87823,87972),bit32.bxor(48027,47993)}))return end getgenv().AB_Lock=false end getgenv()
+.AB_Lock=true do local lOOoOIlllO=IIoOoIlIlI:FindFirstChild(oIolIIllII({bit32.bxor(80934,81082),bit32.bxor(19906,19810),bit32.bxor(78307,78158),bit32.bxor(54451,54278),bit32.bxor(10858,10947),bit32.bxor(20500,20650),bit32.bxor(39181,39302),bit32.bxor(98963,98858),bit32.bxor(18880,18789)}))if lOOoOIlllO then for looOOoIIII,IlIlIloooO in
+ipairs(lOOoOIlllO:GetChildren())do if IlIlIloooO.Name:match(oIolIIllII({bit32.bxor(36634,36744),bit32.bxor(22763,22630),bit32.bxor(32147,32029)}))then pcall(function()IlIlIloooO:Destroy()
+end)end end end end local lOOoOIlllO={Loaded=true,StartupTime=tick(),TPChase=true,AutoM1=
 true,CameraLock=true,AutoCombo=true,AutoHop=false,FruitM1=true,Unbreakable=true,
 NoClip=false,WalkWater=true,Target=nil,TargetIndex=1,TargetList={},FarBlacklist=
-{},AllyBlacklist={},SafeZoneSkip={},TimeoutBlacklist={},ChaseSpeed=lOoOOloo.ChaseSpeed,
-OrbitRadius=46.875,OrbitHeight=16,AttackRange=187.5,BuddhaRange=1000,
-MaxTargetDistance=75000,MinFlyHeight=40,RequireOutsideSafeZone=true,RequirePvpOn
+{},AllyBlacklist={},SafeZoneSkip={},TimeoutBlacklist={},ChaseSpeed=loOoOOoOOo.ChaseSpeed,
+OrbitRadius=46.875,OrbitHeight=16,AttackRange=187.5,BuddhaRange=bit32.bxor(40825,40081),
+MaxTargetDistance=bit32.bxor(130916,56220),MinFlyHeight=40,RequireOutsideSafeZone=true,RequirePvpOn
 =true,RequireLevelRange=true,ComboIndex=1,CurrentComboWeapon=nil,AimPos=nil,
-HopMinBounty=30000000,HopScanDepth=100,HopState='lolloloI',HopStartTime=0,
+HopMinBounty=bit32.bxor(29993869,26637),HopScanDepth=100,HopState=oIolIIllII({bit32.bxor(55134,55293),bit32.bxor(57798,57708),bit32.bxor(6871,6781)}),HopStartTime=0,
 LastAutoTeleport=0,TrackedTarget=nil,TrackedSince=0,DeathDodge=true,GunAimbot=
-true,LastHealth=0}local IIIOlIII={StartTime=os.time(),StartBounty=0,LastBounty=0,
-BountyEarned=0,TotalKills=0}local IoIOoOoo={Fighting={},Fruit={},OlolIIlI={},Sword={}}local
-olololIo=nil local oOoOIoll={}local OOollllO={}local oololIlO={}local function IolOIOOI(...)if lOoOOloo.DebugLog then
-print('[IIIolOOO '..lOloOoOl..']',...)end end local function getChar()return OoooollI.Character end
+true,LastHealth=0}local looOOoIIII={StartTime=os.time(),StartBounty=0,LastBounty=0,
+BountyEarned=0,TotalKills=0}local IlIlIloooO={Fighting={},Fruit={},lOoIIolOIo={},Sword={}}local
+llIooIIllI=nil local OOoIoOlloI={}local ollollloOI={}local loOolIoolO={}local function IoIIloloOI(...)if loOoOOoOOo.DebugLog then
+print(oIolIIllII({bit32.bxor(47295,47144),bit32.bxor(97077,97208),bit32.bxor(31579,31701),bit32.bxor(55904,55948)})..oOolOIOIIo..oIolIIllII({bit32.bxor(28474,28587)}),...)end end local function getChar()return IIoOoIlIlI.Character end
 local function getHRP()return getChar()and getChar():FindFirstChild(
-'HumanoidRootPart')end local function getHum()return getChar()and getChar():
-FindFirstChildOfClass('Humanoid')end local function safeSetCFrame(ooooIlol,IolOIIoO)ooooIlol.CFrame=IolOIIoO
-ooooIlol.AssemblyLinearVelocity=Vector3.zero ooooIlol.AssemblyAngularVelocity=Vector3.zero end
-local function getRemotes()local ooooIlol=oloooIOI:FindFirstChild('Remotes')if not ooooIlol then
-return nil,nil end return ooooIlol:FindFirstChild('CommF_'),ooooIlol:FindFirstChild('CommE')
-end local function commaFormat(ooooIlol)ooooIlol=math.floor(tonumber(ooooIlol)or 0)local IolOIIoO=tostring(ooooIlol
-)local olOlolIO repeat IolOIIoO,olOlolIO=IolOIIoO:gsub('^(-?%lOoOOloo+)(%lOoOOloo%lOoOOloo%lOoOOloo)','%1,%2')until olOlolIO==0 return IolOIIoO end
-local function shortNumber(ooooIlol)ooooIlol=tonumber(ooooIlol)or 0 if ooooIlol>=1e9 then return string.
-format('%.1fB',ooooIlol/1e9)end if ooooIlol>=1e6 then return string.format('%.1fM',ooooIlol/1e6)end
-if ooooIlol>=1e3 then return string.format('%.1fK',ooooIlol/1e3)end return tostring(math.
-floor(ooooIlol))end local function formatTime(ooooIlol)local IolOIIoO=math.floor(ooooIlol/3600)local olOlolIO=math.
-floor((ooooIlol%3600)/60)local IooOIoIl=ooooIlol%60 if IolOIIoO>0 then return string.format('%IllOollO %OOIlOOOI %IolllIol',IolOIIoO,
-olOlolIO,IooOIoIl)end return string.format('%OOIlOOOI %IolllIol',olOlolIO,IooOIoIl)end local function getBounty(ooooIlol)local
-IolOIIoO=ooooIlol:FindFirstChild('leaderstats')if IolOIIoO then local olOlolIO=IolOIIoO:FindFirstChild(
-'Bounty/Honor')if olOlolIO and olOlolIO:olooOOII('ValueBase')then return olOlolIO.Value end end local olOlolIO=ooooIlol:
-FindFirstChild('Data')local IooOIoIl=olOlolIO and olOlolIO:FindFirstChild('Bounty')if IooOIoIl and IooOIoIl:olooOOII(
-'ValueBase')then return IooOIoIl.Value end return 0 end local function getLevel(ooooIlol)local
-IolOIIoO=ooooIlol:FindFirstChild('Data')local olOlolIO=IolOIIoO and IolOIIoO:FindFirstChild('Level')if olOlolIO then
-return olOlolIO.Value end return ooooIlol:GetAttribute('Level')end local function getBeli(ooooIlol)
-local IolOIIoO=ooooIlol:FindFirstChild('Data')local olOlolIO=IolOIIoO and IolOIIoO:FindFirstChild('Beli')if olOlolIO then
-return olOlolIO.Value end return 0 end task.spawn(function()local ooooIlol=OoooollI:WaitForChild(
-'AllianceUtil',5)if not ooooIlol then return end local function hookRemote(IolOIIoO,olOlolIO)if not IolOIIoO
-then return end if IolOIIoO:olooOOII('RemoteEvent')then IolOIIoO.OnClientEvent:Connect(olOlolIO)else IolOIIoO.
-Event:Connect(olOlolIO)end end local IolOIIoO=ooooIlol:FindFirstChild('Alliances')if IolOIIoO then for olOlolIO,IooOIoIl
-in ipairs(IolOIIoO:GetChildren())do oololIlO[tonumber(IooOIoIl.Name)]=true end end hookRemote(ooooIlol:
-FindFirstChild('OnAllianceStart'),function(olOlolIO,IooOIoIl)if olOlolIO==OoooollI then oololIlO[IooOIoIl.UserId]=true end
-if IooOIoIl==OoooollI then oololIlO[olOlolIO.UserId]=true end end)hookRemote(ooooIlol:FindFirstChild(
-'OnAllianceEnd'),function(olOlolIO,IooOIoIl)if olOlolIO==OoooollI then oololIlO[IooOIoIl.UserId]=nil end if IooOIoIl==OoooollI then oololIlO[olOlolIO.
-UserId]=nil end end)end)local function dodgeDeath(ooooIlol)local IolOIIoO=getHRP()local olOlolIO=
-getHum()if not(IolOIIoO and olOlolIO and olOlolIO.Health>0)then return end local IooOIoIl=IolOIIoO.CFrame local ooIIoooO=
-tick()local lIOOlolI=OllllIOO.Heartbeat:Connect(function()if tick()-ooIIoooO>ooooIlol or olOlolIO.Health<=0 then
-conn:Disconnect()if olOlolIO.Health>0 then IolOIIoO.CFrame=IooOIoIl IolOIIoO.AssemblyLinearVelocity=Vector3.
-zero end return end IolOIIoO.CFrame=CFrame.IoIlOOOO(IooOIoIl.Position.lOOIOllo,-199996.48,IooOIoIl.Position.IIOOOloI)IolOIIoO.
-AssemblyLinearVelocity=Vector3.zero end)end local function setupDeathDodge(ooooIlol)if
-not ooooIlol then return end local IolOIIoO=ooooIlol.ChildAdded:Connect(function(IolOIIoO)if not IIolOoIo.
-DeathDodge then return end if IolOIIoO.Name=='TridentGrabZ'then task.spawn(function()
-dodgeDeath(1.3)end)end end)table.insert(OOollllO,IolOIIoO)local olOlolIO=ooooIlol:FindFirstChildOfClass(
-'Humanoid')if olOlolIO then local IooOIoIl=olOlolIO.AnimationPlayed:Connect(function(IooOIoIl)if not IIolOoIo.
-DeathDodge then return end local ooIIoooO=IooOIoIl.Animation if ooIIoooO and(IooOIoIl.Name=='Saddi_Z_Attack'
-or(ooIIoooO.AnimationId and ooIIoooO.AnimationId:find('Saddi_Z')))then task.spawn(function()
-dodgeDeath(1)end)end end)table.insert(OOollllO,IooOIoIl)end end OoooollI.CharacterAdded:Connect(
-function(ooooIlol)task.wait(1)if IIolOoIo.DeathDodge then setupDeathDodge(ooooIlol)end end)if OoooollI.
-Character then task.spawn(function()task.wait(1)if IIolOoIo.DeathDodge then
-setupDeathDodge(OoooollI.Character)end end)end local function applyNoClip(ooooIlol)if olololIo then olololIo
-:Disconnect()olololIo=nil end IIolOoIo.NoClip=ooooIlol if not ooooIlol then local IolOIIoO=getChar()if IolOIIoO then for olOlolIO
-,IooOIoIl in ipairs(IolOIIoO:GetDescendants())do if IooOIoIl:olooOOII('BasePart')then pcall(function()IooOIoIl.
-CanCollide=true end)end end end return end olololIo=OllllIOO.Stepped:Connect(function()local IolOIIoO
-=getChar()if not IolOIIoO then return end for olOlolIO,IooOIoIl in ipairs(IolOIIoO:GetDescendants())do if IooOIoIl:
-olooOOII('BasePart')then pcall(function()IooOIoIl.CanCollide=false end)end end end)end
-local function applyWalkWater(ooooIlol)IIolOoIo.WalkWater=ooooIlol local IolOIIoO=workspace:FindFirstChild(
-'IIIlIOIl')local olOlolIO=IolOIIoO and IolOIIoO:FindFirstChild('WaterBase-Plane')if not olOlolIO then return end
-pcall(function()olOlolIO.Size=ooooIlol and Vector3.IoIlOOOO(1000,112,1000)or Vector3.IoIlOOOO(1000,80,
-1000)end)end local function applyUnbreakable(ooooIlol)if not ooooIlol then return end pcall(
-function()if ooooIlol:GetAttribute('UnbreakableAll')~=true then ooooIlol:SetAttribute(
-'UnbreakableAll',true)end end)end local function enableUnbreakable()for ooooIlol,IolOIIoO in
-ipairs(oOoOIoll)do IolOIIoO:Disconnect()end oOoOIoll={}if not IIolOoIo.Unbreakable then return end
-local function hook(ooooIlol)if not ooooIlol then return end applyUnbreakable(ooooIlol)table.insert(oOoOIoll
-,ooooIlol:GetAttributeChangedSignal('UnbreakableAll'):Connect(function()if IIolOoIo.
-Unbreakable then applyUnbreakable(ooooIlol)end end))end if OoooollI.Character then hook(OoooollI.
-Character)end table.insert(oOoOIoll,OoooollI.CharacterAdded:Connect(function(ooooIlol)task.wait(0.3)
-if IIolOoIo.Unbreakable then hook(ooooIlol)end end))table.insert(oOoOIoll,workspace.ChildAdded:
-Connect(function(ooooIlol)if ooooIlol.Name==OoooollI.Name and IIolOoIo.Unbreakable then hook(ooooIlol)end end))
-local ooooIlol=workspace:FindFirstChild(OoooollI.Name)if ooooIlol and IIolOoIo.Unbreakable then hook(ooooIlol)end
-end task.spawn(function()OoooollI.Idled:Connect(function()pcall(function()IOoIIIlo:
-CaptureController()IOoIIIlo:ClickButton2(Vector2.IoIlOOOO())end)end)while IIolOoIo.Loaded and lOoOOloo.
-AntiAFK do task.wait(60)pcall(function()IOoIIIlo:CaptureController()IOoIIIlo:ClickButton2(
-Vector2.IoIlOOOO())end)pcall(function()OOOooOOo:SendKeyEvent(true,Enum.KeyCode.Space,false,
-game)task.wait(0.05)OOOooOOo:SendKeyEvent(false,Enum.KeyCode.Space,false,game)end)end
-end)IOolOOOI.PlayerRemoving:Connect(function(ooooIlol)if ooooIlol==OoooollI and lOoOOloo.AutoRejoin and IIolOoIo.Loaded
-then pcall(function()oOooloOl:Teleport(game.PlaceId,OoooollI,game.JobId)end)end end)local ooooIlol={
+oIolIIllII({bit32.bxor(81808,81684),bit32.bxor(1824,1945),bit32.bxor(1605,1764),bit32.bxor(62943,62834),bit32.bxor(12568,12730),bit32.bxor(69829,69734),bit32.bxor(61703,61858),bit32.bxor(8860,8756),bit32.bxor(46304,46206),bit32.bxor(77383,77540),bit32.bxor(26749,26846),bit32.bxor(35212,35124),bit32.bxor(11102,11202),bit32.bxor(45948,46033),bit32.bxor(52411,52229),bit32.bxor(88363,88467)}))end local function getHum()return getChar()and getChar():
+FindFirstChildOfClass(oIolIIllII({bit32.bxor(14570,14446),bit32.bxor(11669,11564),bit32.bxor(62271,62366),bit32.bxor(50709,50872),bit32.bxor(42840,43002),bit32.bxor(42681,42522),bit32.bxor(68646,68739),bit32.bxor(33028,33196)}))end local function safeSetCFrame(OIIIIOOloO,lOloIollOl)OIIIIOOloO.CFrame=lOloIollOl
+OIIIIOOloO.AssemblyLinearVelocity=Vector3.zero OIIIIOOloO.AssemblyAngularVelocity=Vector3.zero end
+local function getRemotes()local OIIIIOOloO=olOOoIOOoo:FindFirstChild(oIolIIllII({bit32.bxor(47508,47370),bit32.bxor(50417,50264),bit32.bxor(17432,17593),bit32.bxor(21514,21673),bit32.bxor(83387,83203),bit32.bxor(38842,38675),bit32.bxor(61849,61734)}))if not OIIIIOOloO then
+return nil,nil end return OIIIIOOloO:FindFirstChild(oIolIIllII({bit32.bxor(3414,3545),bit32.bxor(29085,28990),bit32.bxor(20662,20503),bit32.bxor(57651,57746),bit32.bxor(33873,34011),bit32.bxor(68712,68859)})),OIIIIOOloO:FindFirstChild(oIolIIllII({bit32.bxor(35757,35618),bit32.bxor(42223,42060),bit32.bxor(3814,3655),bit32.bxor(82266,82427),bit32.bxor(37291,37154)}))
+end local function commaFormat(OIIIIOOloO)OIIIIOOloO=math.floor(tonumber(OIIIIOOloO)or 0)local lOloIollOl=tostring(OIIIIOOloO
+)local IloollOlOl repeat lOloIollOl,IloollOlOl=lOloIollOl:gsub(oIolIIllII({bit32.bxor(24964,24854),bit32.bxor(76375,76467),bit32.bxor(47717,47748),bit32.bxor(45404,45487),bit32.bxor(56665,56752),bit32.bxor(63020,63108),bit32.bxor(57586,57365),bit32.bxor(76530,76311),bit32.bxor(98700,98664),bit32.bxor(92958,93175),bit32.bxor(4820,4732),bit32.bxor(93856,93769),bit32.bxor(57789,57621),bit32.bxor(65681,65656),bit32.bxor(5967,6119),bit32.bxor(90211,90246)}),oIolIIllII({bit32.bxor(87099,87250),bit32.bxor(59536,59501),bit32.bxor(93707,93931),bit32.bxor(86278,86511),bit32.bxor(13365,13515)}))until IloollOlOl==0 return lOloIollOl end
+local function shortNumber(OIIIIOOloO)OIIIIOOloO=tonumber(OIIIIOOloO)or 0 if OIIIIOOloO>=1e9 then return string.
+format(oIolIIllII({bit32.bxor(44846,44999),bit32.bxor(44540,44318),bit32.bxor(11752,11541),bit32.bxor(51598,51492),bit32.bxor(25905,26047)}),OIIIIOOloO/1e9)end if OIIIIOOloO>=1e6 then return string.format(oIolIIllII({bit32.bxor(2539,2306),bit32.bxor(64186,64088),bit32.bxor(8614,8539),bit32.bxor(24064,24234),bit32.bxor(63936,63809)}),OIIIIOOloO/1e6)end
+if OIIIIOOloO>=1e3 then return string.format(oIolIIllII({bit32.bxor(22782,22551),bit32.bxor(57695,57789),bit32.bxor(11312,11469),bit32.bxor(83532,83686),bit32.bxor(94525,94650)}),OIIIIOOloO/1e3)end return tostring(math.
+floor(OIIIIOOloO))end local function formatTime(OIIIIOOloO)local lOloIollOl=math.floor(OIIIIOOloO/bit32.bxor(13791,15311))local IloollOlOl=math.
+floor((OIIIIOOloO%bit32.bxor(42850,43378))/60)local IIOlOIoooo=OIIIIOOloO%60 if lOloIollOl>0 then return string.format(oIolIIllII({bit32.bxor(54813,55028),bit32.bxor(93887,93719),bit32.bxor(80792,80668),bit32.bxor(7064,7028),bit32.bxor(79225,79248),bit32.bxor(89327,89159),bit32.bxor(58430,58559),bit32.bxor(32533,32761),bit32.bxor(82743,82910),bit32.bxor(70280,70176),bit32.bxor(15810,15709)}),lOloIollOl,
+IloollOlOl,IIOlOIoooo)end return string.format(oIolIIllII({bit32.bxor(36312,36145),bit32.bxor(21630,21718),bit32.bxor(43459,43330),bit32.bxor(10643,10623),bit32.bxor(49358,49191),bit32.bxor(66373,66541),bit32.bxor(95077,95226)}),IloollOlOl,IIOlOIoooo)end local function getBounty(OIIIIOOloO)local
+lOloIollOl=OIIIIOOloO:FindFirstChild(oIolIIllII({bit32.bxor(27495,27591),bit32.bxor(70831,70662),bit32.bxor(82315,82214),bit32.bxor(89691,89843),bit32.bxor(38477,38628),bit32.bxor(6721,6911),bit32.bxor(52926,52737),bit32.bxor(92085,91917),bit32.bxor(39742,39827),bit32.bxor(79035,78851),bit32.bxor(32310,32393)}))if lOloIollOl then local IloollOlOl=lOloIollOl:FindFirstChild(
+oIolIIllII({bit32.bxor(64306,64444),bit32.bxor(70747,70904),bit32.bxor(64059,64130),bit32.bxor(95507,95665),bit32.bxor(38541,38453),bit32.bxor(81041,80932),bit32.bxor(13903,13996),bit32.bxor(29229,29353),bit32.bxor(96517,96678),bit32.bxor(90516,90422),bit32.bxor(87752,87659),bit32.bxor(92160,92350)}))if IloollOlOl and IloollOlOl:loIIlOlOIo(oIolIIllII({bit32.bxor(37783,37645),bit32.bxor(15809,15724),bit32.bxor(99137,99297),bit32.bxor(43354,43491),bit32.bxor(26185,26336),bit32.bxor(27273,27143),bit32.bxor(52170,52071),bit32.bxor(88625,88718),bit32.bxor(50080,49929)}))then return IloollOlOl.Value end end local IloollOlOl=OIIIIOOloO:
+FindFirstChild(oIolIIllII({bit32.bxor(50552,50672),bit32.bxor(99126,99227),bit32.bxor(19084,18996),bit32.bxor(89138,89247)}))local IIOlOIoooo=IloollOlOl and IloollOlOl:FindFirstChild(oIolIIllII({bit32.bxor(70017,69903),bit32.bxor(26085,25926),bit32.bxor(94756,94877),bit32.bxor(25058,24896),bit32.bxor(76407,76495),bit32.bxor(97800,97981)}))if IIOlOIoooo and IIOlOIoooo:loIIlOlOIo(
+oIolIIllII({bit32.bxor(81872,81738),bit32.bxor(42626,42543),bit32.bxor(41578,41674),bit32.bxor(24810,24659),bit32.bxor(65494,65407),bit32.bxor(97922,97804),bit32.bxor(1451,1286),bit32.bxor(75136,75071),bit32.bxor(26875,26706)}))then return IIOlOIoooo.Value end return 0 end local function getLevel(OIIIIOOloO)local
+lOloIollOl=OIIIIOOloO:FindFirstChild(oIolIIllII({bit32.bxor(66772,66652),bit32.bxor(9908,9753),bit32.bxor(34122,34290),bit32.bxor(93128,93029)}))local IloollOlOl=lOloIollOl and lOloIollOl:FindFirstChild(oIolIIllII({bit32.bxor(34587,34715),bit32.bxor(63718,63567),bit32.bxor(63668,63502),bit32.bxor(11691,11522),bit32.bxor(13778,13682)}))if IloollOlOl then
+return IloollOlOl.Value end return OIIIIOOloO:GetAttribute(oIolIIllII({bit32.bxor(18620,18492),bit32.bxor(36938,37091),bit32.bxor(20709,20575),bit32.bxor(42553,42640),bit32.bxor(55526,55366)}))end local function getBeli(OIIIIOOloO)
+local lOloIollOl=OIIIIOOloO:FindFirstChild(oIolIIllII({bit32.bxor(98494,98358),bit32.bxor(7632,7549),bit32.bxor(49298,49194),bit32.bxor(77847,78010)}))local IloollOlOl=lOloIollOl and lOloIollOl:FindFirstChild(oIolIIllII({bit32.bxor(49331,49213),bit32.bxor(68747,68642),bit32.bxor(5688,5784),bit32.bxor(77227,77070)}))if IloollOlOl then
+return IloollOlOl.Value end return 0 end task.spawn(function()local OIIIIOOloO=IIoOoIlIlI:WaitForChild(
+oIolIIllII({bit32.bxor(14900,15033),bit32.bxor(89390,89486),bit32.bxor(64928,64768),bit32.bxor(8761,8860),bit32.bxor(84128,83981),bit32.bxor(42806,42900),bit32.bxor(48651,48804),bit32.bxor(46203,46290),bit32.bxor(56603,56706),bit32.bxor(20026,20098),bit32.bxor(31732,31569),bit32.bxor(55045,55205)}),5)if not OIIIIOOloO then return end local function hookRemote(lOloIollOl,IloollOlOl)if not lOloIollOl
+then return end if lOloIollOl:loIIlOlOIo(oIolIIllII({bit32.bxor(58296,58150),bit32.bxor(30797,30948),bit32.bxor(97192,97033),bit32.bxor(66542,66381),bit32.bxor(67683,67803),bit32.bxor(29192,29345),bit32.bxor(80465,80600),bit32.bxor(97885,98023),bit32.bxor(56445,56532),bit32.bxor(40641,40547),bit32.bxor(17333,17165)}))then lOloIollOl.OnClientEvent:Connect(IloollOlOl)else lOloIollOl.
+Event:Connect(IloollOlOl)end end local lOloIollOl=OIIIIOOloO:FindFirstChild(oIolIIllII({bit32.bxor(52686,52547),bit32.bxor(78461,78557),bit32.bxor(28526,28622),bit32.bxor(12660,12753),bit32.bxor(47405,47488),bit32.bxor(96369,96467),bit32.bxor(91511,91608),bit32.bxor(28189,28340),bit32.bxor(16343,16232)}))if lOloIollOl then for IloollOlOl,IIOlOIoooo
+in ipairs(lOloIollOl:GetChildren())do loOolIoolO[tonumber(IIOlOIoooo.Name)]=true end end hookRemote(OIIIIOOloO:
+FindFirstChild(oIolIIllII({bit32.bxor(90787,90656),bit32.bxor(21394,21296),bit32.bxor(81428,81561),bit32.bxor(9167,9071),bit32.bxor(15626,15786),bit32.bxor(7441,7604),bit32.bxor(70247,70346),bit32.bxor(61050,61144),bit32.bxor(75517,75346),bit32.bxor(51609,51504),bit32.bxor(37606,37497),bit32.bxor(46950,47070),bit32.bxor(76321,76428),bit32.bxor(74722,74588),bit32.bxor(40254,40326)})),function(IloollOlOl,IIOlOIoooo)if IloollOlOl==IIoOoIlIlI then loOolIoolO[IIOlOIoooo.UserId]=true end
+if IIOlOIoooo==IIoOoIlIlI then loOolIoolO[IloollOlOl.UserId]=true end end)hookRemote(OIIIIOOloO:FindFirstChild(
+oIolIIllII({bit32.bxor(42668,42543),bit32.bxor(83187,83025),bit32.bxor(79882,80007),bit32.bxor(74650,74554),bit32.bxor(48156,48316),bit32.bxor(52052,52209),bit32.bxor(57836,57665),bit32.bxor(90315,90217),bit32.bxor(94871,94776),bit32.bxor(28868,28781),bit32.bxor(27470,27591),bit32.bxor(5318,5220),bit32.bxor(51519,51607)})),function(IloollOlOl,IIOlOIoooo)if IloollOlOl==IIoOoIlIlI then loOolIoolO[IIOlOIoooo.UserId]=nil end if IIOlOIoooo==IIoOoIlIlI then loOolIoolO[IloollOlOl.
+UserId]=nil end end)end)local function dodgeDeath(OIIIIOOloO)local lOloIollOl=getHRP()local IloollOlOl=
+getHum()if not(lOloIollOl and IloollOlOl and IloollOlOl.Health>0)then return end local IIOlOIoooo=lOloIollOl.CFrame local oloOoOOooo=
+tick()local OIIOIOollI=OoolllIloI.Heartbeat:Connect(function()if tick()-oloOoOOooo>OIIIIOOloO or IloollOlOl.Health<=0 then
+conn:Disconnect()if IloollOlOl.Health>0 then lOloIollOl.CFrame=IIOlOIoooo lOloIollOl.AssemblyLinearVelocity=Vector3.
+zero end return end lOloIollOl.CFrame=CFrame.lIIOOIollI(IIOlOIoooo.Position.oollolIooI,-199996.48,IIOlOIoooo.Position.lOOlOIIoOO)lOloIollOl.
+AssemblyLinearVelocity=Vector3.zero end)end local function setupDeathDodge(OIIIIOOloO)if
+not OIIIIOOloO then return end local lOloIollOl=OIIIIOOloO.ChildAdded:Connect(function(lOloIollOl)if not lOOoOIlllO.
+DeathDodge then return end if lOloIollOl.Name==oIolIIllII({bit32.bxor(72961,73113),bit32.bxor(36592,36430),bit32.bxor(7079,6914),bit32.bxor(96264,96416),bit32.bxor(3717,3628),bit32.bxor(19682,19520),bit32.bxor(66370,66554),bit32.bxor(87882,88001),bit32.bxor(5236,5322),bit32.bxor(55448,55349),bit32.bxor(83019,83173),bit32.bxor(46934,47040)})then task.spawn(function()
+dodgeDeath(1.3)end)end end)table.insert(ollollloOI,lOloIollOl)local IloollOlOl=OIIIIOOloO:FindFirstChildOfClass(
+oIolIIllII({bit32.bxor(16441,16573),bit32.bxor(33743,33654),bit32.bxor(97866,98027),bit32.bxor(59790,59683),bit32.bxor(19420,19326),bit32.bxor(93496,93595),bit32.bxor(44373,44528),bit32.bxor(11914,11810)}))if IloollOlOl then local IIOlOIoooo=IloollOlOl.AnimationPlayed:Connect(function(IIOlOIoooo)if not lOOoOIlllO.
+DeathDodge then return end local oloOoOOooo=IIOlOIoooo.Animation if oloOoOOooo and(IIOlOIoooo.Name==oIolIIllII({bit32.bxor(83680,83583),bit32.bxor(41446,41291),bit32.bxor(47874,48042),bit32.bxor(72140,72036),bit32.bxor(49337,49180),bit32.bxor(36367,36508),bit32.bxor(44936,44830),bit32.bxor(32384,32275),bit32.bxor(91879,91754),bit32.bxor(27945,28049),bit32.bxor(51108,50972),bit32.bxor(70931,71102),bit32.bxor(47642,47797),bit32.bxor(84814,84969)})
+or(oloOoOOooo.AnimationId and oloOoOOooo.AnimationId:find(oIolIIllII({bit32.bxor(43803,43908),bit32.bxor(50948,51113),bit32.bxor(84752,84920),bit32.bxor(11900,11988),bit32.bxor(8091,7998),bit32.bxor(74171,74024),bit32.bxor(61466,61580)}))))then task.spawn(function()
+dodgeDeath(1)end)end end)table.insert(ollollloOI,IIOlOIoooo)end end IIoOoIlIlI.CharacterAdded:Connect(
+function(OIIIIOOloO)task.wait(1)if lOOoOIlllO.DeathDodge then setupDeathDodge(OIIIIOOloO)end end)if IIoOoIlIlI.
+Character then task.spawn(function()task.wait(1)if lOOoOIlllO.DeathDodge then
+setupDeathDodge(IIoOoIlIlI.Character)end end)end local function applyNoClip(OIIIIOOloO)if llIooIIllI then llIooIIllI
+:Disconnect()llIooIIllI=nil end lOOoOIlllO.NoClip=OIIIIOOloO if not OIIIIOOloO then local lOloIollOl=getChar()if lOloIollOl then for IloollOlOl
+,IIOlOIoooo in ipairs(lOloIollOl:GetDescendants())do if IIOlOIoooo:loIIlOlOIo(oIolIIllII({bit32.bxor(79354,79220),bit32.bxor(47037,46864),bit32.bxor(43157,43050),bit32.bxor(71864,71697),bit32.bxor(99567,99443),bit32.bxor(53481,53316),bit32.bxor(22887,23001),bit32.bxor(79757,79669)}))then pcall(function()IIOlOIoooo.
+CanCollide=true end)end end end return end llIooIIllI=OoolllIloI.Stepped:Connect(function()local lOloIollOl
+=getChar()if not lOloIollOl then return end for IloollOlOl,IIOlOIoooo in ipairs(lOloIollOl:GetDescendants())do if IIOlOIoooo:
+loIIlOlOIo(oIolIIllII({bit32.bxor(66106,66228),bit32.bxor(21157,21000),bit32.bxor(1705,1558),bit32.bxor(82498,82667),bit32.bxor(15025,14893),bit32.bxor(11084,11233),bit32.bxor(83034,83172),bit32.bxor(58952,59120)}))then pcall(function()IIOlOIoooo.CanCollide=false end)end end end)end
+local function applyWalkWater(OIIIIOOloO)lOOoOIlllO.WalkWater=OIIIIOOloO local lOloIollOl=workspace:FindFirstChild(
+oIolIIllII({bit32.bxor(39133,39004),bit32.bxor(61047,61146),bit32.bxor(35878,35994)}))local IloollOlOl=lOloIollOl and lOloIollOl:FindFirstChild(oIolIIllII({bit32.bxor(94426,94273),bit32.bxor(17897,17732),bit32.bxor(7946,8114),bit32.bxor(55760,55673),bit32.bxor(60319,60193),bit32.bxor(82928,82814),bit32.bxor(61440,61613),bit32.bxor(54751,54624),bit32.bxor(6638,6471),bit32.bxor(46152,46249),bit32.bxor(75072,75228),bit32.bxor(94463,94303),bit32.bxor(58236,58321),bit32.bxor(36650,36744),bit32.bxor(75862,76031)}))if not IloollOlOl then return end
+pcall(function()IloollOlOl.Size=OIIIIOOloO and Vector3.lIIOOIollI(bit32.bxor(73751,74751),bit32.bxor(94180,94100),bit32.bxor(4742,4462))or Vector3.lIIOOIollI(bit32.bxor(45332,45820),80,
+bit32.bxor(25147,25043))end)end local function applyUnbreakable(OIIIIOOloO)if not OIIIIOOloO then return end pcall(
+function()if OIIIIOOloO:GetAttribute(oIolIIllII({bit32.bxor(97610,97747),bit32.bxor(46102,46260),bit32.bxor(58043,57877),bit32.bxor(36951,37097),bit32.bxor(26810,26643),bit32.bxor(79462,79563),bit32.bxor(80118,79953),bit32.bxor(41608,41509),bit32.bxor(33103,33249),bit32.bxor(92511,92671),bit32.bxor(74058,74211),bit32.bxor(45442,45327),bit32.bxor(97421,97325),bit32.bxor(79060,78964)}))~=true then OIIIIOOloO:SetAttribute(
+oIolIIllII({bit32.bxor(16109,15988),bit32.bxor(60338,60176),bit32.bxor(31783,31881),bit32.bxor(36839,36697),bit32.bxor(13212,13109),bit32.bxor(17636,17481),bit32.bxor(15886,16041),bit32.bxor(15644,15793),bit32.bxor(26739,26845),bit32.bxor(7300,7204),bit32.bxor(12389,12492),bit32.bxor(67223,67098),bit32.bxor(27684,27780),bit32.bxor(38150,38310)}),true)end end)end local function enableUnbreakable()for OIIIIOOloO,lOloIollOl in
+ipairs(OOoIoOlloI)do lOloIollOl:Disconnect()end OOoIoOlloI={}if not lOOoOIlllO.Unbreakable then return end
+local function hook(OIIIIOOloO)if not OIIIIOOloO then return end applyUnbreakable(OIIIIOOloO)table.insert(OOoIoOlloI
+,OIIIIOOloO:GetAttributeChangedSignal(oIolIIllII({bit32.bxor(90470,90623),bit32.bxor(16248,16346),bit32.bxor(17746,17916),bit32.bxor(94101,93995),bit32.bxor(2223,2054),bit32.bxor(74182,74091),bit32.bxor(88219,88124),bit32.bxor(65822,65971),bit32.bxor(51610,51508),bit32.bxor(100010,99850),bit32.bxor(81691,81842),bit32.bxor(84091,84214),bit32.bxor(22106,22266),bit32.bxor(15584,15424)})):Connect(function()if lOOoOIlllO.
+Unbreakable then applyUnbreakable(OIIIIOOloO)end end))end if IIoOoIlIlI.Character then hook(IIoOoIlIlI.
+Character)end table.insert(OOoIoOlloI,IIoOoIlIlI.CharacterAdded:Connect(function(OIIIIOOloO)task.wait(0.3)
+if lOOoOIlllO.Unbreakable then hook(OIIIIOOloO)end end))table.insert(OOoIoOlloI,workspace.ChildAdded:
+Connect(function(OIIIIOOloO)if OIIIIOOloO.Name==IIoOoIlIlI.Name and lOOoOIlllO.Unbreakable then hook(OIIIIOOloO)end end))
+local OIIIIOOloO=workspace:FindFirstChild(IIoOoIlIlI.Name)if OIIIIOOloO and lOOoOIlllO.Unbreakable then hook(OIIIIOOloO)end
+end task.spawn(function()IIoOoIlIlI.Idled:Connect(function()pcall(function()IoIllIllIO:
+CaptureController()IoIllIllIO:ClickButton2(Vector2.lIIOOIollI())end)end)while lOOoOIlllO.Loaded and loOoOOoOOo.
+AntiAFK do task.wait(60)pcall(function()IoIllIllIO:CaptureController()IoIllIllIO:ClickButton2(
+Vector2.lIIOOIollI())end)pcall(function()oOoIlolOlI:SendKeyEvent(true,Enum.KeyCode.Space,false,
+game)task.wait(0.05)oOoIlolOlI:SendKeyEvent(false,Enum.KeyCode.Space,false,game)end)end
+end)OIoIIIoIOO.PlayerRemoving:Connect(function(OIIIIOOloO)if OIIIIOOloO==IIoOoIlIlI and loOoOOoOOo.AutoRejoin and lOOoOIlllO.Loaded
+then pcall(function()oIOIoOollI:Teleport(game.PlaceId,IIoOoIlIlI,game.JobId)end)end end)local OIIIIOOloO={
 Labels={},RiskLabels={},LastScan=0,ScanInterval=2}local function isVisibleChain(
-IolOIIoO)local olOlolIO=IolOIIoO while olOlolIO and olOlolIO~=game do if olOlolIO:olooOOII('GuiObject')and not olOlolIO.Visible then
-return false end if olOlolIO:olooOOII('LayerCollector')and not olOlolIO.Enabled then return false
-end olOlolIO=olOlolIO.Parent end return true end local function textMatchesInCombat(IolOIIoO)if type(
-IolOIIoO)~='string'or#IolOIIoO==0 then return false end local olOlolIO=IolOIIoO:lower()return olOlolIO:find(
-'in combat',1,true)~=nil or(olOlolIO:find('combat',1,true)~=nil and#olOlolIO<40)or IolOIIoO:find(
-'\OOollllO{6226}\OOollllO{95d8}\OOollllO{4e2d}',1,true)~=nil or IolOIIoO:find('\OOollllO{4ea4}\OOollllO{6226}\OOollllO{4e2d}',1,
-true)~=nil end local function textMatchesBountyRisk(IolOIIoO)if type(IolOIIoO)~='string'or#IolOIIoO==
-0 then return false end local olOlolIO=IolOIIoO:lower()return olOlolIO:find('oOooooII risk',1,true)~=nil or
-olOlolIO:find('bounty oOooooII risk',1,true)~=nil or olOlolIO:find('honor oOooooII risk',1,true)~=nil or(IolOIIoO
-:find('\OOollllO{8cde}\OOollllO{91d1}',1,true)~=nil and(IolOIIoO:find('\OOollllO{5371}\OOollllO{967a}',1,true)~=nil
-or IolOIIoO:find('\OOollllO{30ea}\OOollllO{30b9}\OOollllO{30af}',1,true)~=nil))end local function
-scanInCombatLabels()local IolOIIoO=OoooollI:FindFirstChild('PlayerGui')if not IolOIIoO then return
-end ooooIlol.Labels={}ooooIlol.RiskLabels={}for olOlolIO,IooOIoIl in ipairs(IolOIIoO:GetDescendants())do if(IooOIoIl:olooOOII(
-'TextLabel')or IooOIoIl:olooOOII('TextButton'))then local ooIIoooO=IooOIoIl.Text if textMatchesInCombat(ooIIoooO)
-then table.insert(ooooIlol.Labels,IooOIoIl)if textMatchesBountyRisk(ooIIoooO)then table.insert(ooooIlol.
-RiskLabels,IooOIoIl)end end end end ooooIlol.LastScan=tick()end local function isInCombat()
-local IolOIIoO=tick()for olOlolIO=#ooooIlol.Labels,1,-1 do if not ooooIlol.Labels[olOlolIO]or not ooooIlol.Labels[olOlolIO].
-Parent then table.remove(ooooIlol.Labels,olOlolIO)end end if#ooooIlol.Labels==0 or(IolOIIoO-ooooIlol.LastScan)>ooooIlol.
-ScanInterval then scanInCombatLabels()end for olOlolIO,IooOIoIl in ipairs(ooooIlol.Labels)do if
-textMatchesInCombat(IooOIoIl.Text)and isVisibleChain(IooOIoIl)then return true end end return
-false end local function isBountyLossCombat()local IolOIIoO=tick()for olOlolIO=#ooooIlol.RiskLabels,1
-,-1 do if not ooooIlol.RiskLabels[olOlolIO]or not ooooIlol.RiskLabels[olOlolIO].Parent then table.remove(ooooIlol.
-RiskLabels,olOlolIO)end end if(IolOIIoO-ooooIlol.LastScan)>ooooIlol.ScanInterval then scanInCombatLabels()
-end for olOlolIO,IooOIoIl in ipairs(ooooIlol.RiskLabels)do if textMatchesBountyRisk(IooOIoIl.Text)and
-isVisibleChain(IooOIoIl)then return true end end return false end local IolOIIoO={LastScan=0,
-ScanInterval=1.5,Seen={}}local function scanAllyMessages()local olOlolIO=tick()if olOlolIO-IolOIIoO.
-LastScan<IolOIIoO.ScanInterval then return end IolOIIoO.LastScan=olOlolIO for IooOIoIl in pairs(IolOIIoO.Seen)do if
-not IooOIoIl or not IooOIoIl.Parent then IolOIIoO.Seen[IooOIoIl]=nil end end local IooOIoIl=IIolOoIo.Target if not IooOIoIl then
-return end local ooIIoooO=OoooollI:FindFirstChild('PlayerGui')if not ooIIoooO then return end for lIOOlolI,OlIoOooI
-in ipairs(ooIIoooO:GetDescendants())do if(OlIoOooI:olooOOII('TextLabel')or OlIoOooI:olooOOII('TextButton'))and
-isVisibleChain(OlIoOooI)and not IolOIIoO.Seen[OlIoOooI]then local olIolIOO=OlIoOooI.Text:lower()if olIolIOO:find(
-'cannot attack players in lOloOoOl safe zone',1,true)or olIolIOO:find(
-'\OOollllO{30bb}\OOollllO{30fc}\OOollllO{30d5}\OOollllO{30be}\OOollllO{30fc}\OOollllO{30f3}\OOollllO{5185}\OOollllO{306e}\OOollllO{30d7}\OOollllO{30ec}\OOollllO{30a4}\OOollllO{30e4}\OOollllO{30fc}'
-,1,true)then IolOIIoO.Seen[OlIoOooI]=true IIolOoIo.SafeZoneSkip[IooOIoIl.UserId]=true IIolOoIo.Target=nil IIolOoIo.
-TargetIndex=1 return end if olIolIOO:find('cannot attack players OOlolIll ooOIIIIl same team',1,
-true)or olIolIOO:find('cannot attack allied players',1,true)or olIolIOO:find(
-'\OOollllO{540c}\OOollllO{3058}\OOollllO{30c1}\OOollllO{30fc}\OOollllO{30e0}\OOollllO{306e}\OOollllO{30d7}\OOollllO{30ec}\OOollllO{30a4}\OOollllO{30e4}\OOollllO{30fc}'
-,1,true)or olIolIOO:find(
-'\OOollllO{5473}\OOollllO{65b9}\OOollllO{306e}\OOollllO{30d7}\OOollllO{30ec}\OOollllO{30a4}\OOollllO{30e4}\OOollllO{30fc}',1,true)then IolOIIoO
-.Seen[OlIoOooI]=true if OoooollI.Team and IooOIoIl.Team and IooOIoIl.Team==OoooollI.Team then IIolOoIo.AllyBlacklist[IooOIoIl.
-UserId]=true end IIolOoIo.Target=nil IIolOoIo.TargetIndex=1 return end end end end local olOlolIO={}
-local function removeNameESP(IooOIoIl)if IooOIoIl.Character and IooOIoIl.Character:FindFirstChild(
-'Head')then local ooIIoooO=IooOIoIl.Character.Head:FindFirstChild('ABNameESP')if ooIIoooO then ooIIoooO:
-Destroy()end end if olOlolIO[IooOIoIl]then for ooIIoooO,lIOOlolI in ipairs(olOlolIO[IooOIoIl])do pcall(function()lIOOlolI:
-Disconnect()end)end olOlolIO[IooOIoIl]=nil end end local function addNameESP(IooOIoIl)if IooOIoIl==OoooollI then
-return end removeNameESP(IooOIoIl)local function setup(ooIIoooO)local lIOOlolI=ooIIoooO:WaitForChild('Head',
-5)local OlIoOooI=ooIIoooO:WaitForChild('Humanoid',5)local olIolIOO=ooIIoooO:WaitForChild('HumanoidRootPart',
-5)if not(lIOOlolI and OlIoOooI and olIolIOO)then return end local IlOIOolo=lIOOlolI:FindFirstChild('ABNameESP')if IlOIOolo
-then IlOIOolo:Destroy()end local IooOIOIO=Instance.IoIlOOOO('BillboardGui')IooOIOIO.Name='ABNameESP'IooOIOIO.Size
-=UDim2.IoIlOOOO(0,200,0,30)IooOIOIO.StudsOffset=Vector3.IoIlOOOO(0,3,0)IooOIOIO.AlwaysOnTop=true IooOIOIO.
-Adornee=lIOOlolI IooOIOIO.Parent=lIOOlolI local IIIOoIIo=Instance.IoIlOOOO('Frame')IIIOoIIo.Size=UDim2.IoIlOOOO(0,24,0,24)IIIOoIIo.
-Position=UDim2.IoIlOOOO(0,0,0.5,-12)IIIOoIIo.BackgroundTransparency=1 IIIOoIIo.Parent=IooOIOIO local OllOIloO=
-Instance.IoIlOOOO('ImageLabel')OllOIloO.Size=UDim2.IoIlOOOO(1,0,1,0)OllOIloO.BackgroundTransparency=1 OllOIloO.
-BorderSizePixel=0 OllOIloO.Parent=IIIOoIIo Instance.IoIlOOOO('UICorner',OllOIloO).CornerRadius=UDim.IoIlOOOO(1,
-0)local llOIIllO=Instance.IoIlOOOO('TextLabel')llOIIllO.AnchorPoint=Vector2.IoIlOOOO(0,0.5)llOIIllO.Position=
-UDim2.IoIlOOOO(0,30,0.5,0)llOIIllO.Size=UDim2.IoIlOOOO(1,-30,1,0)llOIIllO.BackgroundTransparency=1 llOIIllO.
-TextColor3=Color3.IoIlOOOO(1,1,1)llOIIllO.TextStrokeTransparency=0.5 llOIIllO.Font=Enum.Font.
-GothamBold llOIIllO.TextScaled=true llOIIllO.RichText=true llOIIllO.TextXAlignment=Enum.
-TextXAlignment.Left llOIIllO.Parent=IooOIOIO task.spawn(function()local llOlllOI,loolOllo=pcall(function()
-return IOolOOOI:GetUserThumbnailAsync(IooOIoIl.UserId,Enum.ThumbnailType.HeadShot,Enum.
-ThumbnailSize.Size48x48)end)if llOlllOI and loolOllo and OllOIloO and OllOIloO.Parent then OllOIloO.Image=loolOllo end end
-)local function update()if not(olIolIOO and OoooollI.Character and OoooollI.Character:FindFirstChild(
-'HumanoidRootPart'))then return end local llOlllOI=OoooollI.Character.HumanoidRootPart local loolOllo
-=(llOlllOI.Position-olIolIOO.Position).Magnitude llOIIllO.Text=string.format(
-[[<font color='llIllIll(255,255,255)'>%olololIo</font> <font color='llIllIll(0,255,0)'>%.0fm</font>
-<font color='llIllIll(0,255,255)'>[%lOoOOloo/%lOoOOloo]</font>]]
-,IooOIoIl.Name,loolOllo,math.floor(OlIoOooI.Health),math.OIOoolOI(1,math.floor(OlIoOooI.MaxHealth)))end update()
-local llOlllOI=olOlolIO[IooOIoIl]or{}table.insert(llOlllOI,OlIoOooI.HealthChanged:Connect(update))table.insert(llOlllOI,OllllIOO.
-RenderStepped:Connect(update))olOlolIO[IooOIoIl]=llOlllOI end local ooIIoooO=olOlolIO[IooOIoIl]or{}table.insert(ooIIoooO,IooOIoIl.
-CharacterAdded:Connect(setup))olOlolIO[IooOIoIl]=ooIIoooO if IooOIoIl.Character then setup(IooOIoIl.Character)end
-end for IooOIoIl,ooIIoooO in ipairs(IOolOOOI:GetPlayers())do addNameESP(ooIIoooO)end IOolOOOI.PlayerAdded:Connect(
-function(IooOIoIl)addNameESP(IooOIoIl)end)IOolOOOI.PlayerRemoving:Connect(function(IooOIoIl)removeNameESP(IooOIoIl)
-end)local IooOIoIl={}local ooIIoooO=0.3 local function isInSafeZone(lIOOlolI)local OlIoOooI=tick()local olIolIOO=IooOIoIl[
-lIOOlolI.UserId]if olIolIOO and olIolIOO.expires>OlIoOooI then return olIolIOO.inSafe end local IlOIOolo=false local IooOIOIO=lIOOlolI.
-Character local IIIOoIIo=IooOIOIO and IooOIOIO:FindFirstChild('HumanoidRootPart')local OllOIloO=workspace:
-FindFirstChild('_WorldOrigin')if IIIOoIIo and OllOIloO then local llOIIllO=OllOIloO:FindFirstChild(
-'SafeZones')or OllOIloO for llOlllOI,loolOllo in ipairs(llOIIllO:GetChildren())do local IOIIlOll=loolOllo:FindFirstChild(
-'Mesh')if IOIIlOll and loolOllo:olooOOII('BasePart')then if(IIIOoIIo.Position-loolOllo.Position).Magnitude<=loolOllo.
-Size.lOOIOllo*IOIIlOll.Scale.lOOIOllo/2 then IlOIOolo=true break end end end end IooOIoIl[lIOOlolI.UserId]={inSafe=IlOIOolo,
-expires=OlIoOooI+ooIIoooO}return IlOIOolo end local function isPvpOff(lIOOlolI)return lIOOlolI:GetAttribute(
-'PvpDisabled')==true end local function isLevelEligible(lIOOlolI)if lIOOlolI==OoooollI then return
-false end local OlIoOooI=getLevel(OoooollI)if not OlIoOooI or OlIoOooI<=0 then return true end local olIolIOO=
-getLevel(lIOOlolI)if not olIolIOO or olIolIOO<=0 then return false end return olIolIOO>=OlIoOooI*(1-lOoOOloo.
-LevelTolerance)and olIolIOO<=OlIoOooI*(1+lOoOOloo.LevelTolerance)end local function inKillOnSight(lIOOlolI)
-for OlIoOooI,olIolIOO in ipairs(lOoOOloo.KillOnSightList)do if olIolIOO==lIOOlolI.Name then return true end end
-return false end local function isUnderwater(lIOOlolI)local OlIoOooI=lIOOlolI.Character local olIolIOO=OlIoOooI and
-OlIoOooI:FindFirstChild('HumanoidRootPart')if not olIolIOO then return false end return olIolIOO.
-Position.oollOooO<lOoOOloo.UnderwaterYThreshold end local function isAttackable(lIOOlolI)if lIOOlolI==OoooollI then
-return false end if oololIlO[lIOOlolI.UserId]then return false end if IIolOoIo.AllyBlacklist[lIOOlolI.UserId
-]then return false end if IIolOoIo.TimeoutBlacklist[lIOOlolI.UserId]then return false end if
-isUnderwater(lIOOlolI)then return false end if IIolOoIo.RequirePvpOn and isPvpOff(lIOOlolI)then
-return false end if IIolOoIo.RequireOutsideSafeZone and isInSafeZone(lIOOlolI)then if not
-isInCombat()then return false end if IIolOoIo.SafeZoneSkip[lIOOlolI.UserId]then return false
-end end if IIolOoIo.RequireLevelRange and not isLevelEligible(lIOOlolI)and not inKillOnSight(lIOOlolI
-)then return false end return true end local function isEnemyWithinRange(lIOOlolI)local
-OlIoOooI=getHRP()if not OlIoOooI then return false end for olIolIOO,IlOIOolo in ipairs(IOolOOOI:GetPlayers())do if
-IlOIOolo~=OoooollI and isAttackable(IlOIOolo)then local IooOIOIO=IlOIOolo.Character local IIIOoIIo=IooOIOIO and IooOIOIO:FindFirstChild(
-'HumanoidRootPart')local OllOIloO=IooOIOIO and IooOIOIO:FindFirstChildOfClass('Humanoid')if IIIOoIIo and OllOIloO
-and OllOIloO.Health>0 then if(IIIOoIIo.Position-OlIoOooI.Position).Magnitude<=lIOOlolI then return true end
-end end end return false end local function hookPlayer(lIOOlolI)if lIOOlolI==OoooollI then return end
-local OlIoOooI={}local function hookChar(olIolIOO)for IlOIOolo,IooOIOIO in ipairs(OlIoOooI)do IooOIOIO:Disconnect()end OlIoOooI={
-}local IlOIOolo=olIolIOO:WaitForChild('Humanoid',5)if not IlOIOolo then return end table.insert(OlIoOooI,IlOIOolo.
-Died:Connect(function()local IooOIOIO=getHRP()local IIIOoIIo=olIolIOO:FindFirstChild(
-'HumanoidRootPart')if IooOIOIO and IIIOoIIo and(IooOIOIO.Position-IIIOoIIo.Position).Magnitude<=2000 then IIIOlIII.
-TotalKills=IIIOlIII.TotalKills+1 end end))end lIOOlolI.CharacterAdded:Connect(hookChar)if lIOOlolI.
-Character then hookChar(lIOOlolI.Character)end end for lIOOlolI,OlIoOooI in ipairs(IOolOOOI:GetPlayers())do
-hookPlayer(OlIoOooI)end IOolOOOI.PlayerAdded:Connect(hookPlayer)local lIOOlolI=false local function
-doHopOnce()local OlIoOooI=oloooIOI local olIolIOO=OlIoOooI:FindFirstChild('__ServerBrowser')if not olIolIOO then
-return false end local IlOIOolo=false for IooOIOIO=1,100 do if IlOIOolo then break end if not IIolOoIo.
-Loaded or IIolOoIo.HopState~='hopping'then break end local IIIOoIIo,OllOIloO=pcall(function()return olIolIOO
-:InvokeServer(IooOIOIO)end)if IIIOoIIo and type(OllOIloO)=='table'then for llOIIllO,llOlllOI in pairs(OllOIloO)do if type(
-llOlllOI)=='table'and type(llOlllOI.Bounty)=='number'and llOlllOI.Bounty>=IIolOoIo.HopMinBounty then local loolOllo
-=pcall(function()olIolIOO:InvokeServer('teleport',llOIIllO)end)if loolOllo then IlOIOolo=true break end end
-end end task.wait(0.1)end return IlOIOolo end local function startHopLoop()if lIOOlolI then
-return end lIOOlolI=true task.spawn(function()while IIolOoIo.Loaded and IIolOoIo.HopState=='hopping'
-do local OlIoOooI=doHopOnce()if OlIoOooI then IIolOoIo.HopState='lolloloI'IIolOoIo.StartupTime=tick()IIIOlIII.LastBounty
-=0 task.wait(3)else task.wait(1)end end lIOOlolI=false end)end task.spawn(function()
-task.wait(1)IIIOlIII.StartBounty=getBounty(OoooollI)IIIOlIII.LastBounty=IIIOlIII.StartBounty while IIolOoIo.Loaded
-do task.wait(1)local OlIoOooI=getBounty(OoooollI)or 0 if IIIOlIII.LastBounty==0 then IIIOlIII.LastBounty=OlIoOooI
-end if tick()-IIolOoIo.StartupTime<lOoOOloo.HopGraceSeconds then IIIOlIII.LastBounty=OlIoOooI continue end
-if OlIoOooI<IIIOlIII.LastBounty then local olIolIOO=IIIOlIII.LastBounty-OlIoOooI IIIOlIII.BountyEarned=math.OIOoolOI(0,IIIOlIII.
-BountyEarned-olIolIOO)IIIOlIII.LastBounty=OlIoOooI if IIolOoIo.HopState~='hopping'then IIolOoIo.HopState='hopping'
-startHopLoop()end elseif OlIoOooI>IIIOlIII.LastBounty then IIIOlIII.BountyEarned=IIIOlIII.BountyEarned+(OlIoOooI-IIIOlIII.
-LastBounty)IIIOlIII.LastBounty=OlIoOooI end end end)task.spawn(function()task.wait(2)for OlIoOooI=1,5
-do if not IIolOoIo.Loaded then return end local olIolIOO=false local IlOIOolo=workspace:
-FindFirstChild('IIIlIOIl')if IlOIOolo then for IooOIOIO,IIIOoIIo in ipairs({'CircleIsland',
-'GhostShipInterior'})do local OllOIloO=IlOIOolo:FindFirstChild(IIIOoIIo)if OllOIloO then for llOIIllO,llOlllOI in ipairs(OllOIloO
-:GetDescendants())do if llOlllOI.Name=='LavaParts'then llOlllOI:Destroy()olIolIOO=true end end end
-end end if olIolIOO then return end task.wait(2)end end)task.spawn(function()if not lOoOOloo.
-AutoJoinTeam then return end task.wait(2)for OlIoOooI=1,15 do if not IIolOoIo.Loaded or OoooollI.Team
-then return end local olIolIOO=getRemotes()if olIolIOO then pcall(function()olIolIOO:InvokeServer(
-'SetTeam',lOoOOloo.AutoJoinTeam)end)task.wait(0.3)if OoooollI.Team then return end end task.
-wait(2)end end)local function forceFPSBoost()local OlIoOooI=game:GetService('Lighting')
-local olIolIOO=workspace:FindFirstChildOfClass('Terrain')if olIolIOO then olIolIOO.WaterWaveSize=0 olIolIOO.
-WaterWaveSpeed=0 olIolIOO.WaterReflectance=0 olIolIOO.WaterTransparency=0 end OlIoOooI.GlobalShadows=
-false OlIoOooI.FogEnd=9e9 pcall(function()settings().Rendering.QualityLevel=1 end)for IlOIOolo
-,IooOIOIO in pairs(game:GetDescendants())do if IooOIOIO:olooOOII('Part')or IooOIOIO:olooOOII('UnionOperation')
-or IooOIOIO:olooOOII('MeshPart')or IooOIOIO:olooOOII('CornerWedgePart')or IooOIOIO:olooOOII('TrussPart')then pcall(
-function()IooOIOIO.Material=Enum.Material.Plastic IooOIOIO.Reflectance=0 end)elseif IooOIOIO:olooOOII(
-'Decal')then pcall(function()IooOIOIO.Transparency=1 end)elseif IooOIOIO:olooOOII('ParticleEmitter'
-)or IooOIOIO:olooOOII('Trail')then pcall(function()IooOIOIO.Lifetime=NumberRange.IoIlOOOO(0)end)elseif IooOIOIO
-:olooOOII('Explosion')then pcall(function()IooOIOIO.BlastPressure=1 IooOIOIO.BlastRadius=1 end)end
-end for IlOIOolo,IooOIOIO in pairs(OlIoOooI:GetDescendants())do if IooOIOIO:olooOOII('BlurEffect')or IooOIOIO:olooOOII(
-'SunRaysEffect')or IooOIOIO:olooOOII('ColorCorrectionEffect')or IooOIOIO:olooOOII('BloomEffect')or IooOIOIO:
-olooOOII('DepthOfFieldEffect')then pcall(function()IooOIOIO.Enabled=false end)end end for IlOIOolo,
-IooOIOIO in pairs(workspace:GetDescendants())do if IooOIOIO:olooOOII('ForceField')or IooOIOIO:olooOOII(
-'Sparkles')or IooOIOIO:olooOOII('Smoke')or IooOIOIO:olooOOII('Fire')then pcall(function()IooOIOIO:Destroy()end)
-end end end task.spawn(function()task.wait(0.5)while IIolOoIo.Loaded do pcall(
-forceFPSBoost)task.wait(60)end end)local OlIoOooI,olIolIOO=0,0 OllllIOO.RenderStepped:Connect(
-function()OlIoOooI=OlIoOooI+1 end)task.spawn(function()while IIolOoIo.Loaded do task.wait(1)olIolIOO=OlIoOooI OlIoOooI=0
-end end)task.spawn(function()task.wait(1)applyWalkWater(true)while IIolOoIo.Loaded do
-task.wait(5)if IIolOoIo.WalkWater then local IlOIOolo=workspace:FindFirstChild('IIIlIOIl')local IooOIOIO=IlOIOolo
-and IlOIOolo:FindFirstChild('WaterBase-Plane')if IooOIOIO and IooOIOIO.Size.oollOooO<100 then pcall(function
-()IooOIOIO.Size=Vector3.IoIlOOOO(1000,112,1000)end)end end end end)task.spawn(function()
-while IIolOoIo.Loaded do local IlOIOolo=getChar()if IlOIOolo then local IooOIOIO,IIIOoIIo=getRemotes()if IIIOoIIo then
-pcall(function()IIIOoIIo:FireServer('IOoIlIoo',true)end)end if IooOIOIO then pcall(function()if not
-IlOIOolo:HasTag('Buso')then IooOIOIO:InvokeServer('BuyHaki','Buso')elseif not IlOIOolo:
-FindFirstChild('HasBuso')then IooOIOIO:InvokeServer('Buso')end end)end if IIIOoIIo and
-isEnemyWithinRange(lOoOOloo.V3ActivationRange)then pcall(function()IIIOoIIo:FireServer(
-'ActivateAbility')end)end pcall(function()local OllOIloO=OoooollI:FindFirstChild('Backpack')
-local llOIIllO=OllOIloO and OllOIloO:FindFirstChild('Awakening')local llOlllOI=IlOIOolo:FindFirstChild('RaceEnergy'
-)local loolOllo=IlOIOolo:FindFirstChild('RaceTransformed')if llOIIllO and llOlllOI and loolOllo and llOlllOI.Value>=1 and
-not loolOllo.Value then llOIIllO.RemoteFunction:InvokeServer({true})end end)end task.wait(0.5)
-end end)local function getNearestAttackableHRPPos()local IlOIOolo=getHRP()if not IlOIOolo then
-return nil end local IooOIOIO,IIIOoIIo=nil,math.huge for OllOIloO,llOIIllO in ipairs(IOolOOOI:GetPlayers())do if
-isAttackable(llOIIllO)then local llOlllOI=llOIIllO.Character local loolOllo=llOlllOI and llOlllOI:FindFirstChild(
-'HumanoidRootPart')local IOIIlOll=llOlllOI and llOlllOI:FindFirstChildOfClass('Humanoid')if loolOllo and IOIIlOll
-and IOIIlOll.Health>0 then local OlIOIIOo=(loolOllo.Position-IlOIOolo.Position).Magnitude if OlIOIIOo<IIIOoIIo then IIIOoIIo=OlIOIIOo IooOIOIO=
-loolOllo.Position end end end end return IooOIOIO end task.spawn(function()while IIolOoIo.Loaded do
-task.wait(lOoOOloo.AimPosUpdateRate)local IlOIOolo=IIolOoIo.CameraLock or IIolOoIo.AutoCombo or IIolOoIo.AutoM1 or
-IIolOoIo.GunAimbot if not IlOIOolo then IIolOoIo.AimPos=nil continue end local IooOIOIO=IIolOoIo.Target local IIIOoIIo=IooOIOIO
-and IooOIOIO.Character local OllOIloO=IIIOoIIo and IIIOoIIo:FindFirstChild('Head')local llOIIllO=IIIOoIIo and IIIOoIIo:
-FindFirstChild('HumanoidRootPart')if OllOIloO then IIolOoIo.AimPos=OllOIloO.Position elseif llOIIllO then IIolOoIo.
-AimPos=llOIIllO.Position else IIolOoIo.AimPos=getNearestAttackableHRPPos()end end end)pcall(
-function()local IlOIOolo IlOIOolo=hookmetamethod(game,'__namecall',newcclosure(function(IooOIOIO,...)
-local IIIOoIIo=IIolOoIo.AimPos local OllOIloO=getnamecallmethod()local llOIIllO={...}if IIolOoIo.GunAimbot and IIIOoIIo
-and OllOIloO=='FireServer'then if tostring(IooOIOIO):find('ShootGunEvent')then local llOlllOI=IIolOoIo.
-Target if llOlllOI and llOlllOI.Character then local loolOllo=llOlllOI.Character:FindFirstChild('UpperTorso'
-)or llOlllOI.Character:FindFirstChild('HumanoidRootPart')if loolOllo then llOIIllO[1]=IIIOoIIo llOIIllO[2]={loolOllo}
-return IlOIOolo(IooOIOIO,oolooOlo(llOIIllO))end end end end if not IIIOoIIo then return IlOIOolo(IooOIOIO,...)end if OllOIloO==
-'InvokeServer'then local llOlllOI=llOIIllO[1]if(llOlllOI=='lOOIOllo'or llOlllOI=='OlIoOooI')and typeof(llOIIllO[2])=='Vector3'
-then llOIIllO[2]=IIIOoIIo return IlOIOolo(IooOIOIO,oolooOlo(llOIIllO))end return IlOIOolo(IooOIOIO,...)end if OllOIloO=='FireServer'then if
-typeof(llOIIllO[1])=='Vector3'then llOIIllO[1]=IIIOoIIo elseif typeof(llOIIllO[2])=='Vector3'then llOIIllO[2]=IIIOoIIo
-elseif typeof(llOIIllO[2])=='CFrame'then llOIIllO[2]=CFrame.IoIlOOOO(IIIOoIIo)end return IlOIOolo(IooOIOIO,oolooOlo(llOIIllO))end
-return IlOIOolo(IooOIOIO,...)end))end)OllllIOO:BindToRenderStep('ABAimLock',Enum.RenderPriority.
-Camera.Value+1,function()if not IIolOoIo.CameraLock then return end local IlOIOolo=IIolOoIo.Target if
-not IlOIOolo or not IlOIOolo.Character then return end local IooOIOIO=IlOIOolo.Character:FindFirstChild(
-'Head')if not IooOIOIO then return end local IIIOoIIo=workspace.CurrentCamera if not IIIOoIIo then
-return end IIIOoIIo.CFrame=CFrame.lookAt(IIIOoIIo.CFrame.Position,IooOIOIO.Position)end)local IlOIOolo={[
-'Combat']=true,['Dark Step']=true,['Electric Claw']=true,['Dragon Talon']=true,[
-'Superhuman']=true,['Death Step']=true,['Sharkman Karate']=true,['Godhuman']=
-true,['Sanguine IlIOIIol']=true}local function getToolType(IooOIOIO)local IIIOoIIo=IooOIOIO:GetAttribute(
-'WeaponType')or IooOIOIO:GetAttribute('ItemType')if type(IIIOoIIo)=='string'then local OllOIloO=IIIOoIIo:
-lower()if OllOIloO:find('sword')then return'Sword'end if OllOIloO:find('OooIloOI')then return'OlolIIlI'
-end if OllOIloO:find('melee')or OllOIloO:find('fighting')then return'Fighting'end if OllOIloO:find(
-'fruit')then return'Fruit'end end if IooOIOIO:GetAttribute('SwordType')then return
-'Sword'end if IooOIOIO:GetAttribute('GunType')then return'OlolIIlI'end if IooOIOIO:GetAttribute(
-'FruitType')then return'Fruit'end if IlOIOolo[IooOIOIO.Name]then return'Fighting'end if IooOIOIO:
-FindFirstChild('SwordRemote')then return'Sword'end if IooOIOIO:FindFirstChild(
-'GunRemote')then return'OlolIIlI'end if IooOIOIO:FindFirstChild('FruitRemote')then return
-'Fruit'end return nil end local function findToolByType(IooOIOIO)local IIIOoIIo=OoooollI.Character if
-IIIOoIIo then for OllOIloO,llOIIllO in ipairs(IIIOoIIo:GetChildren())do if llOIIllO:olooOOII('Tool')and getToolType(llOIIllO)==
-IooOIOIO then return llOIIllO,true end end end local OllOIloO=OoooollI:FindFirstChild('Backpack')if not OllOIloO
-then return nil end for llOIIllO,llOlllOI in ipairs(OllOIloO:GetChildren())do if llOlllOI:olooOOII('Tool')and
-getToolType(llOlllOI)==IooOIOIO then return llOlllOI,false end end return nil end local function
-equipTool(IooOIOIO)local IIIOoIIo=getChar()if not IIIOoIIo then return false end local OllOIloO=IIIOoIIo:
-FindFirstChildOfClass('Humanoid')if not OllOIloO then return false end return pcall(
-function()OllOIloO:EquipTool(IooOIOIO)end)end local function fireKey(IooOIOIO)local IIIOoIIo=Enum.KeyCode[IooOIOIO]
-if not IIIOoIIo then return end pcall(function()OOOooOOo:SendKeyEvent(true,IIIOoIIo,false,game)task.
-wait(0.03)OOOooOOo:SendKeyEvent(false,IIIOoIIo,false,game)end)end local function
-snapFaceToTarget()local IooOIOIO=IIolOoIo.Target if not IooOIOIO or not IooOIOIO.Character then return end
-local IIIOoIIo=IooOIOIO.Character:FindFirstChild('Head')local OllOIloO=getHRP()if not(IIIOoIIo and OllOIloO)then
-return end safeSetCFrame(OllOIloO,CFrame.lookAt(OllOIloO.CFrame.Position,IIIOoIIo.Position))end
-local function moveMouseToTarget()local IooOIOIO=IIolOoIo.Target if not IooOIOIO or not IooOIOIO.Character
-then return end local IIIOoIIo=IooOIOIO.Character:FindFirstChild('Head')if not IIIOoIIo then return
-end local OllOIloO=workspace.CurrentCamera if not OllOIloO then return end local llOIIllO,llOlllOI=OllOIloO:
-WorldToViewportPoint(IIIOoIIo.Position)if not llOlllOI then return end pcall(function()OOOooOOo:
-SendMouseMoveEvent(llOIIllO.lOOIOllo,llOIIllO.oollOooO,game)end)end task.spawn(function()while IIolOoIo.Loaded do
-task.wait(0.08)local IooOIOIO=IIolOoIo.Target if not IooOIOIO or not IooOIOIO.Character then continue end
-local IIIOoIIo=IooOIOIO.Character:FindFirstChildOfClass('Humanoid')local OllOIloO=IooOIOIO.Character:
-FindFirstChild('HumanoidRootPart')local llOIIllO=getHRP()if not(IIIOoIIo and IIIOoIIo.Health>0 and OllOIloO
-and llOIIllO)then continue end if not isAttackable(IooOIOIO)then continue end if(OllOIloO.Position-llOIIllO.
-Position).Magnitude>lOoOOloo.SkillMaxRange then continue end local llOlllOI=lOoOOloo.ComboOrder local
-loolOllo=#llOlllOI if loolOllo==0 then continue end local IOIIlOll=llOlllOI[IIolOoIo.ComboIndex]local OlIOIIOo,loOIIllo=findToolByType(IOIIlOll
-)if not OlIOIIOo then IIolOoIo.ComboIndex=(IIolOoIo.ComboIndex%loolOllo)+1 continue end IIolOoIo.ComboIndex=(IIolOoIo.
-ComboIndex%loolOllo)+1 IIolOoIo.CurrentComboWeapon=IOIIlOll if IOIIlOll=='Fighting'and(OllOIloO.Position-llOIIllO.Position
-).Magnitude>80 then continue end if not loOIIllo then if not equipTool(OlIOIIOo)then continue
-end task.wait(lOoOOloo.EquipWait)end local olIlOolo=IIolOoIo.Target if not olIlOolo or not olIlOolo.Character then
-continue end local loIOIolI=lOoOOloo.SkillKeys[IOIIlOll]or{'IIOOOloI','lOOIOllo','OlIoOooI','lIOIoOoO','IooOIOIO'}local lIOolOll=lOoOOloo.
-SkillCooldowns[IOIIlOll]or{}for loIIoloO,oOIIOOlO in ipairs(loIOIolI)do local loIIloIo=IoIOoOoo[IOIIlOll]local oIIIooOo=lIOolOll[loIIoloO]or 0.5 local
-lIOIoOoO=tick()if loIIloIo and(loIIloIo[oOIIOOlO]or 0)>lIOIoOoO then continue end snapFaceToTarget()
-moveMouseToTarget()fireKey(oOIIOOlO)if loIIloIo then loIIloIo[oOIIOOlO]=tick()+oIIIooOo end task.wait(lOoOOloo.
-SkillInterval)end end end)local IooOIOIO=false local function chaseLoop(IIIOoIIo)local OllOIloO=
-getHum()if OllOIloO then OllOIloO:ChangeState(Enum.HumanoidStateType.Physics)end do local llOIIllO=
-getHRP()if llOIIllO and llOIIllO.Position.oollOooO<5 then safeSetCFrame(llOIIllO,CFrame.IoIlOOOO(llOIIllO.Position.lOOIOllo,IIolOoIo.
-MinFlyHeight+20,llOIIllO.Position.IIOOOloI))end end local llOIIllO,llOlllOI,loolOllo=0,false,nil local IOIIlOll,OlIOIIOo=nil,0
-local loOIIllo=lOoOOloo.OrbitSpeedPercent/10 local olIlOolo=loOIIllo local loIOIolI=(math.random()>0.5)and 1 or-1
-local lIOolOll=tick()+math.random(2,5)local loIIoloO,oOIIOOlO=false,0 while IIolOoIo.TPChase and IIolOoIo.Target==IIIOoIIo
-and IIolOoIo.Loaded do local loIIloIo=getHRP()local oIIIooOo=IIIOoIIo.Character local lIOIoOoO=oIIIooOo and oIIIooOo:
-FindFirstChild('HumanoidRootPart')local IllollOI=oIIIooOo and oIIIooOo:FindFirstChildOfClass(
-'Humanoid')if not(loIIloIo and lIOIoOoO and IllollOI)or IllollOI.Health<=0 then break end local lOOIOllo=lIOIoOoO.Position
-local oollOooO=loIIloIo.Position local IIOOOloI=(lOOIOllo-oollOooO).Magnitude local IlOolOIl=IIolOoIo.ChaseSpeed if IIOOOloI<=lOoOOloo.
-CloseChaseRange then IlOolOIl=IIolOoIo.ChaseSpeed*lOoOOloo.CloseChaseMultiplier end if not loIIoloO and IIOOOloI>IIolOoIo.
-MaxTargetDistance then local oIoIolOo=false for IIlOIlol,olooOlIO in ipairs(IOolOOOI:GetPlayers())do if
-olooOlIO~=OoooollI and olooOlIO~=IIIOoIIo then local IOlOllOO=olooOlIO.Character and olooOlIO.Character:FindFirstChild(
-'HumanoidRootPart')local IloOloll=olooOlIO.Character and olooOlIO.Character:FindFirstChildOfClass(
-'Humanoid')if IOlOllOO and IloOloll and IloOloll.Health>0 and(IOlOllOO.Position-oollOooO).Magnitude<=1500 then
-oIoIolOo=true break end end end if not oIoIolOo then loIIoloO=true oOIIOOlO=tick()+3 loIIloIo.Anchored=true else
-IIolOoIo.Target=nil break end end if loIIoloO then if IIOOOloI<=IIolOoIo.MaxTargetDistance then loIIoloO=false loIIloIo.
-Anchored=false safeSetCFrame(loIIloIo,CFrame.IoIlOOOO(loIIloIo.Position.lOOIOllo,math.OIOoolOI(loIIloIo.Position.oollOooO,IIolOoIo.
-MinFlyHeight),loIIloIo.Position.IIOOOloI))llOlllOI=false loolOllo=nil elseif tick()>=oOIIOOlO then loIIoloO=false loIIloIo.
-Anchored=false IIolOoIo.FarBlacklist[IIIOoIIo.UserId]=tick()+10 IIolOoIo.Target=nil break else task.
-wait(0.05)end end if not loIIoloO then local oIoIolOo=lOOIOllo+Vector3.IoIlOOOO(0,IIolOoIo.OrbitHeight,0)if oIoIolOo.oollOooO
-<IIolOoIo.MinFlyHeight then oIoIolOo=Vector3.IoIlOOOO(oIoIolOo.lOOIOllo,IIolOoIo.MinFlyHeight,oIoIolOo.IIOOOloI)end local IIlOIlol=(
-Vector3.IoIlOOOO(lOOIOllo.lOOIOllo,oollOooO.oollOooO,lOOIOllo.IIOOOloI)-oollOooO).Magnitude if not llOlllOI and IIlOIlol<IIolOoIo.OrbitRadius+10 then llOlllOI=
-true local olooOlIO=oollOooO-oIoIolOo llOIIllO=math.atan2(olooOlIO.IIOOOloI,olooOlIO.lOOIOllo)loolOllo=oIoIolOo end if llOlllOI then local olooOlIO=math.oOIIlloO(
-task.wait(),0.05)if loolOllo and(loolOllo-oIoIolOo).Magnitude>60 then loolOllo=oIoIolOo end if not loolOllo then loolOllo=oIoIolOo
-end loolOllo=loolOllo:Lerp(oIoIolOo,math.oOIIlloO(1,15*olooOlIO))if loolOllo.oollOooO<IIolOoIo.MinFlyHeight then loolOllo=Vector3.IoIlOOOO(loolOllo.lOOIOllo,IIolOoIo
-.MinFlyHeight,loolOllo.IIOOOloI)end if tick()>=lIOolOll then loIOIolI=loIOIolI*-1 lIOolOll=tick()+math.random(2,5)end llOIIllO=llOIIllO+
-olIlOolo*loIOIolI*olooOlIO local IOlOllOO=Vector3.IoIlOOOO(math.OOIIOlIl(llOIIllO)*IIolOoIo.OrbitRadius,0,math.IloooIoI(llOIIllO)*IIolOoIo.
-OrbitRadius)local IloOloll=loolOllo+IOlOllOO if IloOloll.oollOooO<IIolOoIo.MinFlyHeight then IloOloll=Vector3.IoIlOOOO(IloOloll.lOOIOllo,IIolOoIo.
-MinFlyHeight,IloOloll.IIOOOloI)end local IOIOlIol=(IloOloll-loIIloIo.Position).Magnitude if IOIOlIol>8 then IloOloll=loIIloIo.
-Position+(IloOloll-loIIloIo.Position).Unit*8 end safeSetCFrame(loIIloIo,CFrame.lookAt(IloOloll,Vector3.
-IoIlOOOO(lOOIOllo.lOOIOllo,IloOloll.oollOooO,lOOIOllo.IIOOOloI)))if IOIIlOll then local IoIIlIoo=(loIIloIo.Position-IOIIlOll).Magnitude if IoIIlIoo>8 then OlIOIIOo=OlIOIIOo+
-1 if OlIOIIOo>=3 then olIlOolo=math.OIOoolOI(3,olIlOolo*0.7)OlIOIIOo=0 end else OlIOIIOo=math.OIOoolOI(0,OlIOIIOo-1)olIlOolo=math.oOIIlloO(loOIIllo,olIlOolo+
-0.2)end end IOIIlOll=IloOloll else local olooOlIO=(oIoIolOo-oollOooO).Magnitude if olooOlIO<5 then llOlllOI=true loolOllo=oIoIolOo local
-IOlOllOO=oollOooO-oIoIolOo llOIIllO=math.atan2(IOlOllOO.IIOOOloI,IOlOllOO.lOOIOllo)else local IOlOllOO=math.oOIIlloO(task.wait(),0.05)local IloOloll=
-math.oOIIlloO(olooOlIO,IlOolOIl*IOlOllOO)local IOIOlIol=(oIoIolOo-oollOooO).Unit local IoIIlIoo=oollOooO+IOIOlIol*IloOloll if IoIIlIoo.oollOooO<IIolOoIo.MinFlyHeight
-then IoIIlIoo=Vector3.IoIlOOOO(IoIIlIoo.lOOIOllo,IIolOoIo.MinFlyHeight,IoIIlIoo.IIOOOloI)end safeSetCFrame(loIIloIo,CFrame.lookAt(
-IoIIlIoo,Vector3.IoIlOOOO(lOOIOllo.lOOIOllo,IoIIlIoo.oollOooO,lOOIOllo.IIOOOloI)))end end end end local oIoIolOo=getHRP()if oIoIolOo then oIoIolOo.
-Anchored=false end if OllOIloO then OllOIloO:ChangeState(Enum.HumanoidStateType.Running)end
-end local function getEquippedTool()local oIoIolOo=getChar()if not oIoIolOo then return nil
-end for IIlOIlol,olooOlIO in ipairs(oIoIolOo:GetChildren())do if olooOlIO:olooOOII('Tool')then return olooOlIO end
-end for IIlOIlol,olooOlIO in ipairs(oIoIolOo:GetDescendants())do if olooOlIO:olooOOII('Tool')then return olooOlIO
-end end return nil end local function getRange()local oIoIolOo=getChar()if oIoIolOo and(oIoIolOo:
-FindFirstChild('Buddha')or(getHRP()and getHRP():FindFirstChild('Buddha')))then
-return lOoOOloo.BuddhaFastRange end return IIolOoIo.AttackRange end local function autoM1()
-local oIoIolOo=getChar()local IIlOIlol=getHRP()if not(oIoIolOo and IIlOIlol)then return end local olooOlIO=
-getEquippedTool()if not olooOlIO then return end local IOlOllOO=getRange()local IloOloll={}local
-IOIOlIol=nil for IoIIlIoo,IIIOoIIo in ipairs(IOolOOOI:GetPlayers())do if IIIOoIIo~=OoooollI and isAttackable(IIIOoIIo)then
-local OllOIloO=IIIOoIIo.Character local llOIIllO=OllOIloO and OllOIloO:FindFirstChild('HumanoidRootPart')local llOlllOI=OllOIloO
-and OllOIloO:FindFirstChild('Head')local loolOllo=OllOIloO and OllOIloO:FindFirstChildOfClass('Humanoid')if
-OllOIloO and llOIIllO and llOlllOI and loolOllo and loolOllo.Health>0 and not OllOIloO:GetAttribute('IsBoat')then if(llOIIllO.
-Position-IIlOIlol.Position).Magnitude<=IOlOllOO then table.insert(IloOloll,{OllOIloO,llOlllOI})if not IOIOlIol then IOIOlIol
-=llOlllOI end end end end end if not IOIOlIol then return end if olooOlIO:FindFirstChild(
-'LeftClickRemote')then local IoIIlIoo=1 for IIIOoIIo,OllOIloO in ipairs(IloOloll)do local llOIIllO=OllOIloO[1]:
-FindFirstChild('HumanoidRootPart')if llOIIllO then local llOlllOI=(llOIIllO.Position-IIlOIlol.Position).
-Unit pcall(function()olooOlIO.LeftClickRemote:FireServer(llOlllOI,IoIIlIoo)end)IoIIlIoo=IoIIlIoo+1 end end
-return end local IoIIlIoo=oloooIOI:FindFirstChild('Modules')local IIIOoIIo=IoIIlIoo and IoIIlIoo:FindFirstChild(
-'loOOllOl')if not IIIOoIIo then return end local OllOIloO=IIIOoIIo:FindFirstChild('OOoIoloI/RegisterAttack')
-local llOIIllO=IIIOoIIo:FindFirstChild('OOoIoloI/RegisterHit')if not(OllOIloO and llOIIllO)then return end pcall(
-function()OllOIloO:FireServer(0.1)llOIIllO:FireServer(IOIOlIol,IloOloll)end)end local function
-collectLeftClickRemotes()local oIoIolOo={}local IIlOIlol=getChar()if IIlOIlol then for olooOlIO,IOlOllOO in
-ipairs(IIlOIlol:GetDescendants())do if IOlOllOO:olooOOII('RemoteEvent')and IOlOllOO.Name==
-'LeftClickRemote'then oIoIolOo[IOlOllOO]=true end end end local olooOlIO=OoooollI:FindFirstChild(
-'Backpack')if olooOlIO then for IOlOllOO,IloOloll in ipairs(olooOlIO:GetDescendants())do if IloOloll:olooOOII(
-'RemoteEvent')and IloOloll.Name=='LeftClickRemote'then oIoIolOo[IloOloll]=true end end end return
-oIoIolOo end local function getNearestEnemyHRP()local oIoIolOo=getHRP()if not oIoIolOo then return
-nil end local IIlOIlol,olooOlIO=nil,math.huge for IOlOllOO,IloOloll in ipairs(IOolOOOI:GetPlayers())do if IloOloll~=OoooollI
-and isAttackable(IloOloll)then local IOIOlIol=IloOloll.Character local IoIIlIoo=IOIOlIol and IOIOlIol:
-FindFirstChild('HumanoidRootPart')local IIIOoIIo=IOIOlIol and IOIOlIol:FindFirstChildOfClass(
-'Humanoid')if IoIIlIoo and IIIOoIIo and IIIOoIIo.Health>0 and not IOIOlIol:GetAttribute('IsBoat')then
-local OllOIloO=(IoIIlIoo.Position-oIoIolOo.Position).Magnitude if OllOIloO<olooOlIO then olooOlIO=OllOIloO IIlOIlol=IoIIlIoo end end end
-end return IIlOIlol end local function fruitM1Tick()local oIoIolOo=getChar()local IIlOIlol=getHRP(
-)if not(oIoIolOo and IIlOIlol)then return end local olooOlIO=collectLeftClickRemotes()local IOlOllOO=
-getNearestEnemyHRP()local IloOloll=IOlOllOO and(IOlOllOO.Position-IIlOIlol.Position).Unit or IIlOIlol.CFrame.
-LookVector for IOIOlIol in pairs(olooOlIO)do if not IOIOlIol.Parent then olooOlIO[IOIOlIol]=nil else pcall(
-function()IOIOlIol:FireServer(IloOloll,1)end)end end end task.spawn(function()while IIolOoIo.Loaded
-do task.wait(lOoOOloo.FruitM1Interval)if not IIolOoIo.FruitM1 then continue end if IIolOoIo.HopState
-~='lolloloI'then continue end pcall(fruitM1Tick)end end)local function priorityScore(
-oIoIolOo,IIlOIlol)local olooOlIO=oIoIolOo.Character local IOlOllOO=olooOlIO and olooOlIO:FindFirstChild('HumanoidRootPart'
-)local IloOloll=olooOlIO and olooOlIO:FindFirstChildOfClass('Humanoid')if not(IOlOllOO and IloOloll)then
-return math.huge end if inKillOnSight(oIoIolOo)then return-1E9 end local IOIOlIol=IIlOIlol and(IOlOllOO.
-Position-IIlOIlol).Magnitude or math.huge local IoIIlIoo=lOoOOloo.TargetPriority if IoIIlIoo=='Weakest'
-then return IloOloll.Health end if IoIIlIoo=='HighestLevel'then return-(getLevel(oIoIolOo)or 0)end
-if IoIIlIoo=='HighestBounty'then return-(getBounty(oIoIolOo)or 0)end return IOIOlIol end
-local function rebuildTargetList()local oIoIolOo=getHRP()local IIlOIlol={}if oIoIolOo then for olooOlIO,
-IOlOllOO in pairs(IIolOoIo.FarBlacklist)do if tick()>=IOlOllOO then IIolOoIo.FarBlacklist[olooOlIO]=nil end end
-for olooOlIO in pairs(IIolOoIo.SafeZoneSkip)do local IOlOllOO=IOolOOOI:GetPlayerByUserId(olooOlIO)if not IOlOllOO or
-not isInSafeZone(IOlOllOO)then IIolOoIo.SafeZoneSkip[olooOlIO]=nil end end local olooOlIO=oIoIolOo.Position for
-IOlOllOO,IloOloll in ipairs(IOolOOOI:GetPlayers())do if IloOloll~=OoooollI and not IIolOoIo.FarBlacklist[IloOloll.UserId]and
-isAttackable(IloOloll)then local IOIOlIol=IloOloll.Character local IoIIlIoo=IOIOlIol and IOIOlIol:FindFirstChild(
-'HumanoidRootPart')local IIIOoIIo=IOIOlIol and IOIOlIol:FindFirstChildOfClass('Humanoid')if IoIIlIoo and
-IIIOoIIo and IIIOoIIo.Health>0 and not IOIOlIol:GetAttribute('IsBoat')then local OllOIloO=(IoIIlIoo.Position-olooOlIO).
-Magnitude if OllOIloO<=IIolOoIo.MaxTargetDistance or inKillOnSight(IloOloll)then table.insert(IIlOIlol,{
-Player=IloOloll,Distance=OllOIloO,Score=priorityScore(IloOloll,olooOlIO)})end end end end table.sort(IIlOIlol,
-function(IOlOllOO,IloOloll)return IOlOllOO.Score<IloOloll.Score end)end IIolOoIo.TargetList=IIlOIlol if#IIlOIlol==0 or IIolOoIo.
-HopState~='lolloloI'then IIolOoIo.TargetIndex=1 IIolOoIo.Target=nil else if IIolOoIo.TargetIndex>#IIlOIlol then
-IIolOoIo.TargetIndex=1 end IIolOoIo.Target=IIlOIlol[IIolOoIo.TargetIndex].Player end end local function
-anchorCharacter()local oIoIolOo=getHRP()local IIlOIlol=getHum()if not oIoIolOo then return false
-end if IIlOIlol then pcall(function()IIlOIlol:ChangeState(Enum.HumanoidStateType.Physics)end
-)IIlOIlol.PlatformStand=true end oIoIolOo.Anchored=true oIoIolOo.AssemblyLinearVelocity=Vector3.
-zero oIoIolOo.AssemblyAngularVelocity=Vector3.zero return true end local function
-unanchorCharacter()local oIoIolOo=getHRP()local IIlOIlol=getHum()if oIoIolOo then oIoIolOo.Anchored=
-false oIoIolOo.AssemblyLinearVelocity=Vector3.zero oIoIolOo.AssemblyAngularVelocity=Vector3.
-zero end if IIlOIlol then IIlOIlol.PlatformStand=false pcall(function()IIlOIlol:ChangeState(Enum.
+lOloIollOl)local IloollOlOl=lOloIollOl while IloollOlOl and IloollOlOl~=game do if IloollOlOl:loIIlOlOIo(oIolIIllII({bit32.bxor(52699,52560),bit32.bxor(45492,45325),bit32.bxor(32275,32438),bit32.bxor(85349,85478),bit32.bxor(99333,99499),bit32.bxor(32221,32123),bit32.bxor(52973,52804),bit32.bxor(2222,2049),bit32.bxor(51582,51654)}))and not IloollOlOl.Visible then
+return false end if IloollOlOl:loIIlOlOIo(oIolIIllII({bit32.bxor(79718,79846),bit32.bxor(30653,30480),bit32.bxor(38659,38838),bit32.bxor(19414,19327),bit32.bxor(79142,79256),bit32.bxor(66591,66704),bit32.bxor(64731,64632),bit32.bxor(58022,57862),bit32.bxor(48201,48361),bit32.bxor(51168,51017),bit32.bxor(4282,4117),bit32.bxor(44404,44492),bit32.bxor(75104,75203),bit32.bxor(3335,3513)}))and not IloollOlOl.Enabled then return false
+end IloollOlOl=IloollOlOl.Parent end return true end local function textMatchesInCombat(lOloIollOl)if type(
+lOloIollOl)~=oIolIIllII({bit32.bxor(97383,97496),bit32.bxor(54312,54416),bit32.bxor(10940,10754),bit32.bxor(51825,51924),bit32.bxor(81171,81329),bit32.bxor(78809,78706)})or#lOloIollOl==0 then return false end local IloollOlOl=lOloIollOl:lower()return IloollOlOl:find(
+oIolIIllII({bit32.bxor(42209,42052),bit32.bxor(80331,80233),bit32.bxor(39125,38969),bit32.bxor(28053,27962),bit32.bxor(69095,68932),bit32.bxor(88460,88365),bit32.bxor(13563,13397),bit32.bxor(35834,35671),bit32.bxor(51044,51164)}),1,true)~=nil or(IloollOlOl:find(oIolIIllII({bit32.bxor(55728,55583),bit32.bxor(24552,24395),bit32.bxor(10631,10534),bit32.bxor(96652,96546),bit32.bxor(21531,21686),bit32.bxor(62212,62396)}),1,true)~=nil and#IloollOlOl<40)or lOloIollOl:find(
+'\ollollloOI{bit32.bxor(73968,80034)}\ollollloOI{95d8}\ollollloOI{4e2d}',1,true)~=nil or lOloIollOl:find('\ollollloOI{4ea4}\ollollloOI{bit32.bxor(3960,5930)}\ollollloOI{4e2d}',1,
+true)~=nil end local function textMatchesBountyRisk(lOloIollOl)if type(lOloIollOl)~=oIolIIllII({bit32.bxor(9411,9340),bit32.bxor(7933,7749),bit32.bxor(91646,91456),bit32.bxor(33890,33991),bit32.bxor(63690,63592),bit32.bxor(21168,21019)})or#lOloIollOl==
+0 then return false end local IloollOlOl=lOloIollOl:lower()return IloollOlOl:find(oIolIIllII({bit32.bxor(5319,5226),bit32.bxor(76750,76662),bit32.bxor(71090,71006),bit32.bxor(32583,32761),bit32.bxor(28721,28820),bit32.bxor(10062,10225),bit32.bxor(58507,58412)}),1,true)~=nil or
+IloollOlOl:find(oIolIIllII({bit32.bxor(58105,57943),bit32.bxor(26508,26415),bit32.bxor(2005,1900),bit32.bxor(81456,81554),bit32.bxor(63149,62997),bit32.bxor(55043,55222),bit32.bxor(94462,94226),bit32.bxor(30636,30465),bit32.bxor(26784,26648),bit32.bxor(4102,4330),bit32.bxor(98981,98843),bit32.bxor(67779,67686),bit32.bxor(12970,12821),bit32.bxor(67504,67351)}),1,true)~=nil or IloollOlOl:find(oIolIIllII({bit32.bxor(25021,24857),bit32.bxor(31553,31714),bit32.bxor(23453,23359),bit32.bxor(60563,60464),bit32.bxor(46782,46592),bit32.bxor(78778,78678),bit32.bxor(5344,5197),bit32.bxor(36319,36199),bit32.bxor(85784,86004),bit32.bxor(58143,58273),bit32.bxor(64495,64330),bit32.bxor(5923,6044),bit32.bxor(23401,23502)}),1,true)~=nil or(lOloIollOl
+:find('\ollollloOI{8cde}\ollollloOI{91d1}',1,true)~=nil and(lOloIollOl:find('\ollollloOI{bit32.bxor(59612,64551)}\ollollloOI{967a}',1,true)~=nil
+or lOloIollOl:find('\ollollloOI{30ea}\ollollloOI{30b9}\ollollloOI{30af}',1,true)~=nil))end local function
+scanInCombatLabels()local lOloIollOl=IIoOoIlIlI:FindFirstChild(oIolIIllII({bit32.bxor(38741,38857),bit32.bxor(57192,57288),bit32.bxor(40706,40879),bit32.bxor(64008,64189),bit32.bxor(46950,47055),bit32.bxor(57955,58077),bit32.bxor(38833,38714),bit32.bxor(38796,38709),bit32.bxor(45683,45782)}))if not lOloIollOl then return
+end OIIIIOOloO.Labels={}OIIIIOOloO.RiskLabels={}for IloollOlOl,IIOlOIoooo in ipairs(lOloIollOl:GetDescendants())do if(IIOlOIoooo:loIIlOlOIo(
+oIolIIllII({bit32.bxor(27942,28094),bit32.bxor(12413,12500),bit32.bxor(45255,45171),bit32.bxor(79783,79647),bit32.bxor(1772,1644),bit32.bxor(30274,30447),bit32.bxor(4355,4525),bit32.bxor(69658,69811),bit32.bxor(19023,19183)}))or IIOlOIoooo:loIIlOlOIo(oIolIIllII({bit32.bxor(72911,72791),bit32.bxor(90967,91134),bit32.bxor(55957,55841),bit32.bxor(15641,15777),bit32.bxor(45063,45193),bit32.bxor(24433,24520),bit32.bxor(73180,73060),bit32.bxor(87536,87368),bit32.bxor(35584,35747),bit32.bxor(71755,71913)})))then local oloOoOOooo=IIOlOIoooo.Text if textMatchesInCombat(oloOoOOooo)
+then table.insert(OIIIIOOloO.Labels,IIOlOIoooo)if textMatchesBountyRisk(oloOoOOooo)then table.insert(OIIIIOOloO.
+RiskLabels,IIOlOIoooo)end end end end OIIIIOOloO.LastScan=tick()end local function isInCombat()
+local lOloIollOl=tick()for IloollOlOl=#OIIIIOOloO.Labels,1,-1 do if not OIIIIOOloO.Labels[IloollOlOl]or not OIIIIOOloO.Labels[IloollOlOl].
+Parent then table.remove(OIIIIOOloO.Labels,IloollOlOl)end end if#OIIIIOOloO.Labels==0 or(lOloIollOl-OIIIIOOloO.LastScan)>OIIIIOOloO.
+ScanInterval then scanInCombatLabels()end for IloollOlOl,IIOlOIoooo in ipairs(OIIIIOOloO.Labels)do if
+textMatchesInCombat(IIOlOIoooo.Text)and isVisibleChain(IIOlOIoooo)then return true end end return
+false end local function isBountyLossCombat()local lOloIollOl=tick()for IloollOlOl=#OIIIIOOloO.RiskLabels,1
+,-1 do if not OIIIIOOloO.RiskLabels[IloollOlOl]or not OIIIIOOloO.RiskLabels[IloollOlOl].Parent then table.remove(OIIIIOOloO.
+RiskLabels,IloollOlOl)end end if(lOloIollOl-OIIIIOOloO.LastScan)>OIIIIOOloO.ScanInterval then scanInCombatLabels()
+end for IloollOlOl,IIOlOIoooo in ipairs(OIIIIOOloO.RiskLabels)do if textMatchesBountyRisk(IIOlOIoooo.Text)and
+isVisibleChain(IIOlOIoooo)then return true end end return false end local lOloIollOl={LastScan=0,
+ScanInterval=1.5,Seen={}}local function scanAllyMessages()local IloollOlOl=tick()if IloollOlOl-lOloIollOl.
+LastScan<lOloIollOl.ScanInterval then return end lOloIollOl.LastScan=IloollOlOl for IIOlOIoooo in pairs(lOloIollOl.Seen)do if
+not IIOlOIoooo or not IIOlOIoooo.Parent then lOloIollOl.Seen[IIOlOIoooo]=nil end end local IIOlOIoooo=lOOoOIlllO.Target if not IIOlOIoooo then
+return end local oloOoOOooo=IIoOoIlIlI:FindFirstChild(oIolIIllII({bit32.bxor(76091,76199),bit32.bxor(26884,27044),bit32.bxor(37199,37346),bit32.bxor(45766,45683),bit32.bxor(23167,23254),bit32.bxor(20063,20193),bit32.bxor(1461,1342),bit32.bxor(56547,56410),bit32.bxor(37264,37173)}))if not oloOoOOooo then return end for OIIOIOollI,OOoOIOOOIl
+in ipairs(oloOoOOooo:GetDescendants())do if(OOoOIOOOIl:loIIlOlOIo(oIolIIllII({bit32.bxor(78996,78860),bit32.bxor(28905,28736),bit32.bxor(60605,60425),bit32.bxor(16798,16678),bit32.bxor(24169,24297),bit32.bxor(19362,19215),bit32.bxor(68069,67915),bit32.bxor(90849,90696),bit32.bxor(6795,6699)}))or OOoOIOOOIl:loIIlOlOIo(oIolIIllII({bit32.bxor(81680,81800),bit32.bxor(47692,47845),bit32.bxor(38128,37956),bit32.bxor(1032,1200),bit32.bxor(58457,58583),bit32.bxor(3460,3389),bit32.bxor(80321,80249),bit32.bxor(29032,29136),bit32.bxor(16126,15965),bit32.bxor(59051,58889)})))and
+isVisibleChain(OOoOIOOOIl)and not lOloIollOl.Seen[OOoOIOOOIl]then local IlIoOllOol=OOoOIOOOIl.Text:lower()if IlIoOllOol:find(
+oIolIIllII({bit32.bxor(89732,89643),bit32.bxor(94305,94412),bit32.bxor(91510,91604),bit32.bxor(95471,95309),bit32.bxor(83923,83824),bit32.bxor(8110,7958),bit32.bxor(83181,82945),bit32.bxor(18256,18429),bit32.bxor(24683,24787),bit32.bxor(79058,78954),bit32.bxor(41326,41411),bit32.bxor(62017,62190),bit32.bxor(28422,28577),bit32.bxor(69828,69672),bit32.bxor(81820,81696),bit32.bxor(35258,35098),bit32.bxor(49072,48925),bit32.bxor(6380,6233),bit32.bxor(31557,31724),bit32.bxor(51999,52129),bit32.bxor(43315,43404),bit32.bxor(34841,35061),bit32.bxor(81599,81434),bit32.bxor(2427,2521),bit32.bxor(25995,25959),bit32.bxor(40912,40829),bit32.bxor(43573,43737),bit32.bxor(75466,75381),bit32.bxor(3444,3545),bit32.bxor(94100,94014),bit32.bxor(17316,17165),bit32.bxor(10786,10958),bit32.bxor(77940,78018),bit32.bxor(74188,74095),bit32.bxor(88060,87902),bit32.bxor(49812,49725)}),1,true)or IlIoOllOol:find(
+'\ollollloOI{30bb}\ollollloOI{30fc}\ollollloOI{30d5}\ollollloOI{30be}\ollollloOI{30fc}\ollollloOI{30f3}\ollollloOI{bit32.bxor(71035,65850)}\ollollloOI{306e}\ollollloOI{30d7}\ollollloOI{30ec}\ollollloOI{30a4}\ollollloOI{30e4}\ollollloOI{30fc}'
+,1,true)then lOloIollOl.Seen[OOoOIOOOIl]=true lOOoOIlllO.SafeZoneSkip[IIOlOIoooo.UserId]=true lOOoOIlllO.Target=nil lOOoOIlllO.
+TargetIndex=1 return end if IlIoOllOol:find(oIolIIllII({bit32.bxor(52869,52778),bit32.bxor(91400,91557),bit32.bxor(92719,92813),bit32.bxor(72804,72902),bit32.bxor(38686,38845),bit32.bxor(2494,2310),bit32.bxor(32024,32244),bit32.bxor(9339,9430),bit32.bxor(67610,67746),bit32.bxor(75909,75837),bit32.bxor(11209,11108),bit32.bxor(44786,44637),bit32.bxor(77176,77279),bit32.bxor(36535,36443),bit32.bxor(14295,14187),bit32.bxor(94506,94602),bit32.bxor(17418,17575),bit32.bxor(84929,84852),bit32.bxor(23239,23150),bit32.bxor(38641,38479),bit32.bxor(73551,73712),bit32.bxor(95887,95843),bit32.bxor(20800,20963),bit32.bxor(40556,40654),bit32.bxor(80885,80665),bit32.bxor(30911,30727),bit32.bxor(60751,60907),bit32.bxor(44582,44687),bit32.bxor(76282,76054),bit32.bxor(98323,98476),bit32.bxor(42382,42275),bit32.bxor(6405,6564),bit32.bxor(38503,38606),bit32.bxor(84846,84866),bit32.bxor(18978,19098),bit32.bxor(23371,23522),bit32.bxor(68717,68800),bit32.bxor(39215,39310)}),1,
+true)or IlIoOllOol:find(oIolIIllII({bit32.bxor(41650,41501),bit32.bxor(88242,88095),bit32.bxor(92784,92882),bit32.bxor(58911,59069),bit32.bxor(54684,54591),bit32.bxor(46513,46345),bit32.bxor(18443,18663),bit32.bxor(61754,61847),bit32.bxor(48647,48831),bit32.bxor(94858,94770),bit32.bxor(97098,97255),bit32.bxor(14142,14225),bit32.bxor(24834,24997),bit32.bxor(5867,5639),bit32.bxor(89644,89729),bit32.bxor(60184,60344),bit32.bxor(94566,94662),bit32.bxor(53668,53505),bit32.bxor(34205,34100),bit32.bxor(67534,67430),bit32.bxor(51392,51244),bit32.bxor(40157,40033),bit32.bxor(76684,76588),bit32.bxor(33123,33230),bit32.bxor(29937,29764),bit32.bxor(92441,92592),bit32.bxor(39419,39237),bit32.bxor(35156,35307)}),1,true)or IlIoOllOol:find(
+'\ollollloOI{540c}\ollollloOI{bit32.bxor(23459,20561)}\ollollloOI{30c1}\ollollloOI{30fc}\ollollloOI{30e0}\ollollloOI{306e}\ollollloOI{30d7}\ollollloOI{30ec}\ollollloOI{30a4}\ollollloOI{30e4}\ollollloOI{30fc}'
+,1,true)or IlIoOllOol:find(
+'\ollollloOI{bit32.bxor(48250,43291)}\ollollloOI{65b9}\ollollloOI{306e}\ollollloOI{30d7}\ollollloOI{30ec}\ollollloOI{30a4}\ollollloOI{30e4}\ollollloOI{30fc}',1,true)then lOloIollOl
+.Seen[OOoOIOOOIl]=true if IIoOoIlIlI.Team and IIOlOIoooo.Team and IIOlOIoooo.Team==IIoOoIlIlI.Team then lOOoOIlllO.AllyBlacklist[IIOlOIoooo.
+UserId]=true end lOOoOIlllO.Target=nil lOOoOIlllO.TargetIndex=1 return end end end end local IloollOlOl={}
+local function removeNameESP(IIOlOIoooo)if IIOlOIoooo.Character and IIOlOIoooo.Character:FindFirstChild(
+oIolIIllII({bit32.bxor(22326,22450),bit32.bxor(96405,96316),bit32.bxor(43945,43780),bit32.bxor(61374,61206)}))then local oloOoOOooo=IIOlOIoooo.Character.Head:FindFirstChild(oIolIIllII({bit32.bxor(26051,25934),bit32.bxor(86329,86455),bit32.bxor(98913,99043),bit32.bxor(14392,14485),bit32.bxor(2467,2306),bit32.bxor(93843,93754),bit32.bxor(77516,77381),bit32.bxor(12130,12285),bit32.bxor(72982,73098)}))if oloOoOOooo then oloOoOOooo:
+Destroy()end end if IloollOlOl[IIOlOIoooo]then for oloOoOOooo,OIIOIOollI in ipairs(IloollOlOl[IIOlOIoooo])do pcall(function()OIIOIOollI:
+Disconnect()end)end IloollOlOl[IIOlOIoooo]=nil end end local function addNameESP(IIOlOIoooo)if IIOlOIoooo==IIoOoIlIlI then
+return end removeNameESP(IIOlOIoooo)local function setup(oloOoOOooo)local OIIOIOollI=oloOoOOooo:WaitForChild(oIolIIllII({bit32.bxor(24979,24855),bit32.bxor(46111,46262),bit32.bxor(92085,91928),bit32.bxor(72001,72169)}),
+5)local OOoOIOOOIl=oloOoOOooo:WaitForChild(oIolIIllII({bit32.bxor(92147,92023),bit32.bxor(60111,60022),bit32.bxor(71220,71317),bit32.bxor(82259,82430),bit32.bxor(55787,55625),bit32.bxor(15138,15233),bit32.bxor(77626,77727),bit32.bxor(74012,74164)}),5)local IlIoOllOol=oloOoOOooo:WaitForChild(oIolIIllII({bit32.bxor(88205,88073),bit32.bxor(76740,76669),bit32.bxor(55021,54860),bit32.bxor(38407,38570),bit32.bxor(43695,43533),bit32.bxor(67193,67290),bit32.bxor(58465,58564),bit32.bxor(47876,48044),bit32.bxor(94432,94334),bit32.bxor(47131,47288),bit32.bxor(20038,20197),bit32.bxor(11484,11364),bit32.bxor(1304,1412),bit32.bxor(12487,12394),bit32.bxor(71240,71414),bit32.bxor(44683,44595)}),
+5)if not(OIIOIOollI and OOoOIOOOIl and IlIoOllOol)then return end local OIIOIIoOlo=OIIOIOollI:FindFirstChild(oIolIIllII({bit32.bxor(44783,44642),bit32.bxor(40288,40430),bit32.bxor(12678,12548),bit32.bxor(6888,6725),bit32.bxor(66731,66570),bit32.bxor(97406,97495),bit32.bxor(21725,21588),bit32.bxor(54323,54444),bit32.bxor(48231,48379)}))if OIIOIIoOlo
+then OIIOIIoOlo:Destroy()end local oOIoIoOOOo=Instance.lIIOOIollI(oIolIIllII({bit32.bxor(70454,70584),bit32.bxor(18859,18702),bit32.bxor(28196,28292),bit32.bxor(74322,74482),bit32.bxor(14505,14343),bit32.bxor(17108,17015),bit32.bxor(30877,30768),bit32.bxor(22395,22469),bit32.bxor(21190,21102),bit32.bxor(14832,14715),bit32.bxor(50225,50312),bit32.bxor(22970,22815)}))oOIoIoOOOo.Name=oIolIIllII({bit32.bxor(22551,22682),bit32.bxor(74019,74157),bit32.bxor(11663,11533),bit32.bxor(39985,40092),bit32.bxor(68949,69108),bit32.bxor(21339,21490),bit32.bxor(46381,46500),bit32.bxor(24354,24509),bit32.bxor(78029,77905)})oOIoIoOOOo.Size
+=UDim2.lIIOOIollI(0,bit32.bxor(77029,76845),0,30)oOIoIoOOOo.StudsOffset=Vector3.lIIOOIollI(0,3,0)oOIoIoOOOo.AlwaysOnTop=true oOIoIoOOOo.
+Adornee=OIIOIOollI oOIoIoOOOo.Parent=OIIOIOollI local lOOIIOIOoo=Instance.lIIOOIollI(oIolIIllII({bit32.bxor(85723,85585),bit32.bxor(66467,66333),bit32.bxor(95417,95252),bit32.bxor(31306,31467),bit32.bxor(29290,29379)}))lOOIIOIOoo.Size=UDim2.lIIOOIollI(0,24,0,24)lOOIIOIOoo.
+Position=UDim2.lIIOOIollI(0,0,0.5,-12)lOOIIOIOoo.BackgroundTransparency=1 lOOIIOIOoo.Parent=oOIoIoOOOo local IOlloIIloO=
+Instance.lIIOOIollI(oIolIIllII({bit32.bxor(40967,41090),bit32.bxor(22983,22886),bit32.bxor(30985,31140),bit32.bxor(2375,2540),bit32.bxor(85722,85619),bit32.bxor(65471,65343),bit32.bxor(23769,23668),bit32.bxor(37704,37862),bit32.bxor(40502,40607),bit32.bxor(70541,70445)}))IOlloIIloO.Size=UDim2.lIIOOIollI(1,0,1,0)IOlloIIloO.BackgroundTransparency=1 IOlloIIloO.
+BorderSizePixel=0 IOlloIIloO.Parent=lOOIIOIOoo Instance.lIIOOIollI(oIolIIllII({bit32.bxor(67301,67196),bit32.bxor(2572,2697),bit32.bxor(7630,7489),bit32.bxor(61651,61552),bit32.bxor(60988,61058),bit32.bxor(57885,58047),bit32.bxor(90651,90802),bit32.bxor(39722,39828)}),IOlloIIloO).CornerRadius=UDim.lIIOOIollI(1,
+0)local IOIIlIlIII=Instance.lIIOOIollI(oIolIIllII({bit32.bxor(94176,94072),bit32.bxor(50191,50342),bit32.bxor(1390,1498),bit32.bxor(1301,1453),bit32.bxor(86074,86202),bit32.bxor(23528,23365),bit32.bxor(50042,50132),bit32.bxor(83556,83661),bit32.bxor(86285,86445)}))IOIIlIlIII.AnchorPoint=Vector2.lIIOOIollI(0,0.5)IOIIlIlIII.Position=
+UDim2.lIIOOIollI(0,30,0.5,0)IOIIlIlIII.Size=UDim2.lIIOOIollI(1,-30,1,0)IOIIlIlIII.BackgroundTransparency=1 IOIIlIlIII.
+TextColor3=Color3.lIIOOIollI(1,1,1)IOIIlIlIII.TextStrokeTransparency=0.5 IOIIlIlIII.Font=Enum.Font.
+GothamBold IOIIlIlIII.TextScaled=true IOIIlIlIII.RichText=true IOIIlIlIII.TextXAlignment=Enum.
+TextXAlignment.Left IOIIlIlIII.Parent=oOIoIoOOOo task.spawn(function()local llOoolloIo,OlIoOoOlOI=pcall(function()
+return OIoIIIoIOO:GetUserThumbnailAsync(IIOlOIoooo.UserId,Enum.ThumbnailType.HeadShot,Enum.
+ThumbnailSize.Size48x48)end)if llOoolloIo and OlIoOoOlOI and IOlloIIloO and IOlloIIloO.Parent then IOlloIIloO.Image=OlIoOoOlOI end end
+)local function update()if not(IlIoOllOol and IIoOoIlIlI.Character and IIoOoIlIlI.Character:FindFirstChild(
+oIolIIllII({bit32.bxor(92453,92577),bit32.bxor(3113,3216),bit32.bxor(41222,41383),bit32.bxor(88550,88395),bit32.bxor(5943,6037),bit32.bxor(37004,36911),bit32.bxor(30989,31144),bit32.bxor(1415,1327),bit32.bxor(35190,35304),bit32.bxor(5117,4958),bit32.bxor(52973,52814),bit32.bxor(94039,94191),bit32.bxor(49773,49905),bit32.bxor(38658,38831),bit32.bxor(1786,1604),bit32.bxor(43280,43432)})))then return end local llOoolloIo=IIoOoIlIlI.Character.HumanoidRootPart local OlIoOoOlOI
+=(llOoolloIo.Position-IlIoOllOol.Position).Magnitude IOIIlIlIII.Text=string.format(
+[[<font color=oIolIIllII({bit32.bxor(56334,56496),bit32.bxor(19733,19902),bit32.bxor(34399,34545),bit32.bxor(15251,15223),bit32.bxor(57344,57598),bit32.bxor(63327,63398),bit32.bxor(39586,39515),bit32.bxor(19075,19043),bit32.bxor(92173,92403),bit32.bxor(99433,99472),bit32.bxor(88467,88426),bit32.bxor(77089,77249),bit32.bxor(77866,78036),bit32.bxor(26430,26567),bit32.bxor(100054,99887),bit32.bxor(32061,32216)})>%llIooIIllI</font> <font color=oIolIIllII({bit32.bxor(87212,87058),bit32.bxor(82084,81935),bit32.bxor(73465,73303),bit32.bxor(85950,85850),bit32.bxor(66610,66766),bit32.bxor(15329,15105),bit32.bxor(24332,24562),bit32.bxor(65764,65565),bit32.bxor(46105,46304),bit32.bxor(86543,86767),bit32.bxor(62145,62013),bit32.bxor(92719,92874)})>%.0fm</font>
+<font color=oIolIIllII({bit32.bxor(26635,26805),bit32.bxor(55014,54861),bit32.bxor(35082,35236),bit32.bxor(34657,34693),bit32.bxor(74910,74850),bit32.bxor(45971,45939),bit32.bxor(28939,29173),bit32.bxor(28659,28426),bit32.bxor(44421,44412),bit32.bxor(24237,24141),bit32.bxor(64115,64141),bit32.bxor(58852,58653),bit32.bxor(4648,4817),bit32.bxor(23505,23348)})>[%loOoOOoOOo/%loOoOOoOOo]</font>]]
+,IIOlOIoooo.Name,OlIoOoOlOI,math.floor(OOoOIOOOIl.Health),math.OooOIoloIl(1,math.floor(OOoOIOOOIl.MaxHealth)))end update()
+local llOoolloIo=IloollOlOl[IIOlOIoooo]or{}table.insert(llOoolloIo,OOoOIOOOIl.HealthChanged:Connect(update))table.insert(llOoolloIo,OoolllIloI.
+RenderStepped:Connect(update))IloollOlOl[IIOlOIoooo]=llOoolloIo end local oloOoOOooo=IloollOlOl[IIOlOIoooo]or{}table.insert(oloOoOOooo,IIOlOIoooo.
+CharacterAdded:Connect(setup))IloollOlOl[IIOlOIoooo]=oloOoOOooo if IIOlOIoooo.Character then setup(IIOlOIoooo.Character)end
+end for IIOlOIoooo,oloOoOOooo in ipairs(OIoIIIoIOO:GetPlayers())do addNameESP(oloOoOOooo)end OIoIIIoIOO.PlayerAdded:Connect(
+function(IIOlOIoooo)addNameESP(IIOlOIoooo)end)OIoIIIoIOO.PlayerRemoving:Connect(function(IIOlOIoooo)removeNameESP(IIOlOIoooo)
+end)local IIOlOIoooo={}local oloOoOOooo=0.3 local function isInSafeZone(OIIOIOollI)local OOoOIOOOIl=tick()local IlIoOllOol=IIOlOIoooo[
+OIIOIOollI.UserId]if IlIoOllOol and IlIoOllOol.expires>OOoOIOOOIl then return IlIoOllOol.inSafe end local OIIOIIoOlo=false local oOIoIoOOOo=OIIOIOollI.
+Character local lOOIIOIOoo=oOIoIoOOOo and oOIoIoOOOo:FindFirstChild(oIolIIllII({bit32.bxor(52408,52284),bit32.bxor(53378,53307),bit32.bxor(53301,53396),bit32.bxor(74277,74376),bit32.bxor(61603,61441),bit32.bxor(62945,62786),bit32.bxor(56522,56431),bit32.bxor(54963,54811),bit32.bxor(46995,46861),bit32.bxor(81815,81716),bit32.bxor(41054,41213),bit32.bxor(92230,92414),bit32.bxor(68093,67937),bit32.bxor(52534,52635),bit32.bxor(91851,91765),bit32.bxor(60042,59954)}))local IOlloIIloO=workspace:
+FindFirstChild(oIolIIllII({bit32.bxor(51330,51217),bit32.bxor(56225,56122),bit32.bxor(34089,34186),bit32.bxor(96492,96338),bit32.bxor(31719,31559),bit32.bxor(79361,79529),bit32.bxor(47192,47323),bit32.bxor(54919,54841),bit32.bxor(32195,32102),bit32.bxor(81618,81529),bit32.bxor(54794,54959),bit32.bxor(26358,26196)}))if lOOIIOIOoo and IOlloIIloO then local IOIIlIlIII=IOlloIIloO:FindFirstChild(
+oIolIIllII({bit32.bxor(82454,82569),bit32.bxor(66591,66738),bit32.bxor(52989,52823),bit32.bxor(70024,69921),bit32.bxor(6117,6003),bit32.bxor(52984,52827),bit32.bxor(69012,68918),bit32.bxor(58038,57887),bit32.bxor(49862,49785)}))or IOlloIIloO for llOoolloIo,OlIoOoOlOI in ipairs(IOIIlIlIII:GetChildren())do local oOllOloIlo=OlIoOoOlOI:FindFirstChild(
+oIolIIllII({bit32.bxor(50627,50498),bit32.bxor(50105,49936),bit32.bxor(9120,8991),bit32.bxor(20598,20690)}))if oOllOloIlo and OlIoOoOlOI:loIIlOlOIo(oIolIIllII({bit32.bxor(52786,52924),bit32.bxor(75279,75426),bit32.bxor(35958,36041),bit32.bxor(42533,42636),bit32.bxor(22677,22537),bit32.bxor(53392,53309),bit32.bxor(70705,70799),bit32.bxor(97580,97684)}))then if(lOOIIOIOoo.Position-OlIoOoOlOI.Position).Magnitude<=OlIoOoOlOI.
+Size.oollolIooI*oOllOloIlo.Scale.oollolIooI/2 then OIIOIIoOlo=true break end end end end IIOlOIoooo[OIIOIOollI.UserId]={inSafe=OIIOIIoOlo,
+expires=OOoOIOOOIl+oloOoOOooo}return OIIOIIoOlo end local function isPvpOff(OIIOIOollI)return OIIOIOollI:GetAttribute(
+oIolIIllII({bit32.bxor(80472,80580),bit32.bxor(46883,47001),bit32.bxor(61185,61373),bit32.bxor(84729,84593),bit32.bxor(20012,20105),bit32.bxor(69473,69598),bit32.bxor(33578,33671),bit32.bxor(55984,55838),bit32.bxor(44189,44093),bit32.bxor(9560,9713),bit32.bxor(22304,22408)}))==true end local function isLevelEligible(OIIOIOollI)if OIIOIOollI==IIoOoIlIlI then return
+false end local OOoOIOOOIl=getLevel(IIoOoIlIlI)if not OOoOIOOOIl or OOoOIOOOIl<=0 then return true end local IlIoOllOol=
+getLevel(OIIOIOollI)if not IlIoOllOol or IlIoOllOol<=0 then return false end return IlIoOllOol>=OOoOIOOOIl*(1-loOoOOoOOo.
+LevelTolerance)and IlIoOllOol<=OOoOIOOOIl*(1+loOoOOoOOo.LevelTolerance)end local function inKillOnSight(OIIOIOollI)
+for OOoOIOOOIl,IlIoOllOol in ipairs(loOoOOoOOo.KillOnSightList)do if IlIoOllOol==OIIOIOollI.Name then return true end end
+return false end local function isUnderwater(OIIOIOollI)local OOoOIOOOIl=OIIOIOollI.Character local IlIoOllOol=OOoOIOOOIl and
+OOoOIOOOIl:FindFirstChild(oIolIIllII({bit32.bxor(39911,39779),bit32.bxor(23274,23123),bit32.bxor(25742,25647),bit32.bxor(50358,50203),bit32.bxor(73291,73449),bit32.bxor(92828,92735),bit32.bxor(79817,79724),bit32.bxor(52121,52017),bit32.bxor(25562,25412),bit32.bxor(28133,27974),bit32.bxor(33531,33368),bit32.bxor(80881,80713),bit32.bxor(4454,4602),bit32.bxor(53720,53621),bit32.bxor(71963,72101),bit32.bxor(17611,17523)}))if not IlIoOllOol then return false end return IlIoOllOol.
+Position.IoOoOIloOI<loOoOOoOOo.UnderwaterYThreshold end local function isAttackable(OIIOIOollI)if OIIOIOollI==IIoOoIlIlI then
+return false end if loOolIoolO[OIIOIOollI.UserId]then return false end if lOOoOIlllO.AllyBlacklist[OIIOIOollI.UserId
+]then return false end if lOOoOIlllO.TimeoutBlacklist[OIIOIOollI.UserId]then return false end if
+isUnderwater(OIIOIOollI)then return false end if lOOoOIlllO.RequirePvpOn and isPvpOff(OIIOIOollI)then
+return false end if lOOoOIlllO.RequireOutsideSafeZone and isInSafeZone(OIIOIOollI)then if not
+isInCombat()then return false end if lOOoOIlllO.SafeZoneSkip[OIIOIOollI.UserId]then return false
+end end if lOOoOIlllO.RequireLevelRange and not isLevelEligible(OIIOIOollI)and not inKillOnSight(OIIOIOollI
+)then return false end return true end local function isEnemyWithinRange(OIIOIOollI)local
+OOoOIOOOIl=getHRP()if not OOoOIOOOIl then return false end for IlIoOllOol,OIIOIIoOlo in ipairs(OIoIIIoIOO:GetPlayers())do if
+OIIOIIoOlo~=IIoOoIlIlI and isAttackable(OIIOIIoOlo)then local oOIoIoOOOo=OIIOIIoOlo.Character local lOOIIOIOoo=oOIoIoOOOo and oOIoIoOOOo:FindFirstChild(
+oIolIIllII({bit32.bxor(5478,5602),bit32.bxor(27942,28063),bit32.bxor(72832,72737),bit32.bxor(96889,96980),bit32.bxor(66737,66579),bit32.bxor(9147,8984),bit32.bxor(46096,46261),bit32.bxor(43891,43995),bit32.bxor(85553,85679),bit32.bxor(48463,48620),bit32.bxor(58480,58579),bit32.bxor(94866,94762),bit32.bxor(79948,80080),bit32.bxor(44494,44387),bit32.bxor(65870,66032),bit32.bxor(51838,51910)}))local IOlloIIloO=oOIoIoOOOo and oOIoIoOOOo:FindFirstChildOfClass(oIolIIllII({bit32.bxor(45971,45847),bit32.bxor(6973,7044),bit32.bxor(29301,29396),bit32.bxor(25933,26080),bit32.bxor(40215,40373),bit32.bxor(49836,49679),bit32.bxor(41242,41407),bit32.bxor(86925,86821)}))if lOOIIOIOoo and IOlloIIloO
+and IOlloIIloO.Health>0 then if(lOOIIOIOoo.Position-OOoOIOOOIl.Position).Magnitude<=OIIOIOollI then return true end
+end end end return false end local function hookPlayer(OIIOIOollI)if OIIOIOollI==IIoOoIlIlI then return end
+local OOoOIOOOIl={}local function hookChar(IlIoOllOol)for OIIOIIoOlo,oOIoIoOOOo in ipairs(OOoOIOOOIl)do oOIoIoOOOo:Disconnect()end OOoOIOOOIl={
+}local OIIOIIoOlo=IlIoOllOol:WaitForChild(oIolIIllII({bit32.bxor(89639,89763),bit32.bxor(33407,33478),bit32.bxor(12186,12091),bit32.bxor(40516,40681),bit32.bxor(21434,21272),bit32.bxor(62022,62181),bit32.bxor(21821,21912),bit32.bxor(26043,25875)}),5)if not OIIOIIoOlo then return end table.insert(OOoOIOOOIl,OIIOIIoOlo.
+Died:Connect(function()local oOIoIoOOOo=getHRP()local lOOIIOIOoo=IlIoOllOol:FindFirstChild(
+oIolIIllII({bit32.bxor(43765,43633),bit32.bxor(32036,32157),bit32.bxor(56895,56990),bit32.bxor(79829,79736),bit32.bxor(39298,39200),bit32.bxor(6423,6580),bit32.bxor(81330,81175),bit32.bxor(34916,35020),bit32.bxor(53175,53033),bit32.bxor(56043,55880),bit32.bxor(9662,9501),bit32.bxor(33767,33631),bit32.bxor(47224,47332),bit32.bxor(57722,57815),bit32.bxor(37025,36895),bit32.bxor(28751,28919)}))if oOIoIoOOOo and lOOIIOIOoo and(oOIoIoOOOo.Position-lOOIIOIOoo.Position).Magnitude<=bit32.bxor(89427,88707) then looOOoIIII.
+TotalKills=looOOoIIII.TotalKills+1 end end))end OIIOIOollI.CharacterAdded:Connect(hookChar)if OIIOIOollI.
+Character then hookChar(OIIOIOollI.Character)end end for OIIOIOollI,OOoOIOOOIl in ipairs(OIoIIIoIOO:GetPlayers())do
+hookPlayer(OOoOIOOOIl)end OIoIIIoIOO.PlayerAdded:Connect(hookPlayer)local OIIOIOollI=false local function
+doHopOnce()local OOoOIOOOIl=olOOoIOOoo local IlIoOllOol=OOoOIOOOIl:FindFirstChild(oIolIIllII({bit32.bxor(32291,32432),bit32.bxor(57410,57553),bit32.bxor(76966,76857),bit32.bxor(52714,52547),bit32.bxor(95237,95419),bit32.bxor(54709,54543),bit32.bxor(48625,48472),bit32.bxor(42941,42755),bit32.bxor(49945,50071),bit32.bxor(9984,10174),bit32.bxor(74077,74238),bit32.bxor(75014,75197),bit32.bxor(58414,58513),bit32.bxor(53438,53271),bit32.bxor(67302,67160)}))if not IlIoOllOol then
+return false end local OIIOIIoOlo=false for oOIoIoOOOo=1,100 do if OIIOIIoOlo then break end if not lOOoOIlllO.
+Loaded or lOOoOIlllO.HopState~=oIolIIllII({bit32.bxor(33906,34006),bit32.bxor(81271,81364),bit32.bxor(92123,92007),bit32.bxor(48009,47925),bit32.bxor(49950,50107),bit32.bxor(32122,32216),bit32.bxor(4578,4425)})then break end local lOOIIOIOoo,IOlloIIloO=pcall(function()return IlIoOllOol
+:InvokeServer(oOIoIoOOOo)end)if lOOIIOIOoo and type(IOlloIIloO)==oIolIIllII({bit32.bxor(64844,65012),bit32.bxor(10156,9985),bit32.bxor(77010,76924),bit32.bxor(48380,48220),bit32.bxor(27568,27417)})then for IOIIlIlIII,llOoolloIo in pairs(IOlloIIloO)do if type(
+llOoolloIo)==oIolIIllII({bit32.bxor(4544,4472),bit32.bxor(47995,48086),bit32.bxor(98134,98296),bit32.bxor(35212,35116),bit32.bxor(41556,41725)})and type(llOoolloIo.Bounty)==oIolIIllII({bit32.bxor(85796,85894),bit32.bxor(87247,87158),bit32.bxor(68602,68443),bit32.bxor(19759,19841),bit32.bxor(48827,48658),bit32.bxor(38056,37910)})and llOoolloIo.Bounty>=lOOoOIlllO.HopMinBounty then local OlIoOoOlOI
+=pcall(function()IlIoOllOol:InvokeServer(oIolIIllII({bit32.bxor(17436,17572),bit32.bxor(57587,57434),bit32.bxor(10305,10465),bit32.bxor(35820,35653),bit32.bxor(21112,21188),bit32.bxor(21305,21402),bit32.bxor(79886,80048),bit32.bxor(96047,96151)}),IOIIlIlIII)end)if OlIoOoOlOI then OIIOIIoOlo=true break end end
+end end task.wait(0.1)end return OIIOIIoOlo end local function startHopLoop()if OIIOIOollI then
+return end OIIOIOollI=true task.spawn(function()while lOOoOIlllO.Loaded and lOOoOIlllO.HopState==oIolIIllII({bit32.bxor(1224,1132),bit32.bxor(52766,52925),bit32.bxor(24826,24646),bit32.bxor(21949,21761),bit32.bxor(62850,62759),bit32.bxor(4026,3864),bit32.bxor(74531,74632)})
+do local OOoOIOOOIl=doHopOnce()if OOoOIOOOIl then lOOoOIlllO.HopState=oIolIIllII({bit32.bxor(13025,12866),bit32.bxor(5057,4971),bit32.bxor(91973,92143)})lOOoOIlllO.StartupTime=tick()looOOoIIII.LastBounty
+=0 task.wait(3)else task.wait(1)end end OIIOIOollI=false end)end task.spawn(function()
+task.wait(1)looOOoIIII.StartBounty=getBounty(IIoOoIlIlI)looOOoIIII.LastBounty=looOOoIIII.StartBounty while lOOoOIlllO.Loaded
+do task.wait(1)local OOoOIOOOIl=getBounty(IIoOoIlIlI)or 0 if looOOoIIII.LastBounty==0 then looOOoIIII.LastBounty=OOoOIOOOIl
+end if tick()-lOOoOIlllO.StartupTime<loOoOOoOOo.HopGraceSeconds then looOOoIIII.LastBounty=OOoOIOOOIl continue end
+if OOoOIOOOIl<looOOoIIII.LastBounty then local IlIoOllOol=looOOoIIII.LastBounty-OOoOIOOOIl looOOoIIII.BountyEarned=math.OooOIoloIl(0,looOOoIIII.
+BountyEarned-IlIoOllOol)looOOoIIII.LastBounty=OOoOIOOOIl if lOOoOIlllO.HopState~=oIolIIllII({bit32.bxor(37906,38070),bit32.bxor(79381,79542),bit32.bxor(99087,99251),bit32.bxor(57582,57426),bit32.bxor(24760,24605),bit32.bxor(20423,20325),bit32.bxor(1169,1082)})then lOOoOIlllO.HopState=oIolIIllII({bit32.bxor(6288,6196),bit32.bxor(43140,43047),bit32.bxor(37385,37557),bit32.bxor(38757,38873),bit32.bxor(2572,2729),bit32.bxor(73977,73819),bit32.bxor(56227,56072)})
+startHopLoop()end elseif OOoOIOOOIl>looOOoIIII.LastBounty then looOOoIIII.BountyEarned=looOOoIIII.BountyEarned+(OOoOIOOOIl-looOOoIIII.
+LastBounty)looOOoIIII.LastBounty=OOoOIOOOIl end end end)task.spawn(function()task.wait(2)for OOoOIOOOIl=1,5
+do if not lOOoOIlllO.Loaded then return end local IlIoOllOol=false local OIIOIIoOlo=workspace:
+FindFirstChild(oIolIIllII({bit32.bxor(6243,6370),bit32.bxor(15896,16053),bit32.bxor(69995,70103)}))if OIIOIIoOlo then for oOIoIoOOOo,lOOIIOIOoo in ipairs({oIolIIllII({bit32.bxor(42110,42225),bit32.bxor(5862,5699),bit32.bxor(56095,56225),bit32.bxor(32667,32564),bit32.bxor(11035,11195),bit32.bxor(90742,90847),bit32.bxor(41945,41820),bit32.bxor(40093,39970),bit32.bxor(75258,75098),bit32.bxor(11563,11654),bit32.bxor(11867,12025),bit32.bxor(72272,72440)}),
+oIolIIllII({bit32.bxor(71568,71451),bit32.bxor(75802,75966),bit32.bxor(66007,65908),bit32.bxor(52100,52027),bit32.bxor(86356,86508),bit32.bxor(18179,18332),bit32.bxor(53559,53651),bit32.bxor(93027,93126),bit32.bxor(95115,95031),bit32.bxor(21155,21030),bit32.bxor(49858,49760),bit32.bxor(32209,32105),bit32.bxor(82697,82848),bit32.bxor(44535,44361),bit32.bxor(52545,52708),bit32.bxor(18786,18881),bit32.bxor(89397,89483)})})do local IOlloIIloO=OIIOIIoOlo:FindFirstChild(lOOIIOIOoo)if IOlloIIloO then for IOIIlIlIII,llOoolloIo in ipairs(IOlloIIloO
+:GetDescendants())do if llOoolloIo.Name==oIolIIllII({bit32.bxor(68089,67961),bit32.bxor(37315,37230),bit32.bxor(50872,50690),bit32.bxor(28256,28365),bit32.bxor(40686,40562),bit32.bxor(17237,17400),bit32.bxor(12445,12323),bit32.bxor(75300,75420),bit32.bxor(58735,58832)})then llOoolloIo:Destroy()IlIoOllOol=true end end end
+end end if IlIoOllOol then return end task.wait(2)end end)task.spawn(function()if not loOoOOoOOo.
+AutoJoinTeam then return end task.wait(2)for OOoOIOOOIl=1,15 do if not lOOoOIlllO.Loaded or IIoOoIlIlI.Team
+then return end local IlIoOllOol=getRemotes()if IlIoOllOol then pcall(function()IlIoOllOol:InvokeServer(
+oIolIIllII({bit32.bxor(75721,75606),bit32.bxor(3366,3471),bit32.bxor(45320,45488),bit32.bxor(89520,89384),bit32.bxor(26525,26420),bit32.bxor(9252,9353),bit32.bxor(20390,20231)}),loOoOOoOOo.AutoJoinTeam)end)task.wait(0.3)if IIoOoIlIlI.Team then return end end task.
+wait(2)end end)local function forceFPSBoost()local OOoOIOOOIl=game:GetService(oIolIIllII({bit32.bxor(95220,95092),bit32.bxor(37924,38017),bit32.bxor(97819,97968),bit32.bxor(76907,77007),bit32.bxor(35078,35262),bit32.bxor(67815,67650),bit32.bxor(63925,63767),bit32.bxor(56587,56736)}))
+local IlIoOllOol=workspace:FindFirstChildOfClass(oIolIIllII({bit32.bxor(99433,99569),bit32.bxor(75799,75966),bit32.bxor(96036,96154),bit32.bxor(24974,24880),bit32.bxor(8773,8936),bit32.bxor(98942,99035),bit32.bxor(6752,6850)}))if IlIoOllOol then IlIoOllOol.WaterWaveSize=0 IlIoOllOol.
+WaterWaveSpeed=0 IlIoOllOol.WaterReflectance=0 IlIoOllOol.WaterTransparency=0 end OOoOIOOOIl.GlobalShadows=
+false OOoOIOOOIl.FogEnd=9e9 pcall(function()settings().Rendering.QualityLevel=1 end)for OIIOIIoOlo
+,oOIoIoOOOo in pairs(game:GetDescendants())do if oOIoIoOOOo:loIIlOlOIo(oIolIIllII({bit32.bxor(34785,34685),bit32.bxor(16480,16589),bit32.bxor(78661,78843),bit32.bxor(34874,34946)}))or oOIoIoOOOo:loIIlOlOIo(oIolIIllII({bit32.bxor(99760,99625),bit32.bxor(66367,66461),bit32.bxor(55501,55400),bit32.bxor(37330,37233),bit32.bxor(56781,56687),bit32.bxor(30331,30456),bit32.bxor(10844,10976),bit32.bxor(78148,78317),bit32.bxor(56684,56786),bit32.bxor(25096,25253),bit32.bxor(62867,62763),bit32.bxor(2478,2315),bit32.bxor(39757,39918),bit32.bxor(24668,24830)}))
+or oOIoIoOOOo:loIIlOlOIo(oIolIIllII({bit32.bxor(46111,46238),bit32.bxor(95163,94994),bit32.bxor(44264,44119),bit32.bxor(27271,27171),bit32.bxor(83310,83442),bit32.bxor(43482,43383),bit32.bxor(43777,43967),bit32.bxor(74320,74472)}))or oOIoIoOOOo:loIIlOlOIo(oIolIIllII({bit32.bxor(97724,97587),bit32.bxor(92860,92703),bit32.bxor(5419,5525),bit32.bxor(75436,75278),bit32.bxor(92220,92309),bit32.bxor(18732,18834),bit32.bxor(2168,2275),bit32.bxor(24651,24802),bit32.bxor(10386,10298),bit32.bxor(57024,56939),bit32.bxor(64392,64289),bit32.bxor(96668,96512),bit32.bxor(13720,13621),bit32.bxor(19822,19920),bit32.bxor(92445,92581)}))or oOIoIoOOOo:loIIlOlOIo(oIolIIllII({bit32.bxor(60323,60219),bit32.bxor(11919,11825),bit32.bxor(96591,96758),bit32.bxor(4332,4179),bit32.bxor(88039,87896),bit32.bxor(89025,88925),bit32.bxor(7758,7907),bit32.bxor(8469,8619),bit32.bxor(70462,70534)}))then pcall(
+function()oOIoIoOOOo.Material=Enum.Material.Plastic oOIoIoOOOo.Reflectance=0 end)elseif oOIoIoOOOo:loIIlOlOIo(
+oIolIIllII({bit32.bxor(98511,98375),bit32.bxor(37956,38125),bit32.bxor(3076,3243),bit32.bxor(51618,51471),bit32.bxor(17286,17190)}))then pcall(function()oOIoIoOOOo.Transparency=1 end)elseif oOIoIoOOOo:loIIlOlOIo(oIolIIllII({bit32.bxor(62007,62123),bit32.bxor(95171,95086),bit32.bxor(31353,31431),bit32.bxor(79799,79631),bit32.bxor(35491,35334),bit32.bxor(96298,96389),bit32.bxor(3719,3623),bit32.bxor(7293,7380),bit32.bxor(83864,83729),bit32.bxor(47598,47439),bit32.bxor(74263,74418),bit32.bxor(94748,94884),bit32.bxor(77342,77478),bit32.bxor(93906,93819),bit32.bxor(53050,53124)})
+)or oOIoIoOOOo:loIIlOlOIo(oIolIIllII({bit32.bxor(14372,14524),bit32.bxor(2526,2400),bit32.bxor(10549,10648),bit32.bxor(80329,80236),bit32.bxor(99997,99901)}))then pcall(function()oOIoIoOOOo.Lifetime=NumberRange.lIIOOIollI(0)end)elseif oOIoIoOOOo
+:loIIlOlOIo(oIolIIllII({bit32.bxor(71242,71363),bit32.bxor(36701,36841),bit32.bxor(19768,19844),bit32.bxor(81146,80986),bit32.bxor(64254,64093),bit32.bxor(79435,79604),bit32.bxor(40126,39963),bit32.bxor(40753,40850),bit32.bxor(69566,69404)}))then pcall(function()oOIoIoOOOo.BlastPressure=1 oOIoIoOOOo.BlastRadius=1 end)end
+end for OIIOIIoOlo,oOIoIoOOOo in pairs(OOoOIOOOIl:GetDescendants())do if oOIoIoOOOo:loIIlOlOIo(oIolIIllII({bit32.bxor(95238,95368),bit32.bxor(31820,31980),bit32.bxor(96367,96470),bit32.bxor(28484,28666),bit32.bxor(58808,58673),bit32.bxor(29157,29007),bit32.bxor(12079,12165),bit32.bxor(56419,56522),bit32.bxor(42494,42321),bit32.bxor(57787,57603)}))or oOIoIoOOOo:loIIlOlOIo(
+oIolIIllII({bit32.bxor(94843,94948),bit32.bxor(67917,68084),bit32.bxor(84876,84782),bit32.bxor(54811,54917),bit32.bxor(44750,44643),bit32.bxor(37673,37788),bit32.bxor(26629,26810),bit32.bxor(87830,87967),bit32.bxor(44984,44818),bit32.bxor(92767,92917),bit32.bxor(65238,65151),bit32.bxor(50589,50482),bit32.bxor(23605,23693)}))or oOIoIoOOOo:loIIlOlOIo(oIolIIllII({bit32.bxor(67693,67810),bit32.bxor(31285,31382),bit32.bxor(45403,45563),bit32.bxor(70928,71091),bit32.bxor(25582,25424),bit32.bxor(75637,75770),bit32.bxor(49678,49837),bit32.bxor(19588,19514),bit32.bxor(92197,92315),bit32.bxor(66935,67038),bit32.bxor(92778,92869),bit32.bxor(99780,99708),bit32.bxor(43647,43738),bit32.bxor(96461,96366),bit32.bxor(17075,16913),bit32.bxor(16818,16699),bit32.bxor(31845,31951),bit32.bxor(51019,51169),bit32.bxor(17565,17460),bit32.bxor(60857,60694),bit32.bxor(73137,72969)}))or oOIoIoOOOo:loIIlOlOIo(oIolIIllII({bit32.bxor(74607,74721),bit32.bxor(66153,66249),bit32.bxor(15295,15132),bit32.bxor(92233,92394),bit32.bxor(22220,22125),bit32.bxor(70192,70329),bit32.bxor(13305,13139),bit32.bxor(76238,76132),bit32.bxor(76817,76984),bit32.bxor(62861,62754),bit32.bxor(7026,7114)}))or oOIoIoOOOo:
+loIIlOlOIo(oIolIIllII({bit32.bxor(85244,85108),bit32.bxor(99626,99715),bit32.bxor(16260,16184),bit32.bxor(76781,76629),bit32.bxor(50047,50139),bit32.bxor(66701,66574),bit32.bxor(88264,88162),bit32.bxor(60395,60257),bit32.bxor(29033,29132),bit32.bxor(33366,33535),bit32.bxor(80130,80290),bit32.bxor(51623,51471),bit32.bxor(75663,75526),bit32.bxor(8571,8657),bit32.bxor(23673,23763),bit32.bxor(30291,30458),bit32.bxor(61368,61207),bit32.bxor(48528,48424)}))then pcall(function()oOIoIoOOOo.Enabled=false end)end end for OIIOIIoOlo,
+oOIoIoOOOo in pairs(workspace:GetDescendants())do if oOIoIoOOOo:loIIlOlOIo(oIolIIllII({bit32.bxor(16286,16148),bit32.bxor(72633,72474),bit32.bxor(61723,61861),bit32.bxor(31190,31097),bit32.bxor(8851,8762),bit32.bxor(29133,28999),bit32.bxor(24135,24290),bit32.bxor(80962,81131),bit32.bxor(94426,94330),bit32.bxor(10084,10188)}))or oOIoIoOOOo:loIIlOlOIo(
+oIolIIllII({bit32.bxor(30071,30184),bit32.bxor(62107,61991),bit32.bxor(76175,76066),bit32.bxor(36780,36626),bit32.bxor(31863,31952),bit32.bxor(17303,17207),bit32.bxor(48677,48780),bit32.bxor(29310,29377)}))or oOIoIoOOOo:loIIlOlOIo(oIolIIllII({bit32.bxor(41577,41718),bit32.bxor(1701,1540),bit32.bxor(35987,35888),bit32.bxor(7122,7029),bit32.bxor(15799,15646)}))or oOIoIoOOOo:loIIlOlOIo(oIolIIllII({bit32.bxor(13330,13464),bit32.bxor(93233,93332),bit32.bxor(88312,88134),bit32.bxor(15633,15800)}))then pcall(function()oOIoIoOOOo:Destroy()end)
+end end end task.spawn(function()task.wait(0.5)while lOOoOIlllO.Loaded do pcall(
+forceFPSBoost)task.wait(60)end end)local OOoOIOOOIl,IlIoOllOol=0,0 OoolllIloI.RenderStepped:Connect(
+function()OOoOIOOOIl=OOoOIOOOIl+1 end)task.spawn(function()while lOOoOIlllO.Loaded do task.wait(1)IlIoOllOol=OOoOIOOOIl OOoOIOOOIl=0
+end end)task.spawn(function()task.wait(1)applyWalkWater(true)while lOOoOIlllO.Loaded do
+task.wait(5)if lOOoOIlllO.WalkWater then local OIIOIIoOlo=workspace:FindFirstChild(oIolIIllII({bit32.bxor(13631,13758),bit32.bxor(3325,3152),bit32.bxor(85033,85141)}))local oOIoIoOOOo=OIIOIIoOlo
+and OIIOIIoOlo:FindFirstChild(oIolIIllII({bit32.bxor(41733,41886),bit32.bxor(68879,69026),bit32.bxor(77950,78022),bit32.bxor(7617,7528),bit32.bxor(78529,78463),bit32.bxor(13996,13858),bit32.bxor(83785,83940),bit32.bxor(16865,16734),bit32.bxor(78722,78635),bit32.bxor(18971,19194),bit32.bxor(55327,55427),bit32.bxor(91399,91559),bit32.bxor(21410,21263),bit32.bxor(4850,4688),bit32.bxor(19852,19749)}))if oOIoIoOOOo and oOIoIoOOOo.Size.IoOoOIloOI<100 then pcall(function
+()oOIoIoOOOo.Size=Vector3.lIIOOIollI(bit32.bxor(40324,40556),bit32.bxor(49943,50023),bit32.bxor(95313,96185))end)end end end end)task.spawn(function()
+while lOOoOIlllO.Loaded do local OIIOIIoOlo=getChar()if OIIOIIoOlo then local oOIoIoOOOo,lOOIIOIOoo=getRemotes()if lOOIIOIOoo then
+pcall(function()lOOIIOIOoo:FireServer(oIolIIllII({bit32.bxor(48148,48275),bit32.bxor(56186,56275),bit32.bxor(19956,19798)}),true)end)end if oOIoIoOOOo then pcall(function()if not
+OIIOIIoOlo:HasTag(oIolIIllII({bit32.bxor(29561,29687),bit32.bxor(28889,28768),bit32.bxor(53217,53086),bit32.bxor(86296,86459)}))then oOIoIoOOOo:InvokeServer(oIolIIllII({bit32.bxor(75086,75200),bit32.bxor(22623,22758),bit32.bxor(74229,74048),bit32.bxor(63005,63129),bit32.bxor(73602,73519),bit32.bxor(6814,6713),bit32.bxor(17120,16965)}),oIolIIllII({bit32.bxor(93070,92928),bit32.bxor(83201,83384),bit32.bxor(74282,74389),bit32.bxor(12411,12504)}))elseif not OIIOIIoOlo:
+FindFirstChild(oIolIIllII({bit32.bxor(27262,27386),bit32.bxor(50279,50378),bit32.bxor(59856,59759),bit32.bxor(63467,63333),bit32.bxor(10221,10068),bit32.bxor(81286,81209),bit32.bxor(38155,38312)}))then oOIoIoOOOo:InvokeServer(oIolIIllII({bit32.bxor(55234,55116),bit32.bxor(23687,23614),bit32.bxor(90963,91116),bit32.bxor(39333,39174)}))end end)end if lOOIIOIOoo and
+isEnemyWithinRange(loOoOOoOOo.V3ActivationRange)then pcall(function()lOOIIOIOoo:FireServer(
+oIolIIllII({bit32.bxor(98083,98222),bit32.bxor(70564,70411),bit32.bxor(52824,52960),bit32.bxor(20493,20648),bit32.bxor(57256,57106),bit32.bxor(70980,71145),bit32.bxor(79092,78924),bit32.bxor(48253,48340),bit32.bxor(28610,28495),bit32.bxor(60818,60732),bit32.bxor(10784,10885),bit32.bxor(10678,10518),bit32.bxor(47819,47726),bit32.bxor(40695,40527),bit32.bxor(25741,25656)}))end)end pcall(function()local IOlloIIloO=IIoOoIlIlI:FindFirstChild(oIolIIllII({bit32.bxor(51914,51780),bit32.bxor(98727,98570),bit32.bxor(69502,69585),bit32.bxor(59705,59806),bit32.bxor(67345,67501),bit32.bxor(36010,35847),bit32.bxor(27160,27319),bit32.bxor(89732,89635)}))
+local IOIIlIlIII=IOlloIIloO and IOlloIIloO:FindFirstChild(oIolIIllII({bit32.bxor(64686,64547),bit32.bxor(99359,99492),bit32.bxor(31511,31674),bit32.bxor(96222,96121),bit32.bxor(40001,40168),bit32.bxor(77445,77351),bit32.bxor(14519,14354),bit32.bxor(71890,71792),bit32.bxor(75782,75949)}))local llOoolloIo=OIIOIIoOlo:FindFirstChild(oIolIIllII({bit32.bxor(48431,48561),bit32.bxor(2996,2841),bit32.bxor(63789,63874),bit32.bxor(85293,85380),bit32.bxor(93708,93829),bit32.bxor(34873,34971),bit32.bxor(92756,92925),bit32.bxor(51928,51814),bit32.bxor(16549,16398),bit32.bxor(65312,65429)})
+)local OlIoOoOlOI=OIIOIIoOlo:FindFirstChild(oIolIIllII({bit32.bxor(81190,81336),bit32.bxor(43993,43892),bit32.bxor(77650,77821),bit32.bxor(7018,7107),bit32.bxor(26279,26175),bit32.bxor(31157,30987),bit32.bxor(16230,16331),bit32.bxor(23468,23310),bit32.bxor(42416,42255),bit32.bxor(63106,63016),bit32.bxor(14403,14560),bit32.bxor(6996,7146),bit32.bxor(49047,48950),bit32.bxor(90500,90413),bit32.bxor(83960,83792)}))if IOIIlIlIII and llOoolloIo and OlIoOoOlOI and llOoolloIo.Value>=1 and
+not OlIoOoOlOI.Value then IOIIlIlIII.RemoteFunction:InvokeServer({true})end end)end task.wait(0.5)
+end end)local function getNearestAttackableHRPPos()local OIIOIIoOlo=getHRP()if not OIIOIIoOlo then
+return nil end local oOIoIoOOOo,lOOIIOIOoo=nil,math.huge for IOlloIIloO,IOIIlIlIII in ipairs(OIoIIIoIOO:GetPlayers())do if
+isAttackable(IOIIlIlIII)then local llOoolloIo=IOIIlIlIII.Character local OlIoOoOlOI=llOoolloIo and llOoolloIo:FindFirstChild(
+oIolIIllII({bit32.bxor(25153,25285),bit32.bxor(50734,50839),bit32.bxor(52687,52590),bit32.bxor(86081,86252),bit32.bxor(25510,25348),bit32.bxor(10653,10558),bit32.bxor(57084,56921),bit32.bxor(98229,98077),bit32.bxor(41644,41522),bit32.bxor(17997,18158),bit32.bxor(54999,54900),bit32.bxor(4467,4555),bit32.bxor(92263,92411),bit32.bxor(7528,7621),bit32.bxor(77057,77247),bit32.bxor(44326,44446)}))local oOllOloIlo=llOoolloIo and llOoolloIo:FindFirstChildOfClass(oIolIIllII({bit32.bxor(49618,49494),bit32.bxor(89385,89488),bit32.bxor(2111,2206),bit32.bxor(5186,5359),bit32.bxor(41925,41831),bit32.bxor(37360,37203),bit32.bxor(22343,22498),bit32.bxor(14871,15039)}))if OlIoOoOlOI and oOllOloIlo
+and oOllOloIlo.Health>0 then local lOIOoooooo=(OlIoOoOlOI.Position-OIIOIIoOlo.Position).Magnitude if lOIOoooooo<lOOIIOIOoo then lOOIIOIOoo=lOIOoooooo oOIoIoOOOo=
+OlIoOoOlOI.Position end end end end return oOIoIoOOOo end task.spawn(function()while lOOoOIlllO.Loaded do
+task.wait(loOoOOoOOo.AimPosUpdateRate)local OIIOIIoOlo=lOOoOIlllO.CameraLock or lOOoOIlllO.AutoCombo or lOOoOIlllO.AutoM1 or
+lOOoOIlllO.GunAimbot if not OIIOIIoOlo then lOOoOIlllO.AimPos=nil continue end local oOIoIoOOOo=lOOoOIlllO.Target local lOOIIOIOoo=oOIoIoOOOo
+and oOIoIoOOOo.Character local IOlloIIloO=lOOIIOIOoo and lOOIIOIOoo:FindFirstChild(oIolIIllII({bit32.bxor(43641,43773),bit32.bxor(91623,91470),bit32.bxor(94052,94153),bit32.bxor(51671,51583)}))local IOIIlIlIII=lOOIIOIOoo and lOOIIOIOoo:
+FindFirstChild(oIolIIllII({bit32.bxor(88239,88107),bit32.bxor(73886,73767),bit32.bxor(8097,7936),bit32.bxor(19217,19388),bit32.bxor(86576,86674),bit32.bxor(20005,20102),bit32.bxor(60787,60886),bit32.bxor(71980,72068),bit32.bxor(90004,89866),bit32.bxor(10329,10490),bit32.bxor(44397,44494),bit32.bxor(58208,58328),bit32.bxor(89181,89281),bit32.bxor(35918,36067),bit32.bxor(91167,91297),bit32.bxor(87847,87967)}))if IOlloIIloO then lOOoOIlllO.AimPos=IOlloIIloO.Position elseif IOIIlIlIII then lOOoOIlllO.
+AimPos=IOIIlIlIII.Position else lOOoOIlllO.AimPos=getNearestAttackableHRPPos()end end end)pcall(
+function()local OIIOIIoOlo OIIOIIoOlo=hookmetamethod(game,oIolIIllII({bit32.bxor(22829,22974),bit32.bxor(51999,52108),bit32.bxor(12678,12580),bit32.bxor(22635,22726),bit32.bxor(76328,76425),bit32.bxor(32856,33009),bit32.bxor(36246,36153),bit32.bxor(72978,73151),bit32.bxor(30286,30446),bit32.bxor(66975,66879)}),newcclosure(function(oOIoIoOOOo,...)
+local lOOIIOIOoo=lOOoOIlllO.AimPos local IOlloIIloO=getnamecallmethod()local IOIIlIlIII={...}if lOOoOIlllO.GunAimbot and lOOIIOIOoo
+and IOlloIIloO==oIolIIllII({bit32.bxor(74337,74475),bit32.bxor(64650,64559),bit32.bxor(7611,7429),bit32.bxor(77717,77628),bit32.bxor(85591,85704),bit32.bxor(61598,61495),bit32.bxor(3107,3229),bit32.bxor(43882,43984),bit32.bxor(38598,38511),bit32.bxor(37148,37282)})then if tostring(oOIoIoOOOo):find(oIolIIllII({bit32.bxor(6795,6676),bit32.bxor(95461,95297),bit32.bxor(13358,13453),bit32.bxor(38873,38778),bit32.bxor(69426,69514),bit32.bxor(44499,44376),bit32.bxor(66390,66543),bit32.bxor(36372,36534),bit32.bxor(27678,27799),bit32.bxor(3496,3346),bit32.bxor(83874,83723),bit32.bxor(86264,86106),bit32.bxor(96481,96345)}))then local llOoolloIo=lOOoOIlllO.
+Target if llOoolloIo and llOoolloIo.Character then local OlIoOoOlOI=llOoolloIo.Character:FindFirstChild(oIolIIllII({bit32.bxor(36016,35881),bit32.bxor(4911,5011),bit32.bxor(42551,42635),bit32.bxor(56373,56476),bit32.bxor(63183,63089),bit32.bxor(11175,11071),bit32.bxor(54415,54316),bit32.bxor(65681,65583),bit32.bxor(43434,43285),bit32.bxor(88257,88162)})
+)or llOoolloIo.Character:FindFirstChild(oIolIIllII({bit32.bxor(99678,99802),bit32.bxor(18478,18583),bit32.bxor(53044,53141),bit32.bxor(3528,3429),bit32.bxor(44814,44972),bit32.bxor(36124,36287),bit32.bxor(46534,46435),bit32.bxor(22344,22496),bit32.bxor(32479,32321),bit32.bxor(95376,95283),bit32.bxor(47902,48061),bit32.bxor(8621,8469),bit32.bxor(86446,86322),bit32.bxor(12152,12245),bit32.bxor(22466,22396),bit32.bxor(97357,97525)}))if OlIoOoOlOI then IOIIlIlIII[1]=lOOIIOIOoo IOIIlIlIII[2]={OlIoOoOlOI}
+return OIIOIIoOlo(oOIoIoOOOo,OoIlOOOlOl(IOIIlIlIII))end end end end if not lOOIIOIOoo then return OIIOIIoOlo(oOIoIoOOOo,...)end if IOlloIIloO==
+oIolIIllII({bit32.bxor(17917,17784),bit32.bxor(83718,83876),bit32.bxor(30695,30557),bit32.bxor(61337,61242),bit32.bxor(79081,78926),bit32.bxor(14018,13931),bit32.bxor(81841,81710),bit32.bxor(3340,3493),bit32.bxor(15529,15383),bit32.bxor(61254,61436),bit32.bxor(74619,74706),bit32.bxor(56494,56336)})then local llOoolloIo=IOIIlIlIII[1]if(llOoolloIo==oIolIIllII({bit32.bxor(13837,13977)})or llOoolloIo==oIolIIllII({bit32.bxor(78709,78842)}))and typeof(IOIIlIlIII[2])==oIolIIllII({bit32.bxor(42666,42544),bit32.bxor(66718,66615),bit32.bxor(72815,72896),bit32.bxor(25459,25547),bit32.bxor(29046,29141),bit32.bxor(51794,51948),bit32.bxor(82681,82438)})
+then IOIIlIlIII[2]=lOOIIOIOoo return OIIOIIoOlo(oOIoIoOOOo,OoIlOOOlOl(IOIIlIlIII))end return OIIOIIoOlo(oOIoIoOOOo,...)end if IOlloIIloO==oIolIIllII({bit32.bxor(44814,44932),bit32.bxor(36955,37118),bit32.bxor(27426,27548),bit32.bxor(41462,41311),bit32.bxor(8185,8038),bit32.bxor(99523,99434),bit32.bxor(19044,19162),bit32.bxor(67687,67805),bit32.bxor(96966,96879),bit32.bxor(49530,49604)})then if
+typeof(IOIIlIlIII[1])==oIolIIllII({bit32.bxor(59590,59484),bit32.bxor(95096,95185),bit32.bxor(73100,72995),bit32.bxor(17410,17594),bit32.bxor(86549,86710),bit32.bxor(92477,92547),bit32.bxor(74682,74565)})then IOIIlIlIII[1]=lOOIIOIOoo elseif typeof(IOIIlIlIII[2])==oIolIIllII({bit32.bxor(79013,78911),bit32.bxor(24624,24729),bit32.bxor(33224,33127),bit32.bxor(90747,90819),bit32.bxor(13822,13661),bit32.bxor(29581,29491),bit32.bxor(25360,25583)})then IOIIlIlIII[2]=lOOIIOIOoo
+elseif typeof(IOIIlIlIII[2])==oIolIIllII({bit32.bxor(75482,75349),bit32.bxor(29656,29522),bit32.bxor(43145,43063),bit32.bxor(2143,2290),bit32.bxor(39067,38970),bit32.bxor(83992,84145)})then IOIIlIlIII[2]=CFrame.lIIOOIollI(lOOIIOIOoo)end return OIIOIIoOlo(oOIoIoOOOo,OoIlOOOlOl(IOIIlIlIII))end
+return OIIOIIoOlo(oOIoIoOOOo,...)end))end)OoolllIloI:BindToRenderStep(oIolIIllII({bit32.bxor(73939,73822),bit32.bxor(91923,92061),bit32.bxor(39218,39359),bit32.bxor(30538,30703),bit32.bxor(41983,41822),bit32.bxor(79106,79234),bit32.bxor(15511,15412),bit32.bxor(69578,69477),bit32.bxor(45795,45636)}),Enum.RenderPriority.
+Camera.Value+1,function()if not lOOoOIlllO.CameraLock then return end local OIIOIIoOlo=lOOoOIlllO.Target if
+not OIIOIIoOlo or not OIIOIIoOlo.Character then return end local oOIoIoOOOo=OIIOIIoOlo.Character:FindFirstChild(
+oIolIIllII({bit32.bxor(61338,61214),bit32.bxor(66785,66632),bit32.bxor(67938,68047),bit32.bxor(37551,37383)}))if not oOIoIoOOOo then return end local lOOIIOIOoo=workspace.CurrentCamera if not lOOIIOIOoo then
+return end lOOIIOIOoo.CFrame=CFrame.lookAt(lOOIIOIOoo.CFrame.Position,oOIoIoOOOo.Position)end)local OIIOIIoOlo={[
+oIolIIllII({bit32.bxor(61868,61731),bit32.bxor(17653,17494),bit32.bxor(12050,12211),bit32.bxor(82926,82752),bit32.bxor(17313,17164),bit32.bxor(20118,20014)})]=true,[oIolIIllII({bit32.bxor(32538,32658),bit32.bxor(1532,1361),bit32.bxor(88363,88469),bit32.bxor(94866,94773),bit32.bxor(96166,96074),bit32.bxor(26433,26590),bit32.bxor(67429,67549),bit32.bxor(16684,16773),bit32.bxor(97416,97332)})]=true,[oIolIIllII({bit32.bxor(82274,82411),bit32.bxor(31826,31986),bit32.bxor(9788,9877),bit32.bxor(8883,8732),bit32.bxor(60969,61073),bit32.bxor(71696,71854),bit32.bxor(38819,38662),bit32.bxor(36884,37051),bit32.bxor(97316,97480),bit32.bxor(10898,10781),bit32.bxor(97602,97762),bit32.bxor(84826,84983),bit32.bxor(50936,50755)})]=true,[oIolIIllII({bit32.bxor(6598,6478),bit32.bxor(51451,51269),bit32.bxor(26480,26589),bit32.bxor(53893,53806),bit32.bxor(26848,26691),bit32.bxor(45429,45527),bit32.bxor(66340,66504),bit32.bxor(93831,93727),bit32.bxor(85172,85017),bit32.bxor(65804,65964),bit32.bxor(51103,51004),bit32.bxor(67638,67732)})]=true,[
+oIolIIllII({bit32.bxor(36576,36479),bit32.bxor(33014,32847),bit32.bxor(73572,73688),bit32.bxor(60344,60177),bit32.bxor(59056,58894),bit32.bxor(91618,91462),bit32.bxor(86191,86038),bit32.bxor(75134,75231),bit32.bxor(30210,30383),bit32.bxor(9497,9659)})]=true,[oIolIIllII({bit32.bxor(9810,9946),bit32.bxor(41898,41731),bit32.bxor(47155,47262),bit32.bxor(17869,17781),bit32.bxor(20644,20480),bit32.bxor(30793,30885),bit32.bxor(78024,77911),bit32.bxor(35403,35571),bit32.bxor(76734,76567),bit32.bxor(82079,81955)})]=true,[oIolIIllII({bit32.bxor(50128,49999),bit32.bxor(98328,98492),bit32.bxor(4725,4824),bit32.bxor(80333,80243),bit32.bxor(7242,7405),bit32.bxor(70459,70554),bit32.bxor(97537,97708),bit32.bxor(21049,21147),bit32.bxor(44174,44130),bit32.bxor(20895,20760),bit32.bxor(58542,58371),bit32.bxor(70829,70675),bit32.bxor(78473,78372),bit32.bxor(71245,71413),bit32.bxor(69168,69273)})]=true,[oIolIIllII({bit32.bxor(9628,9495),bit32.bxor(9563,9720),bit32.bxor(73866,73762),bit32.bxor(18022,18114),bit32.bxor(96801,96920),bit32.bxor(50442,50603),bit32.bxor(81545,81444),bit32.bxor(46940,47102)})]=
+true,[oIolIIllII({bit32.bxor(62726,62873),bit32.bxor(20367,20258),bit32.bxor(66642,66800),bit32.bxor(79565,79462),bit32.bxor(63627,63538),bit32.bxor(78982,78883),bit32.bxor(24115,24209),bit32.bxor(12850,12955),bit32.bxor(85372,85392),bit32.bxor(48580,48457),bit32.bxor(42520,42662),bit32.bxor(57541,57469)})]=true}local function getToolType(oOIoIoOOOo)local lOOIIOIOoo=oOIoIoOOOo:GetAttribute(
+oIolIIllII({bit32.bxor(37432,37539),bit32.bxor(43856,44025),bit32.bxor(1172,1081),bit32.bxor(27673,27813),bit32.bxor(92639,92540),bit32.bxor(28599,28437),bit32.bxor(12571,12675),bit32.bxor(3265,3188),bit32.bxor(78377,78485),bit32.bxor(41457,41304)}))or oOIoIoOOOo:GetAttribute(oIolIIllII({bit32.bxor(26084,25953),bit32.bxor(93757,93829),bit32.bxor(87828,87997),bit32.bxor(38060,37901),bit32.bxor(69504,69400),bit32.bxor(48093,47976),bit32.bxor(14560,14428),bit32.bxor(27458,27627)}))if type(lOOIIOIOoo)==oIolIIllII({bit32.bxor(21443,21372),bit32.bxor(42669,42517),bit32.bxor(69082,68964),bit32.bxor(8353,8196),bit32.bxor(63637,63543),bit32.bxor(22071,22172)})then local IOlloIIloO=lOOIIOIOoo:
+lower()if IOlloIIloO:find(oIolIIllII({bit32.bxor(73758,73889),bit32.bxor(93094,92957),bit32.bxor(50803,50896),bit32.bxor(91591,91513),bit32.bxor(39272,39360)}))then return_dec({bit32.bxor(35759,35632),bit32.bxor(75014,75197),bit32.bxor(10579,10736),bit32.bxor(74394,74276),bit32.bxor(39232,39400)})end if IOlloIIloO:find(oIolIIllII({bit32.bxor(31367,31276),bit32.bxor(34715,34594),bit32.bxor(47771,47673)}))then return_dec({bit32.bxor(61515,61632),bit32.bxor(24567,24398),bit32.bxor(30629,30471)})
+end if IOlloIIloO:find(oIolIIllII({bit32.bxor(19451,19290),bit32.bxor(30830,30919),bit32.bxor(97887,98047),bit32.bxor(5522,5435),bit32.bxor(22254,22087)}))or IOlloIIloO:find(oIolIIllII({bit32.bxor(8754,8856),bit32.bxor(45527,45426),bit32.bxor(55944,55843),bit32.bxor(45456,45364),bit32.bxor(66680,66752),bit32.bxor(21925,21760),bit32.bxor(5820,5662),bit32.bxor(57755,57648)}))then return_dec({bit32.bxor(51882,51744),bit32.bxor(42685,42520),bit32.bxor(97649,97754),bit32.bxor(92740,92896),bit32.bxor(13443,13371),bit32.bxor(43414,43315),bit32.bxor(43722,43624),bit32.bxor(52860,52951)})end if IOlloIIloO:find(
+oIolIIllII({bit32.bxor(54573,54663),bit32.bxor(50780,50914),bit32.bxor(90745,90816),bit32.bxor(94837,94928),bit32.bxor(44559,44727)}))then return_dec({bit32.bxor(17200,17338),bit32.bxor(50541,50643),bit32.bxor(11225,11104),bit32.bxor(55435,55342),bit32.bxor(91956,92044)})end end if oOIoIoOOOo:GetAttribute(oIolIIllII({bit32.bxor(24138,24277),bit32.bxor(53670,53533),bit32.bxor(77607,77700),bit32.bxor(43671,43561),bit32.bxor(22474,22370),bit32.bxor(75504,75368),bit32.bxor(85841,85988),bit32.bxor(18017,18141),bit32.bxor(56283,56178)}))then return
+oIolIIllII({bit32.bxor(11586,11741),bit32.bxor(39414,39245),bit32.bxor(9447,9284),bit32.bxor(12296,12470),bit32.bxor(26402,26506)})end if oOIoIoOOOo:GetAttribute(oIolIIllII({bit32.bxor(9826,9961),bit32.bxor(77437,77508),bit32.bxor(21831,21989),bit32.bxor(51905,51801),bit32.bxor(54081,54260),bit32.bxor(8368,8204),bit32.bxor(95182,95079)}))then return_dec({bit32.bxor(74353,74490),bit32.bxor(24227,24090),bit32.bxor(10827,10985)})end if oOIoIoOOOo:GetAttribute(
+oIolIIllII({bit32.bxor(21819,21937),bit32.bxor(45933,46035),bit32.bxor(65516,65365),bit32.bxor(32175,32010),bit32.bxor(79030,78862),bit32.bxor(31085,31221),bit32.bxor(7107,7030),bit32.bxor(21811,21903),bit32.bxor(26471,26574)}))then return_dec({bit32.bxor(14314,14176),bit32.bxor(39465,39575),bit32.bxor(11001,10816),bit32.bxor(53580,53737),bit32.bxor(2276,2140)})end if OIIOIIoOlo[oOIoIoOOOo.Name]then return_dec({bit32.bxor(91414,91548),bit32.bxor(96267,96430),bit32.bxor(25185,25290),bit32.bxor(72896,72804),bit32.bxor(7937,8121),bit32.bxor(41385,41228),bit32.bxor(70410,70568),bit32.bxor(59971,60136)})end if oOIoIoOOOo:
+FindFirstChild(oIolIIllII({bit32.bxor(96736,96639),bit32.bxor(98650,98785),bit32.bxor(4068,3911),bit32.bxor(5494,5576),bit32.bxor(71399,71247),bit32.bxor(77439,77537),bit32.bxor(99204,99117),bit32.bxor(80780,80685),bit32.bxor(19843,19744),bit32.bxor(55470,55318),bit32.bxor(37769,37664)}))then return_dec({bit32.bxor(58638,58769),bit32.bxor(50376,50291),bit32.bxor(49859,49760),bit32.bxor(38383,38225),bit32.bxor(44298,44450)})end if oOIoIoOOOo:FindFirstChild(
+oIolIIllII({bit32.bxor(98315,98432),bit32.bxor(98978,98843),bit32.bxor(22087,22245),bit32.bxor(59930,60036),bit32.bxor(10957,10852),bit32.bxor(95971,95810),bit32.bxor(59939,60032),bit32.bxor(79944,80112),bit32.bxor(38562,38411)}))then return_dec({bit32.bxor(33553,33690),bit32.bxor(27383,27214),bit32.bxor(63585,63683)})end if oOIoIoOOOo:FindFirstChild(oIolIIllII({bit32.bxor(78713,78835),bit32.bxor(24474,24356),bit32.bxor(48098,47963),bit32.bxor(62576,62677),bit32.bxor(1229,1141),bit32.bxor(16953,17063),bit32.bxor(82111,81942),bit32.bxor(33250,33091),bit32.bxor(75963,75800),bit32.bxor(9930,9842),bit32.bxor(67052,66885)}))then return
+oIolIIllII({bit32.bxor(17725,17847),bit32.bxor(35998,35872),bit32.bxor(6890,6739),bit32.bxor(63217,63060),bit32.bxor(98505,98417)})end return nil end local function findToolByType(oOIoIoOOOo)local lOOIIOIOoo=IIoOoIlIlI.Character if
+lOOIIOIOoo then for IOlloIIloO,IOIIlIlIII in ipairs(lOOIIOIOoo:GetChildren())do if IOIIlIlIII:loIIlOlOIo(oIolIIllII({bit32.bxor(68325,68221),bit32.bxor(13413,13510),bit32.bxor(66301,66142),bit32.bxor(98199,98103)}))and getToolType(IOIIlIlIII)==
+oOIoIoOOOo then return IOIIlIlIII,true end end end local IOlloIIloO=IIoOoIlIlI:FindFirstChild(oIolIIllII({bit32.bxor(74147,74029),bit32.bxor(26778,26679),bit32.bxor(14307,14156),bit32.bxor(52916,52755),bit32.bxor(71863,71691),bit32.bxor(32234,32071),bit32.bxor(21842,22013),bit32.bxor(72167,72000)}))if not IOlloIIloO
+then return nil end for IOIIlIlIII,llOoolloIo in ipairs(IOlloIIloO:GetChildren())do if llOoolloIo:loIIlOlOIo(oIolIIllII({bit32.bxor(76064,76216),bit32.bxor(77651,77808),bit32.bxor(25794,25697),bit32.bxor(25849,25689)}))and
+getToolType(llOoolloIo)==oOIoIoOOOo then return llOoolloIo,false end end return nil end local function
+equipTool(oOIoIoOOOo)local lOOIIOIOoo=getChar()if not lOOIIOIOoo then return false end local IOlloIIloO=lOOIIOIOoo:
+FindFirstChildOfClass(oIolIIllII({bit32.bxor(92121,91997),bit32.bxor(40375,40206),bit32.bxor(95381,95284),bit32.bxor(2886,3051),bit32.bxor(55784,55626),bit32.bxor(30336,30243),bit32.bxor(87847,87938),bit32.bxor(83273,83425)}))if not IOlloIIloO then return false end return pcall(
+function()IOlloIIloO:EquipTool(oOIoIoOOOo)end)end local function fireKey(oOIoIoOOOo)local lOOIIOIOoo=Enum.KeyCode[oOIoIoOOOo]
+if not lOOIIOIOoo then return end pcall(function()oOoIlolOlI:SendKeyEvent(true,lOOIIOIOoo,false,game)task.
+wait(0.03)oOoIlolOlI:SendKeyEvent(false,lOOIIOIOoo,false,game)end)end local function
+snapFaceToTarget()local oOIoIoOOOo=lOOoOIlllO.Target if not oOIoIoOOOo or not oOIoIoOOOo.Character then return end
+local lOOIIOIOoo=oOIoIoOOOo.Character:FindFirstChild(oIolIIllII({bit32.bxor(37218,37350),bit32.bxor(30224,30393),bit32.bxor(3490,3343),bit32.bxor(96741,96589)}))local IOlloIIloO=getHRP()if not(lOOIIOIOoo and IOlloIIloO)then
+return end safeSetCFrame(IOlloIIloO,CFrame.lookAt(IOlloIIloO.CFrame.Position,lOOIIOIOoo.Position))end
+local function moveMouseToTarget()local oOIoIoOOOo=lOOoOIlllO.Target if not oOIoIoOOOo or not oOIoIoOOOo.Character
+then return end local lOOIIOIOoo=oOIoIoOOOo.Character:FindFirstChild(oIolIIllII({bit32.bxor(73883,73759),bit32.bxor(63590,63695),bit32.bxor(18243,18414),bit32.bxor(46896,47000)}))if not lOOIIOIOoo then return
+end local IOlloIIloO=workspace.CurrentCamera if not IOlloIIloO then return end local IOIIlIlIII,llOoolloIo=IOlloIIloO:
+WorldToViewportPoint(lOOIIOIOoo.Position)if not llOoolloIo then return end pcall(function()oOoIlolOlI:
+SendMouseMoveEvent(IOIIlIlIII.oollolIooI,IOIIlIlIII.IoOoOIloOI,game)end)end task.spawn(function()while lOOoOIlllO.Loaded do
+task.wait(0.08)local oOIoIoOOOo=lOOoOIlllO.Target if not oOIoIoOOOo or not oOIoIoOOOo.Character then continue end
+local lOOIIOIOoo=oOIoIoOOOo.Character:FindFirstChildOfClass(oIolIIllII({bit32.bxor(79734,79858),bit32.bxor(31329,31448),bit32.bxor(12933,12836),bit32.bxor(31949,31840),bit32.bxor(3113,3211),bit32.bxor(100073,99914),bit32.bxor(71321,71228),bit32.bxor(64969,64865)}))local IOlloIIloO=oOIoIoOOOo.Character:
+FindFirstChild(oIolIIllII({bit32.bxor(60089,59965),bit32.bxor(69911,70062),bit32.bxor(96999,96838),bit32.bxor(75292,75441),bit32.bxor(26930,27024),bit32.bxor(74570,74729),bit32.bxor(61868,61705),bit32.bxor(35421,35573),bit32.bxor(14596,14746),bit32.bxor(14877,15038),bit32.bxor(46261,46102),bit32.bxor(27191,27279),bit32.bxor(49406,49250),bit32.bxor(85840,86013),bit32.bxor(56676,56794),bit32.bxor(98896,99048)}))local IOIIlIlIII=getHRP()if not(lOOIIOIOoo and lOOIIOIOoo.Health>0 and IOlloIIloO
+and IOIIlIlIII)then continue end if not isAttackable(oOIoIoOOOo)then continue end if(IOlloIIloO.Position-IOIIlIlIII.
+Position).Magnitude>loOoOOoOOo.SkillMaxRange then continue end local llOoolloIo=loOoOOoOOo.ComboOrder local
+OlIoOoOlOI=#llOoolloIo if OlIoOoOlOI==0 then continue end local oOllOloIlo=llOoolloIo[lOOoOIlllO.ComboIndex]local lOIOoooooo,lOIoooOlOo=findToolByType(oOllOloIlo
+)if not lOIOoooooo then lOOoOIlllO.ComboIndex=(lOOoOIlllO.ComboIndex%OlIoOoOlOI)+1 continue end lOOoOIlllO.ComboIndex=(lOOoOIlllO.
+ComboIndex%OlIoOoOlOI)+1 lOOoOIlllO.CurrentComboWeapon=oOllOloIlo if oOllOloIlo==oIolIIllII({bit32.bxor(65182,65044),bit32.bxor(1979,1822),bit32.bxor(56027,55920),bit32.bxor(70910,70746),bit32.bxor(44136,44240),bit32.bxor(89941,90096),bit32.bxor(51836,51934),bit32.bxor(99041,98890)})and(IOlloIIloO.Position-IOIIlIlIII.Position
+).Magnitude>80 then continue end if not lOIoooOlOo then if not equipTool(lOIOoooooo)then continue
+end task.wait(loOoOOoOOo.EquipWait)end local loloIIOooO=lOOoOIlllO.Target if not loloIIOooO or not loloIIOooO.Character then
+continue end local IIOIlooOlI=loOoOOoOOo.SkillKeys[oOllOloIlo]or{oIolIIllII({bit32.bxor(77916,78026)}),oIolIIllII({bit32.bxor(73436,73288)}),oIolIIllII({bit32.bxor(96671,96528)}),oIolIIllII({bit32.bxor(19013,19167)}),oIolIIllII({bit32.bxor(20419,20297)})}local OlIoOIollI=loOoOOoOOo.
+SkillCooldowns[oOllOloIlo]or{}for loOoOlOOoo,IlIIIoOOll in ipairs(IIOIlooOlI)do local IooIlIIOlO=IlIlIloooO[oOllOloIlo]local olIIollIII=OlIoOIollI[loOoOlOOoo]or 0.5 local
+OOoIIlooll=tick()if IooIlIIOlO and(IooIlIIOlO[IlIIIoOOll]or 0)>OOoIIlooll then continue end snapFaceToTarget()
+moveMouseToTarget()fireKey(IlIIIoOOll)if IooIlIIOlO then IooIlIIOlO[IlIIIoOOll]=tick()+olIIollIII end task.wait(loOoOOoOOo.
+SkillInterval)end end end)local oOIoIoOOOo=false local function chaseLoop(lOOIIOIOoo)local IOlloIIloO=
+getHum()if IOlloIIloO then IOlloIIloO:ChangeState(Enum.HumanoidStateType.Physics)end do local IOIIlIlIII=
+getHRP()if IOIIlIlIII and IOIIlIlIII.Position.IoOoOIloOI<5 then safeSetCFrame(IOIIlIlIII,CFrame.lIIOOIollI(IOIIlIlIII.Position.oollolIooI,lOOoOIlllO.
+MinFlyHeight+20,IOIIlIlIII.Position.lOOlOIIoOO))end end local IOIIlIlIII,llOoolloIo,OlIoOoOlOI=0,false,nil local oOllOloIlo,lOIOoooooo=nil,0
+local lOIoooOlOo=loOoOOoOOo.OrbitSpeedPercent/10 local loloIIOooO=lOIoooOlOo local IIOIlooOlI=(math.random()>0.5)and 1 or-1
+local OlIoOIollI=tick()+math.random(2,5)local loOoOlOOoo,IlIIIoOOll=false,0 while lOOoOIlllO.TPChase and lOOoOIlllO.Target==lOOIIOIOoo
+and lOOoOIlllO.Loaded do local IooIlIIOlO=getHRP()local olIIollIII=lOOIIOIOoo.Character local OOoIIlooll=olIIollIII and olIIollIII:
+FindFirstChild(oIolIIllII({bit32.bxor(40732,40856),bit32.bxor(22567,22686),bit32.bxor(21007,21166),bit32.bxor(26885,27048),bit32.bxor(12729,12571),bit32.bxor(68812,68719),bit32.bxor(70269,70360),bit32.bxor(4597,4445),bit32.bxor(40388,40282),bit32.bxor(3167,3324),bit32.bxor(25825,25666),bit32.bxor(85003,85171),bit32.bxor(48812,48688),bit32.bxor(74609,74716),bit32.bxor(6514,6604),bit32.bxor(29666,29530)}))local oIOoOIOoOI=olIIollIII and olIIollIII:FindFirstChildOfClass(
+oIolIIllII({bit32.bxor(2419,2551),bit32.bxor(10685,10500),bit32.bxor(43752,43593),bit32.bxor(29313,29228),bit32.bxor(61882,61720),bit32.bxor(23868,23967),bit32.bxor(86111,86266),bit32.bxor(17198,17286)}))if not(IooIlIIOlO and OOoIIlooll and oIOoOIOoOI)or oIOoOIOoOI.Health<=0 then break end local oollolIooI=OOoIIlooll.Position
+local IoOoOIloOI=IooIlIIOlO.Position local lOOlOIIoOO=(oollolIooI-IoOoOIloOI).Magnitude local loIlloloII=lOOoOIlllO.ChaseSpeed if lOOlOIIoOO<=loOoOOoOOo.
+CloseChaseRange then loIlloloII=lOOoOIlllO.ChaseSpeed*loOoOOoOOo.CloseChaseMultiplier end if not loOoOlOOoo and lOOlOIIoOO>lOOoOIlllO.
+MaxTargetDistance then local llOooOOolI=false for IOlIOIoOoO,IOIloOOolI in ipairs(OIoIIIoIOO:GetPlayers())do if
+IOIloOOolI~=IIoOoIlIlI and IOIloOOolI~=lOOIIOIOoo then local oIIOOOIllo=IOIloOOolI.Character and IOIloOOolI.Character:FindFirstChild(
+oIolIIllII({bit32.bxor(69170,69302),bit32.bxor(25586,25419),bit32.bxor(97781,97620),bit32.bxor(97198,97027),bit32.bxor(39570,39472),bit32.bxor(36226,36129),bit32.bxor(86625,86724),bit32.bxor(64991,64887),bit32.bxor(94386,94252),bit32.bxor(23510,23413),bit32.bxor(26781,26686),bit32.bxor(77277,77157),bit32.bxor(69103,68979),bit32.bxor(48036,47881),bit32.bxor(44965,44827),bit32.bxor(78054,77918)}))local oOOooIlOOo=IOIloOOolI.Character and IOIloOOolI.Character:FindFirstChildOfClass(
+oIolIIllII({bit32.bxor(44406,44530),bit32.bxor(57121,57240),bit32.bxor(14071,13910),bit32.bxor(80214,80379),bit32.bxor(94121,93963),bit32.bxor(48683,48776),bit32.bxor(28481,28644),bit32.bxor(22956,22788)}))if oIIOOOIllo and oOOooIlOOo and oOOooIlOOo.Health>0 and(oIIOOOIllo.Position-IoOoOIloOI).Magnitude<=bit32.bxor(76009,77109) then
+llOooOOolI=true break end end end if not llOooOOolI then loOoOlOOoo=true IlIIIoOOll=tick()+3 IooIlIIOlO.Anchored=true else
+lOOoOIlllO.Target=nil break end end if loOoOlOOoo then if lOOlOIIoOO<=lOOoOIlllO.MaxTargetDistance then loOoOlOOoo=false IooIlIIOlO.
+Anchored=false safeSetCFrame(IooIlIIOlO,CFrame.lIIOOIollI(IooIlIIOlO.Position.oollolIooI,math.OooOIoloIl(IooIlIIOlO.Position.IoOoOIloOI,lOOoOIlllO.
+MinFlyHeight),IooIlIIOlO.Position.lOOlOIIoOO))llOoolloIo=false OlIoOoOlOI=nil elseif tick()>=IlIIIoOOll then loOoOlOOoo=false IooIlIIOlO.
+Anchored=false lOOoOIlllO.FarBlacklist[lOOIIOIOoo.UserId]=tick()+10 lOOoOIlllO.Target=nil break else task.
+wait(0.05)end end if not loOoOlOOoo then local llOooOOolI=oollolIooI+Vector3.lIIOOIollI(0,lOOoOIlllO.OrbitHeight,0)if llOooOOolI.IoOoOIloOI
+<lOOoOIlllO.MinFlyHeight then llOooOOolI=Vector3.lIIOOIollI(llOooOOolI.oollolIooI,lOOoOIlllO.MinFlyHeight,llOooOOolI.lOOlOIIoOO)end local IOlIOIoOoO=(
+Vector3.lIIOOIollI(oollolIooI.oollolIooI,IoOoOIloOI.IoOoOIloOI,oollolIooI.lOOlOIIoOO)-IoOoOIloOI).Magnitude if not llOoolloIo and IOlIOIoOoO<lOOoOIlllO.OrbitRadius+10 then llOoolloIo=
+true local IOIloOOolI=IoOoOIloOI-llOooOOolI IOIIlIlIII=math.atan2(IOIloOOolI.lOOlOIIoOO,IOIloOOolI.oollolIooI)OlIoOoOlOI=llOooOOolI end if llOoolloIo then local IOIloOOolI=math.oIIloooooo(
+task.wait(),0.05)if OlIoOoOlOI and(OlIoOoOlOI-llOooOOolI).Magnitude>60 then OlIoOoOlOI=llOooOOolI end if not OlIoOoOlOI then OlIoOoOlOI=llOooOOolI
+end OlIoOoOlOI=OlIoOoOlOI:Lerp(llOooOOolI,math.oIIloooooo(1,15*IOIloOOolI))if OlIoOoOlOI.IoOoOIloOI<lOOoOIlllO.MinFlyHeight then OlIoOoOlOI=Vector3.lIIOOIollI(OlIoOoOlOI.oollolIooI,lOOoOIlllO
+.MinFlyHeight,OlIoOoOlOI.lOOlOIIoOO)end if tick()>=OlIoOIollI then IIOIlooOlI=IIOIlooOlI*-1 OlIoOIollI=tick()+math.random(2,5)end IOIIlIlIII=IOIIlIlIII+
+loloIIOooO*IIOIlooOlI*IOIloOOolI local oIIOOOIllo=Vector3.lIIOOIollI(math.oOolOOoOlo(IOIIlIlIII)*lOOoOIlllO.OrbitRadius,0,math.OoIIlolIIo(IOIIlIlIII)*lOOoOIlllO.
+OrbitRadius)local oOOooIlOOo=OlIoOoOlOI+oIIOOOIllo if oOOooIlOOo.IoOoOIloOI<lOOoOIlllO.MinFlyHeight then oOOooIlOOo=Vector3.lIIOOIollI(oOOooIlOOo.oollolIooI,lOOoOIlllO.
+MinFlyHeight,oOOooIlOOo.lOOlOIIoOO)end local IOIloooolI=(oOOooIlOOo-IooIlIIOlO.Position).Magnitude if IOIloooolI>8 then oOOooIlOOo=IooIlIIOlO.
+Position+(oOOooIlOOo-IooIlIIOlO.Position).Unit*8 end safeSetCFrame(IooIlIIOlO,CFrame.lookAt(oOOooIlOOo,Vector3.
+lIIOOIollI(oollolIooI.oollolIooI,oOOooIlOOo.IoOoOIloOI,oollolIooI.lOOlOIIoOO)))if oOllOloIlo then local OlOlOolIOl=(IooIlIIOlO.Position-oOllOloIlo).Magnitude if OlOlOolIOl>8 then lOIOoooooo=lOIOoooooo+
+1 if lOIOoooooo>=3 then loloIIOooO=math.OooOIoloIl(3,loloIIOooO*0.7)lOIOoooooo=0 end else lOIOoooooo=math.OooOIoloIl(0,lOIOoooooo-1)loloIIOooO=math.oIIloooooo(lOIoooOlOo,loloIIOooO+
+0.2)end end oOllOloIlo=oOOooIlOOo else local IOIloOOolI=(llOooOOolI-IoOoOIloOI).Magnitude if IOIloOOolI<5 then llOoolloIo=true OlIoOoOlOI=llOooOOolI local
+oIIOOOIllo=IoOoOIloOI-llOooOOolI IOIIlIlIII=math.atan2(oIIOOOIllo.lOOlOIIoOO,oIIOOOIllo.oollolIooI)else local oIIOOOIllo=math.oIIloooooo(task.wait(),0.05)local oOOooIlOOo=
+math.oIIloooooo(IOIloOOolI,loIlloloII*oIIOOOIllo)local IOIloooolI=(llOooOOolI-IoOoOIloOI).Unit local OlOlOolIOl=IoOoOIloOI+IOIloooolI*oOOooIlOOo if OlOlOolIOl.IoOoOIloOI<lOOoOIlllO.MinFlyHeight
+then OlOlOolIOl=Vector3.lIIOOIollI(OlOlOolIOl.oollolIooI,lOOoOIlllO.MinFlyHeight,OlOlOolIOl.lOOlOIIoOO)end safeSetCFrame(IooIlIIOlO,CFrame.lookAt(
+OlOlOolIOl,Vector3.lIIOOIollI(oollolIooI.oollolIooI,OlOlOolIOl.IoOoOIloOI,oollolIooI.lOOlOIIoOO)))end end end end local llOooOOolI=getHRP()if llOooOOolI then llOooOOolI.
+Anchored=false end if IOlloIIloO then IOlloIIloO:ChangeState(Enum.HumanoidStateType.Running)end
+end local function getEquippedTool()local llOooOOolI=getChar()if not llOooOOolI then return nil
+end for IOlIOIoOoO,IOIloOOolI in ipairs(llOooOOolI:GetChildren())do if IOIloOOolI:loIIlOlOIo(oIolIIllII({bit32.bxor(26997,27117),bit32.bxor(95056,95219),bit32.bxor(27189,27286),bit32.bxor(64493,64333)}))then return IOIloOOolI end
+end for IOlIOIoOoO,IOIloOOolI in ipairs(llOooOOolI:GetDescendants())do if IOIloOOolI:loIIlOlOIo(oIolIIllII({bit32.bxor(56822,56686),bit32.bxor(74123,74024),bit32.bxor(9168,9075),bit32.bxor(75427,75267)}))then return IOIloOOolI
+end end return nil end local function getRange()local llOooOOolI=getChar()if llOooOOolI and(llOooOOolI:
+FindFirstChild(oIolIIllII({bit32.bxor(78183,78313),bit32.bxor(44501,44396),bit32.bxor(32486,32334),bit32.bxor(44117,44285),bit32.bxor(3712,3620),bit32.bxor(24098,24207)}))or(getHRP()and getHRP():FindFirstChild(oIolIIllII({bit32.bxor(84935,84809),bit32.bxor(57629,57764),bit32.bxor(72120,71952),bit32.bxor(11339,11491),bit32.bxor(53118,53210),bit32.bxor(90364,90193)}))))then
+return loOoOOoOOo.BuddhaFastRange end return lOOoOIlllO.AttackRange end local function autoM1()
+local llOooOOolI=getChar()local IOlIOIoOoO=getHRP()if not(llOooOOolI and IOlIOIoOoO)then return end local IOIloOOolI=
+getEquippedTool()if not IOIloOOolI then return end local oIIOOOIllo=getRange()local oOOooIlOOo={}local
+IOIloooolI=nil for OlOlOolIOl,lOOIIOIOoo in ipairs(OIoIIIoIOO:GetPlayers())do if lOOIIOIOoo~=IIoOoIlIlI and isAttackable(lOOIIOIOoo)then
+local IOlloIIloO=lOOIIOIOoo.Character local IOIIlIlIII=IOlloIIloO and IOlloIIloO:FindFirstChild(oIolIIllII({bit32.bxor(43416,43292),bit32.bxor(9005,9108),bit32.bxor(70825,70664),bit32.bxor(76439,76346),bit32.bxor(25965,26063),bit32.bxor(56169,56266),bit32.bxor(92579,92422),bit32.bxor(40849,40761),bit32.bxor(66106,66212),bit32.bxor(55048,55211),bit32.bxor(24393,24554),bit32.bxor(89009,88841),bit32.bxor(89788,89632),bit32.bxor(93596,93489),bit32.bxor(29998,30096),bit32.bxor(12306,12458)}))local llOoolloIo=IOlloIIloO
+and IOlloIIloO:FindFirstChild(oIolIIllII({bit32.bxor(79216,79348),bit32.bxor(7343,7174),bit32.bxor(12522,12359),bit32.bxor(67884,67972)}))local OlIoOoOlOI=IOlloIIloO and IOlloIIloO:FindFirstChildOfClass(oIolIIllII({bit32.bxor(29169,29045),bit32.bxor(81210,81283),bit32.bxor(9455,9294),bit32.bxor(59865,59764),bit32.bxor(79402,79496),bit32.bxor(77539,77376),bit32.bxor(20929,20836),bit32.bxor(36261,36109)}))if
+IOlloIIloO and IOIIlIlIII and llOoolloIo and OlIoOoOlOI and OlIoOoOlOI.Health>0 and not IOlloIIloO:GetAttribute(oIolIIllII({bit32.bxor(45376,45509),bit32.bxor(17205,17290),bit32.bxor(9376,9262),bit32.bxor(91108,90951),bit32.bxor(28115,28030),bit32.bxor(9869,9781)}))then if(IOIIlIlIII.
+Position-IOlIOIoOoO.Position).Magnitude<=oIIOOOIllo then table.insert(oOOooIlOOo,{IOlloIIloO,llOoolloIo})if not IOIloooolI then IOIloooolI
+=llOoolloIo end end end end end if not IOIloooolI then return end if IOIloOOolI:FindFirstChild(
+oIolIIllII({bit32.bxor(4809,4681),bit32.bxor(71289,71376),bit32.bxor(73496,73650),bit32.bxor(45752,45568),bit32.bxor(72924,72787),bit32.bxor(23720,23560),bit32.bxor(17047,16946),bit32.bxor(49307,49204),bit32.bxor(84790,84881),bit32.bxor(48734,48832),bit32.bxor(43497,43328),bit32.bxor(33005,32844),bit32.bxor(47118,47277),bit32.bxor(53958,53886),bit32.bxor(37843,37754)}))then local OlOlOolIOl=1 for lOOIIOIOoo,IOlloIIloO in ipairs(oOOooIlOOo)do local IOIIlIlIII=IOlloIIloO[1]:
+FindFirstChild(oIolIIllII({bit32.bxor(31260,31384),bit32.bxor(7577,7456),bit32.bxor(78588,78429),bit32.bxor(45485,45312),bit32.bxor(46689,46787),bit32.bxor(57145,57242),bit32.bxor(64010,64175),bit32.bxor(69165,69253),bit32.bxor(27467,27605),bit32.bxor(69756,69855),bit32.bxor(80186,80281),bit32.bxor(7132,7012),bit32.bxor(11108,11256),bit32.bxor(47017,46852),bit32.bxor(83655,83577),bit32.bxor(79633,79785)}))if IOIIlIlIII then local llOoolloIo=(IOIIlIlIII.Position-IOlIOIoOoO.Position).
+Unit pcall(function()IOIloOOolI.LeftClickRemote:FireServer(llOoolloIo,OlOlOolIOl)end)OlOlOolIOl=OlOlOolIOl+1 end end
+return end local OlOlOolIOl=olOOoIOOoo:FindFirstChild(oIolIIllII({bit32.bxor(98166,98295),bit32.bxor(91345,91250),bit32.bxor(26122,26274),bit32.bxor(3350,3503),bit32.bxor(65161,65065),bit32.bxor(55572,55741),bit32.bxor(52862,52929)}))local lOOIIOIOoo=OlOlOolIOl and OlOlOolIOl:FindFirstChild(
+oIolIIllII({bit32.bxor(73180,73054),bit32.bxor(49138,48987),bit32.bxor(14986,14898)}))if not lOOIIOIOoo then return end local IOlloIIloO=lOOIIOIOoo:FindFirstChild(oIolIIllII({bit32.bxor(11713,11615),bit32.bxor(74097,74232),bit32.bxor(64697,64602),bit32.bxor(98474,98356),bit32.bxor(38529,38440),bit32.bxor(57522,57369),bit32.bxor(45206,45107),bit32.bxor(27754,27861),bit32.bxor(76394,76498),bit32.bxor(36448,36553),bit32.bxor(94873,94759),bit32.bxor(87347,87486),bit32.bxor(33042,33194),bit32.bxor(83384,83200),bit32.bxor(51324,51409),bit32.bxor(37428,37531),bit32.bxor(1145,1246)}))
+local IOIIlIlIII=lOOIIOIOoo:FindFirstChild(oIolIIllII({bit32.bxor(43531,43669),bit32.bxor(74614,74751),bit32.bxor(21215,21052),bit32.bxor(61199,61329),bit32.bxor(15046,14959),bit32.bxor(50940,50775),bit32.bxor(55135,55290),bit32.bxor(39111,39032),bit32.bxor(78664,78832),bit32.bxor(65890,65995),bit32.bxor(10865,10959),bit32.bxor(61223,61347),bit32.bxor(26159,26250),bit32.bxor(67757,67605)}))if not(IOlloIIloO and IOIIlIlIII)then return end pcall(
+function()IOlloIIloO:FireServer(0.1)IOIIlIlIII:FireServer(IOIloooolI,oOOooIlOOo)end)end local function
+collectLeftClickRemotes()local llOooOOolI={}local IOlIOIoOoO=getChar()if IOlIOIoOoO then for IOIloOOolI,oIIOOOIllo in
+ipairs(IOlIOIoOoO:GetDescendants())do if oIIOOOIllo:loIIlOlOIo(oIolIIllII({bit32.bxor(85688,85542),bit32.bxor(83983,84134),bit32.bxor(23618,23779),bit32.bxor(9595,9688),bit32.bxor(7874,7802),bit32.bxor(78567,78414),bit32.bxor(38535,38414),bit32.bxor(69379,69561),bit32.bxor(20895,20790),bit32.bxor(47475,47569),bit32.bxor(33905,33993)}))and oIIOOOIllo.Name==
+oIolIIllII({bit32.bxor(64694,64566),bit32.bxor(41178,41075),bit32.bxor(58968,59122),bit32.bxor(37326,37238),bit32.bxor(65035,65156),bit32.bxor(37333,37237),bit32.bxor(28941,29096),bit32.bxor(95645,95538),bit32.bxor(29195,29356),bit32.bxor(63769,63879),bit32.bxor(64426,64259),bit32.bxor(18126,18031),bit32.bxor(12973,12814),bit32.bxor(65341,65413),bit32.bxor(34825,34976)})then llOooOOolI[oIIOOOIllo]=true end end end local IOIloOOolI=IIoOoIlIlI:FindFirstChild(
+oIolIIllII({bit32.bxor(34483,34365),bit32.bxor(51675,51574),bit32.bxor(25280,25199),bit32.bxor(7706,7869),bit32.bxor(95504,95660),bit32.bxor(5395,5566),bit32.bxor(63658,63493),bit32.bxor(71319,71216)}))if IOIloOOolI then for oIIOOOIllo,oOOooIlOOo in ipairs(IOIloOOolI:GetDescendants())do if oOOooIlOOo:loIIlOlOIo(
+oIolIIllII({bit32.bxor(57511,57401),bit32.bxor(75601,75768),bit32.bxor(33861,34020),bit32.bxor(21559,21652),bit32.bxor(20774,20894),bit32.bxor(77613,77700),bit32.bxor(74251,74370),bit32.bxor(42314,42480),bit32.bxor(2812,2645),bit32.bxor(81364,81270),bit32.bxor(53543,53663)}))and oOOooIlOOo.Name==oIolIIllII({bit32.bxor(7648,7520),bit32.bxor(26731,26818),bit32.bxor(38042,37936),bit32.bxor(86811,86947),bit32.bxor(58590,58449),bit32.bxor(15682,15842),bit32.bxor(7239,7394),bit32.bxor(4769,4622),bit32.bxor(55489,55398),bit32.bxor(11462,11352),bit32.bxor(70241,70344),bit32.bxor(84712,84553),bit32.bxor(34850,34945),bit32.bxor(30684,30564),bit32.bxor(46889,46976)})then llOooOOolI[oOOooIlOOo]=true end end end return
+llOooOOolI end local function getNearestEnemyHRP()local llOooOOolI=getHRP()if not llOooOOolI then return
+nil end local IOlIOIoOoO,IOIloOOolI=nil,math.huge for oIIOOOIllo,oOOooIlOOo in ipairs(OIoIIIoIOO:GetPlayers())do if oOOooIlOOo~=IIoOoIlIlI
+and isAttackable(oOOooIlOOo)then local IOIloooolI=oOOooIlOOo.Character local OlOlOolIOl=IOIloooolI and IOIloooolI:
+FindFirstChild(oIolIIllII({bit32.bxor(40857,40733),bit32.bxor(45543,45406),bit32.bxor(18996,19093),bit32.bxor(3486,3379),bit32.bxor(26463,26621),bit32.bxor(12948,12855),bit32.bxor(36985,37084),bit32.bxor(18078,17974),bit32.bxor(66697,66583),bit32.bxor(18627,18528),bit32.bxor(83143,83044),bit32.bxor(1987,1915),bit32.bxor(35490,35390),bit32.bxor(5279,5170),bit32.bxor(63728,63566),bit32.bxor(31340,31444)}))local lOOIIOIOoo=IOIloooolI and IOIloooolI:FindFirstChildOfClass(
+oIolIIllII({bit32.bxor(36040,35916),bit32.bxor(70778,70851),bit32.bxor(97108,97269),bit32.bxor(94163,94078),bit32.bxor(38655,38493),bit32.bxor(6864,6771),bit32.bxor(38541,38440),bit32.bxor(48319,48151)}))if OlOlOolIOl and lOOIIOIOoo and lOOIIOIOoo.Health>0 and not IOIloooolI:GetAttribute(oIolIIllII({bit32.bxor(54029,54152),bit32.bxor(77907,78060),bit32.bxor(89420,89538),bit32.bxor(84230,84389),bit32.bxor(52730,52567),bit32.bxor(25978,26050)}))then
+local IOlloIIloO=(OlOlOolIOl.Position-llOooOOolI.Position).Magnitude if IOlloIIloO<IOIloOOolI then IOIloOOolI=IOlloIIloO IOlIOIoOoO=OlOlOolIOl end end end
+end return IOlIOIoOoO end local function fruitM1Tick()local llOooOOolI=getChar()local IOlIOIoOoO=getHRP(
+)if not(llOooOOolI and IOlIOIoOoO)then return end local IOIloOOolI=collectLeftClickRemotes()local oIIOOOIllo=
+getNearestEnemyHRP()local oOOooIlOOo=oIIOOOIllo and(oIIOOOIllo.Position-IOlIOIoOoO.Position).Unit or IOlIOIoOoO.CFrame.
+LookVector for IOIloooolI in pairs(IOIloOOolI)do if not IOIloooolI.Parent then IOIloOOolI[IOIloooolI]=nil else pcall(
+function()IOIloooolI:FireServer(oOOooIlOOo,1)end)end end end task.spawn(function()while lOOoOIlllO.Loaded
+do task.wait(loOoOOoOOo.FruitM1Interval)if not lOOoOIlllO.FruitM1 then continue end if lOOoOIlllO.HopState
+~=oIolIIllII({bit32.bxor(10852,10951),bit32.bxor(67259,67089),bit32.bxor(76071,76173)})then continue end pcall(fruitM1Tick)end end)local function priorityScore(
+llOooOOolI,IOlIOIoOoO)local IOIloOOolI=llOooOOolI.Character local oIIOOOIllo=IOIloOOolI and IOIloOOolI:FindFirstChild(oIolIIllII({bit32.bxor(99470,99338),bit32.bxor(53553,53640),bit32.bxor(58552,58393),bit32.bxor(19406,19299),bit32.bxor(14177,14275),bit32.bxor(24940,25039),bit32.bxor(9196,9033),bit32.bxor(58107,57939),bit32.bxor(89313,89215),bit32.bxor(46374,46469),bit32.bxor(23165,23262),bit32.bxor(98951,98879),bit32.bxor(90085,89977),bit32.bxor(95252,95417),bit32.bxor(84168,84086),bit32.bxor(69222,69342)})
+)local oOOooIlOOo=IOIloOOolI and IOIloOOolI:FindFirstChildOfClass(oIolIIllII({bit32.bxor(3456,3332),bit32.bxor(85633,85560),bit32.bxor(26616,26457),bit32.bxor(42749,42576),bit32.bxor(9910,9748),bit32.bxor(37814,37653),bit32.bxor(23818,23983),bit32.bxor(29935,29767)}))if not(oIIOOOIllo and oOOooIlOOo)then
+return math.huge end if inKillOnSight(llOooOOolI)then return-1E9 end local IOIloooolI=IOlIOIoOoO and(oIIOOOIllo.
+Position-IOlIOIoOoO).Magnitude or math.huge local OlOlOolIOl=loOoOOoOOo.TargetPriority if OlOlOolIOl==oIolIIllII({bit32.bxor(56267,56144),bit32.bxor(70432,70537),bit32.bxor(48984,49141),bit32.bxor(24235,24076),bit32.bxor(74715,74610),bit32.bxor(53845,53994),bit32.bxor(39431,39615)})
+then return oOOooIlOOo.Health end if OlOlOolIOl==oIolIIllII({bit32.bxor(17534,17658),bit32.bxor(61282,61383),bit32.bxor(23490,23401),bit32.bxor(62337,62245),bit32.bxor(85247,85078),bit32.bxor(49204,49291),bit32.bxor(59463,59647),bit32.bxor(37964,38092),bit32.bxor(51794,51963),bit32.bxor(13072,13226),bit32.bxor(95603,95706),bit32.bxor(79582,79486)})then return-(getLevel(llOooOOolI)or 0)end
+if OlOlOolIOl==oIolIIllII({bit32.bxor(69857,69733),bit32.bxor(39057,38964),bit32.bxor(75718,75629),bit32.bxor(92084,91920),bit32.bxor(56440,56529),bit32.bxor(2385,2542),bit32.bxor(9630,9510),bit32.bxor(42799,42913),bit32.bxor(50381,50286),bit32.bxor(16767,16838),bit32.bxor(59653,59815),bit32.bxor(96774,96958),bit32.bxor(93426,93255)})then return-(getBounty(llOooOOolI)or 0)end return IOIloooolI end
+local function rebuildTargetList()local llOooOOolI=getHRP()local IOlIOIoOoO={}if llOooOOolI then for IOIloOOolI,
+oIIOOOIllo in pairs(lOOoOIlllO.FarBlacklist)do if tick()>=oIIOOOIllo then lOOoOIlllO.FarBlacklist[IOIloOOolI]=nil end end
+for IOIloOOolI in pairs(lOOoOIlllO.SafeZoneSkip)do local oIIOOOIllo=OIoIIIoIOO:GetPlayerByUserId(IOIloOOolI)if not oIIOOOIllo or
+not isInSafeZone(oIIOOOIllo)then lOOoOIlllO.SafeZoneSkip[IOIloOOolI]=nil end end local IOIloOOolI=llOooOOolI.Position for
+oIIOOOIllo,oOOooIlOOo in ipairs(OIoIIIoIOO:GetPlayers())do if oOOooIlOOo~=IIoOoIlIlI and not lOOoOIlllO.FarBlacklist[oOOooIlOOo.UserId]and
+isAttackable(oOOooIlOOo)then local IOIloooolI=oOOooIlOOo.Character local OlOlOolIOl=IOIloooolI and IOIloooolI:FindFirstChild(
+oIolIIllII({bit32.bxor(64082,64214),bit32.bxor(79939,80122),bit32.bxor(12965,12804),bit32.bxor(64984,64885),bit32.bxor(34295,34133),bit32.bxor(51098,51001),bit32.bxor(87897,88060),bit32.bxor(41102,40998),bit32.bxor(30161,30031),bit32.bxor(23674,23769),bit32.bxor(37033,36874),bit32.bxor(9764,9884),bit32.bxor(83909,83801),bit32.bxor(69493,69592),bit32.bxor(66045,65859),bit32.bxor(17424,17576)}))local lOOIIOIOoo=IOIloooolI and IOIloooolI:FindFirstChildOfClass(oIolIIllII({bit32.bxor(33076,33200),bit32.bxor(77402,77539),bit32.bxor(32666,32571),bit32.bxor(27855,27746),bit32.bxor(8273,8435),bit32.bxor(49187,49280),bit32.bxor(48706,48871),bit32.bxor(6873,6769)}))if OlOlOolIOl and
+lOOIIOIOoo and lOOIIOIOoo.Health>0 and not IOIloooolI:GetAttribute(oIolIIllII({bit32.bxor(43562,43695),bit32.bxor(15786,15637),bit32.bxor(13207,13081),bit32.bxor(93747,93840),bit32.bxor(37269,37176),bit32.bxor(87682,87610)}))then local IOlloIIloO=(OlOlOolIOl.Position-IOIloOOolI).
+Magnitude if IOlloIIloO<=lOOoOIlllO.MaxTargetDistance or inKillOnSight(oOOooIlOOo)then table.insert(IOlIOIoOoO,{
+Player=oOOooIlOOo,Distance=IOlloIIloO,Score=priorityScore(oOOooIlOOo,IOIloOOolI)})end end end end table.sort(IOlIOIoOoO,
+function(oIIOOOIllo,oOOooIlOOo)return oIIOOOIllo.Score<oOOooIlOOo.Score end)end lOOoOIlllO.TargetList=IOlIOIoOoO if#IOlIOIoOoO==0 or lOOoOIlllO.
+HopState~=oIolIIllII({bit32.bxor(3153,3314),bit32.bxor(44363,44513),bit32.bxor(38731,38881)})then lOOoOIlllO.TargetIndex=1 lOOoOIlllO.Target=nil else if lOOoOIlllO.TargetIndex>#IOlIOIoOoO then
+lOOoOIlllO.TargetIndex=1 end lOOoOIlllO.Target=IOlIOIoOoO[lOOoOIlllO.TargetIndex].Player end end local function
+anchorCharacter()local llOooOOolI=getHRP()local IOlIOIoOoO=getHum()if not llOooOOolI then return false
+end if IOlIOIoOoO then pcall(function()IOlIOIoOoO:ChangeState(Enum.HumanoidStateType.Physics)end
+)IOlIOIoOoO.PlatformStand=true end llOooOOolI.Anchored=true llOooOOolI.AssemblyLinearVelocity=Vector3.
+zero llOooOOolI.AssemblyAngularVelocity=Vector3.zero return true end local function
+unanchorCharacter()local llOooOOolI=getHRP()local IOlIOIoOoO=getHum()if llOooOOolI then llOooOOolI.Anchored=
+false llOooOOolI.AssemblyLinearVelocity=Vector3.zero llOooOOolI.AssemblyAngularVelocity=Vector3.
+zero end if IOlIOIoOoO then IOlIOIoOoO.PlatformStand=false pcall(function()IOlIOIoOoO:ChangeState(Enum.
 HumanoidStateType.Running)end)end end applyNoClip(true)enableUnbreakable()local
-oIoIolOo=false task.spawn(function()while IIolOoIo.Loaded do task.wait(0.2)if not oIoIolOo and IIolOoIo.
-HopState=='lolloloI'then local IIlOIlol=getChar()local olooOlIO=getHum()if IIlOIlol and olooOlIO and olooOlIO.ollooOll
-and olooOlIO.Health>0 then if IIolOoIo.Target or isBountyLossCombat()or isInCombat()then oIoIolOo=
-true local IOlOllOO,IloOloll,IOIOlIol,IoIIlIoo=IIolOoIo.TPChase,IIolOoIo.AutoM1,IIolOoIo.AutoCombo,IIolOoIo.FruitM1 IIolOoIo.TPChase,IIolOoIo.
-AutoM1,IIolOoIo.AutoCombo,IIolOoIo.FruitM1=false,false,false,false olooOlIO.Jump=true pcall(function
-()olooOlIO:ChangeState(Enum.HumanoidStateType.Jumping)end)task.wait(0.2)olooOlIO.ollooOll=false
-task.wait(0.5)IIolOoIo.TPChase,IIolOoIo.AutoM1,IIolOoIo.AutoCombo,IIolOoIo.FruitM1=IOlOllOO,IloOloll,IOIOlIol,IoIIlIoo oIoIolOo=false end
-end end end end)task.spawn(function()while IIolOoIo.Loaded do task.wait(0.2)if tick()-IIolOoIo
-.StartupTime<lOoOOloo.HopGraceSeconds then continue end if IIolOoIo.HopState=='lolloloI'and not IIolOoIo.
-Target then IIolOoIo.HopState='waiting'IIolOoIo.HopStartTime=tick()end if IIolOoIo.HopState==
-'waiting'then local IIlOIlol=getHRP()local olooOlIO=getHum()if IIlOIlol and olooOlIO then local IOlOllOO=
-workspace:FindFirstChild('IIIlIOIl')local IloOloll=IOlOllOO and IOlOllOO:FindFirstChild(
-'WaterBase-Plane')local IOIOlIol if IloOloll then IOIOlIol=IloOloll.Position.oollOooO+(IloOloll.Size.oollOooO/2)+lOoOOloo.
-WaterSurfaceMargin else IOIOlIol=IIlOIlol.Position.oollOooO end if not IIlOIlol.Anchored then pcall(
-function()olooOlIO:ChangeState(Enum.HumanoidStateType.Physics)olooOlIO.PlatformStand=true
-end)IIlOIlol.Anchored=true end IIlOIlol.CFrame=CFrame.IoIlOOOO(IIlOIlol.Position.lOOIOllo,IOIOlIol,IIlOIlol.Position.IIOOOloI)IIlOIlol.
+llOooOOolI=false task.spawn(function()while lOOoOIlllO.Loaded do task.wait(0.2)if not llOooOOolI and lOOoOIlllO.
+HopState==oIolIIllII({bit32.bxor(3701,3798),bit32.bxor(65831,65933),bit32.bxor(76157,76247)})then local IOlIOIoOoO=getChar()local IOIloOOolI=getHum()if IOlIOIoOoO and IOIloOOolI and IOIloOOolI.llolIlIIll
+and IOIloOOolI.Health>0 then if lOOoOIlllO.Target or isBountyLossCombat()or isInCombat()then llOooOOolI=
+true local oIIOOOIllo,oOOooIlOOo,IOIloooolI,OlOlOolIOl=lOOoOIlllO.TPChase,lOOoOIlllO.AutoM1,lOOoOIlllO.AutoCombo,lOOoOIlllO.FruitM1 lOOoOIlllO.TPChase,lOOoOIlllO.
+AutoM1,lOOoOIlllO.AutoCombo,lOOoOIlllO.FruitM1=false,false,false,false IOIloOOolI.Jump=true pcall(function
+()IOIloOOolI:ChangeState(Enum.HumanoidStateType.Jumping)end)task.wait(0.2)IOIloOOolI.llolIlIIll=false
+task.wait(0.5)lOOoOIlllO.TPChase,lOOoOIlllO.AutoM1,lOOoOIlllO.AutoCombo,lOOoOIlllO.FruitM1=oIIOOOIllo,oOOooIlOOo,IOIloooolI,OlOlOolIOl llOooOOolI=false end
+end end end end)task.spawn(function()while lOOoOIlllO.Loaded do task.wait(0.2)if tick()-lOOoOIlllO
+.StartupTime<loOoOOoOOo.HopGraceSeconds then continue end if lOOoOIlllO.HopState==oIolIIllII({bit32.bxor(53063,53220),bit32.bxor(78632,78722),bit32.bxor(40094,39988)})and not lOOoOIlllO.
+Target then lOOoOIlllO.HopState=oIolIIllII({bit32.bxor(96843,97008),bit32.bxor(61229,61312),bit32.bxor(20437,20336),bit32.bxor(34956,34868),bit32.bxor(73335,73426),bit32.bxor(49686,49844),bit32.bxor(97055,97204)})lOOoOIlllO.HopStartTime=tick()end if lOOoOIlllO.HopState==
+oIolIIllII({bit32.bxor(40636,40455),bit32.bxor(14387,14494),bit32.bxor(55572,55729),bit32.bxor(27003,27075),bit32.bxor(72728,72893),bit32.bxor(78279,78181),bit32.bxor(55153,55258)})then local IOlIOIoOoO=getHRP()local IOIloOOolI=getHum()if IOlIOIoOoO and IOIloOOolI then local oIIOOOIllo=
+workspace:FindFirstChild(oIolIIllII({bit32.bxor(52606,52735),bit32.bxor(56429,56512),bit32.bxor(7984,8076)}))local oOOooIlOOo=oIIOOOIllo and oIIOOOIllo:FindFirstChild(
+oIolIIllII({bit32.bxor(6299,6144),bit32.bxor(79830,79739),bit32.bxor(10914,10778),bit32.bxor(57876,58045),bit32.bxor(86804,86954),bit32.bxor(37815,37689),bit32.bxor(44002,43855),bit32.bxor(99307,99156),bit32.bxor(73962,73795),bit32.bxor(23212,23117),bit32.bxor(2165,2281),bit32.bxor(37671,37767),bit32.bxor(13420,13505),bit32.bxor(74905,74811),bit32.bxor(81101,80996)}))local IOIloooolI if oOOooIlOOo then IOIloooolI=oOOooIlOOo.Position.IoOoOIloOI+(oOOooIlOOo.Size.IoOoOIloOI/2)+loOoOOoOOo.
+WaterSurfaceMargin else IOIloooolI=IOlIOIoOoO.Position.IoOoOIloOI end if not IOlIOIoOoO.Anchored then pcall(
+function()IOIloOOolI:ChangeState(Enum.HumanoidStateType.Physics)IOIloOOolI.PlatformStand=true
+end)IOlIOIoOoO.Anchored=true end IOlIOIoOoO.CFrame=CFrame.lIIOOIollI(IOlIOIoOoO.Position.oollolIooI,IOIloooolI,IOlIOIoOoO.Position.lOOlOIIoOO)IOlIOIoOoO.
 AssemblyLinearVelocity=Vector3.zero if not isInCombat()and not
-isBountyLossCombat()then IIolOoIo.HopState='hopping'IIlOIlol.Anchored=false pcall(function()
-olooOlIO.PlatformStand=false olooOlIO:ChangeState(Enum.HumanoidStateType.Running)end)
-startHopLoop()end end elseif IIolOoIo.HopState=='hopping'then IIolOoIo.Target=nil IIolOoIo.AimPos=nil
-local IIlOIlol=getHRP()if IIlOIlol and IIlOIlol.Anchored then IIlOIlol.Anchored=false local olooOlIO=getHum()
-if olooOlIO then olooOlIO.PlatformStand=false pcall(function()olooOlIO:ChangeState(Enum.
-HumanoidStateType.Running)end)end end end end end)task.spawn(function()while IIolOoIo.
-Loaded do task.wait(0.1)local IIlOIlol=getChar()local olooOlIO=IIlOIlol and IIlOIlol:
-FindFirstChildOfClass('Humanoid')local IOlOllOO=IIlOIlol and IIlOIlol:FindFirstChild(
-'HumanoidRootPart')if olooOlIO and IOlOllOO and olooOlIO.Health>0 then if IIolOoIo.LastHealth==0 then IIolOoIo.
-LastHealth=olooOlIO.Health elseif olooOlIO.Health<IIolOoIo.LastHealth then local IloOloll=nil local IOIOlIol=
-200 for IoIIlIoo,IIIOoIIo in ipairs(IOolOOOI:GetPlayers())do if IIIOoIIo~=OoooollI and not isPvpOff(IIIOoIIo)then local OllOIloO
-=IIIOoIIo.Character local llOIIllO=OllOIloO and OllOIloO:FindFirstChild('HumanoidRootPart')local llOlllOI=OllOIloO and OllOIloO:
-FindFirstChildOfClass('Humanoid')if llOIIllO and llOlllOI and llOlllOI.Health>0 then local loolOllo=(llOIIllO.
-Position-IOlOllOO.Position).Magnitude if loolOllo<=IOIOlIol then IOIOlIol=loolOllo IloOloll=IIIOoIIo end end end end if IloOloll
-then IIolOoIo.TimeoutBlacklist[IloOloll.UserId]=nil IIolOoIo.FarBlacklist[IloOloll.UserId]=nil IIolOoIo.
-AllyBlacklist[IloOloll.UserId]=nil IIolOoIo.SafeZoneSkip[IloOloll.UserId]=nil IIolOoIo.Target=IloOloll IIolOoIo.
-TrackedTarget=IloOloll IIolOoIo.TrackedSince=tick()IIolOoIo.HopState='lolloloI'end end IIolOoIo.LastHealth=olooOlIO.
-Health elseif olooOlIO and olooOlIO.Health<=0 then IIolOoIo.LastHealth=0 end end end)local IIlOIlol=0
-local olooOlIO=0 local IOlOllOO=OllllIOO.Heartbeat:Connect(function()pcall(scanAllyMessages)if
-tick()-olooOlIO>1 then olooOlIO=tick()local IOlOllOO=IIolOoIo.Target rebuildTargetList()if IIolOoIo.Target then
-if IIolOoIo.TrackedTarget~=IIolOoIo.Target then IIolOoIo.TrackedTarget=IIolOoIo.Target IIolOoIo.TrackedSince=tick()
-elseif tick()-IIolOoIo.TrackedSince>lOoOOloo.TargetHoldLimit then IIolOoIo.TimeoutBlacklist[IIolOoIo.Target.
-UserId]=true IIolOoIo.Target=nil IIolOoIo.TargetIndex=1 IIolOoIo.TrackedTarget=nil end else IIolOoIo.
-TrackedTarget=nil end if IOlOllOO and IIolOoIo.Target and lOoOOloo.TargetPriority=='Nearest'then for
-IloOloll,IOIOlIol in ipairs(IIolOoIo.TargetList)do if IOIOlIol.Player==IOlOllOO then IIolOoIo.TargetIndex=IloOloll IIolOoIo.Target=
-IOlOllOO break end end end end if IIolOoIo.TPChase and not IooOIOIO and IIolOoIo.HopState=='lolloloI'then local
-IOlOllOO=IIolOoIo.Target local IloOloll=IOlOllOO and IOlOllOO.Character and IOlOllOO.Character:FindFirstChildOfClass(
-'Humanoid')if IOlOllOO and IloOloll and IloOloll.Health>0 then IooOIOIO=true task.spawn(function()
-chaseLoop(IOlOllOO)IooOIOIO=false end)end end if IIolOoIo.AutoM1 and IIolOoIo.HopState=='lolloloI'then local IOlOllOO=
-tick()if IOlOllOO-IIlOIlol>=0.1 then pcall(autoM1)IIlOIlol=IOlOllOO end end end)local IloOloll=Instance.IoIlOOOO(
-'ScreenGui')IloOloll.Name='ABUI'IloOloll.ResetOnSpawn=false IloOloll.Parent=OoooollI:WaitForChild(
-'PlayerGui')local IOIOlIol=Instance.IoIlOOOO('Frame')IOIOlIol.Size=UDim2.IoIlOOOO(0,500,0,430)IOIOlIol.
-AnchorPoint=Vector2.IoIlOOOO(0.5,0.5)IOIOlIol.Position=UDim2.IoIlOOOO(0.5,0,0.5,0)IOIOlIol.
-BackgroundColor3=oOlIIOoo.MainBg IOIOlIol.BackgroundTransparency=0.3 IOIOlIol.BorderSizePixel=0 IOIOlIol.
-Active=true IOIOlIol.Draggable=true IOIOlIol.Visible=false IOIOlIol.Parent=IloOloll Instance.IoIlOOOO(
-'UICorner',IOIOlIol).CornerRadius=UDim.IoIlOOOO(0,10)local IoIIlIoo=Instance.IoIlOOOO('UIStroke',IOIOlIol)IoIIlIoo
-.Color=oOlIIOoo.Stroke IoIIlIoo.Thickness=1 local IIIOoIIo=Instance.IoIlOOOO('Frame')IIIOoIIo.Size=UDim2.IoIlOOOO(1,0
-,0,36)IIIOoIIo.BackgroundColor3=oOlIIOoo.TitleBarBg IIIOoIIo.BackgroundTransparency=0.3 IIIOoIIo.
-BorderSizePixel=0 IIIOoIIo.Parent=IOIOlIol Instance.IoIlOOOO('UICorner',IIIOoIIo).CornerRadius=UDim.IoIlOOOO(0
-,10)local OllOIloO=Instance.IoIlOOOO('Frame')OllOIloO.Size=UDim2.IoIlOOOO(1,0,0,10)OllOIloO.Position=UDim2.IoIlOOOO(
-0,0,1,-10)OllOIloO.BackgroundColor3=oOlIIOoo.TitleBarBg OllOIloO.BackgroundTransparency=0.3 OllOIloO.
-BorderSizePixel=0 OllOIloO.Parent=IIIOoIIo local llOIIllO=Instance.IoIlOOOO('Frame')llOIIllO.Size=UDim2.IoIlOOOO(1,-16
-,0,1)llOIIllO.Position=UDim2.IoIlOOOO(0,8,1,-1)llOIIllO.BackgroundColor3=oOlIIOoo.TitleSep llOIIllO.
-BorderSizePixel=0 llOIIllO.Parent=IIIOoIIo local llOlllOI=Instance.IoIlOOOO('TextLabel')llOlllOI.Size=UDim2.IoIlOOOO(
-0.45,-8,1,0)llOlllOI.Position=UDim2.IoIlOOOO(0,12,0,0)llOlllOI.BackgroundTransparency=1 llOlllOI.Text=
-'Auto bounty | '..getSeaName()llOlllOI.TextColor3=oOlIIOoo.TextPrimary llOlllOI.Font=Enum.Font.
-GothamBold llOlllOI.TextSize=15 llOlllOI.TextXAlignment=Enum.TextXAlignment.Left llOlllOI.
-TextTruncate=Enum.TextTruncate.AtEnd llOlllOI.Parent=IIIOoIIo local loolOllo=Instance.IoIlOOOO('Frame')loolOllo.
-Size=UDim2.IoIlOOOO(0.42,0,1,-6)loolOllo.Position=UDim2.IoIlOOOO(0.45,0,0,3)loolOllo.
-BackgroundTransparency=1 loolOllo.Parent=IIIOoIIo local IOIIlOll=Instance.IoIlOOOO('ImageLabel')IOIIlOll.Size=
-UDim2.IoIlOOOO(0,28,0,28)IOIIlOll.Position=UDim2.IoIlOOOO(1,-28,0.5,-14)IOIIlOll.BackgroundColor3=Color3
-.fromRGB(200,200,200)IOIIlOll.BackgroundTransparency=0.3 IOIIlOll.BorderSizePixel=0 IOIIlOll.Parent=loolOllo
-Instance.IoIlOOOO('UICorner',IOIIlOll).CornerRadius=UDim.IoIlOOOO(1,0)local OlIOIIOo=Instance.IoIlOOOO(
-'Frame')OlIOIIOo.Size=UDim2.IoIlOOOO(1,-34,1,0)OlIOIIOo.Position=UDim2.IoIlOOOO(0,0,0,0)OlIOIIOo.
-BackgroundTransparency=1 OlIOIIOo.Parent=loolOllo local loOIIllo=Instance.IoIlOOOO('TextLabel')loOIIllo.Size=
-UDim2.IoIlOOOO(1,0,0.5,0)loOIIllo.Position=UDim2.IoIlOOOO(0,0,0,0)loOIIllo.BackgroundTransparency=1 loOIIllo.
-Text=OoooollI.DisplayName loOIIllo.TextColor3=oOlIIOoo.TextPrimary loOIIllo.Font=Enum.Font.GothamBold loOIIllo.
-TextSize=12 loOIIllo.TextXAlignment=Enum.TextXAlignment.Right loOIIllo.TextTruncate=Enum.
-TextTruncate.AtEnd loOIIllo.Parent=OlIOIIOo local olIlOolo=Instance.IoIlOOOO('TextLabel')olIlOolo.Size=UDim2.IoIlOOOO(
-1,0,0.5,0)olIlOolo.Position=UDim2.IoIlOOOO(0,0,0.5,0)olIlOolo.BackgroundTransparency=1 olIlOolo.Text='@'..
-OoooollI.Name olIlOolo.TextColor3=oOlIIOoo.TextSecondary olIlOolo.Font=Enum.Font.Gotham olIlOolo.TextSize=10 olIlOolo.
-TextXAlignment=Enum.TextXAlignment.Right olIlOolo.TextTruncate=Enum.TextTruncate.AtEnd
-olIlOolo.Parent=OlIOIIOo task.spawn(function()local loIOIolI,lIOolOll=pcall(function()return IOolOOOI:
-GetUserThumbnailAsync(OoooollI.UserId,Enum.ThumbnailType.HeadShot,Enum.ThumbnailSize.
-Size48x48)end)if loIOIolI and lIOolOll then IOIIlOll.Image=lIOolOll end end)local loIOIolI=Instance.IoIlOOOO(
-'TextButton')loIOIolI.Size=UDim2.IoIlOOOO(0,26,0,26)loIOIolI.Position=UDim2.IoIlOOOO(1,-60,0,5)loIOIolI.
-BackgroundColor3=oOlIIOoo.ButtonBg loIOIolI.Text='\OOollllO{2014}'loIOIolI.TextColor3=oOlIIOoo.ButtonText loIOIolI.Font=
-Enum.Font.GothamBold loIOIolI.TextSize=14 loIOIolI.Parent=IIIOoIIo Instance.IoIlOOOO('UICorner',loIOIolI).
-CornerRadius=UDim.IoIlOOOO(0,5)local lIOolOll=Instance.IoIlOOOO('TextButton')lIOolOll.Size=UDim2.IoIlOOOO(0,
-26,0,26)lIOolOll.Position=UDim2.IoIlOOOO(1,-30,0,5)lIOolOll.BackgroundColor3=oOlIIOoo.ButtonBg lIOolOll.Text=
-'\OOollllO{OIOlIool}'lIOolOll.TextColor3=oOlIIOoo.ButtonText lIOolOll.Font=Enum.Font.GothamBold lIOolOll.TextSize=16 lIOolOll.
-Parent=IIIOoIIo Instance.IoIlOOOO('UICorner',lIOolOll).CornerRadius=UDim.IoIlOOOO(0,5)local loIIoloO=Instance.
-IoIlOOOO('Frame')loIIoloO.Size=UDim2.IoIlOOOO(1,-32,1,-190)loIIoloO.Position=UDim2.IoIlOOOO(0,16,0,44)loIIoloO.
-BackgroundTransparency=1 loIIoloO.Parent=IOIOlIol local function makeRow(oOIIOOlO,loIIloIo,oIIIooOo)local lIOIoOoO=(oOIIOOlO-1)*
-28 local IllollOI=Instance.IoIlOOOO('TextLabel')IllollOI.Size=UDim2.IoIlOOOO(0,140,0,26)IllollOI.Position=UDim2
-.IoIlOOOO(0,0,0,lIOIoOoO)IllollOI.BackgroundTransparency=1 IllollOI.Text=loIIloIo IllollOI.TextColor3=oOlIIOoo.TextPrimary IllollOI.
-Font=Enum.Font.GothamBold IllollOI.TextSize=15 IllollOI.TextXAlignment=Enum.TextXAlignment.
-Left IllollOI.Parent=loIIoloO local lOOIOllo=Instance.IoIlOOOO('TextLabel')lOOIOllo.Size=UDim2.IoIlOOOO(0,10,0,26)lOOIOllo.
-Position=UDim2.IoIlOOOO(0,140,0,lIOIoOoO)lOOIOllo.BackgroundTransparency=1 lOOIOllo.Text=':'lOOIOllo.TextColor3=oOlIIOoo
-.TextPrimary lOOIOllo.Font=Enum.Font.GothamBold lOOIOllo.TextSize=15 lOOIOllo.TextXAlignment=Enum.
-TextXAlignment.Left lOOIOllo.Parent=loIIoloO local oollOooO=Instance.IoIlOOOO('TextLabel')oollOooO.Size=UDim2.
-IoIlOOOO(1,-170,0,26)oollOooO.Position=UDim2.IoIlOOOO(0,162,0,lIOIoOoO)oollOooO.BackgroundTransparency=1 oollOooO.Text
-=oIIIooOo oollOooO.TextColor3=oOlIIOoo.TextValue oollOooO.Font=Enum.Font.Gotham oollOooO.TextSize=15 oollOooO.
-TextXAlignment=Enum.TextXAlignment.Left oollOooO.TextTruncate=Enum.TextTruncate.AtEnd oollOooO
-.Parent=loIIoloO return oollOooO end local oOIIOOlO=makeRow(1,'Status','Idle')local loIIloIo=makeRow(2,
-'Bounty','0')local oIIIooOo=makeRow(3,'Players','0')local lIOIoOoO=makeRow(4,'JobId','-')local
-IllollOI=makeRow(5,'Target','nil')local lOOIOllo=makeRow(6,'Bounty Earned','0')local oollOooO=
-makeRow(7,'Time','0M 0S')local IIOOOloI=Instance.IoIlOOOO('TextLabel')IIOOOloI.Size=UDim2.IoIlOOOO(0,20,
-0,26)IIOOOloI.Position=UDim2.IoIlOOOO(1,-100,0,0)IIOOOloI.BackgroundTransparency=1 IIOOOloI.Text=
-'\OOollllO{25cf}'IIOOOloI.Font=Enum.Font.GothamBold IIOOOloI.TextSize=18 IIOOOloI.TextColor3=Color3.fromRGB(
-0,255,100)IIOOOloI.TextXAlignment=Enum.TextXAlignment.Left IIOOOloI.Parent=loIIoloO local IlOolOIl=Instance.
-IoIlOOOO('TextLabel')IlOolOIl.Size=UDim2.IoIlOOOO(0,80,0,26)IlOolOIl.Position=UDim2.IoIlOOOO(1,-80,0,0)IlOolOIl.
-BackgroundTransparency=1 IlOolOIl.Text='OIloOloo:00'IlOolOIl.Font=Enum.Font.GothamBold IlOolOIl.TextSize=
-13 IlOolOIl.TextColor3=oOlIIOoo.TextValue IlOolOIl.TextXAlignment=Enum.TextXAlignment.Left IlOolOIl.Parent=loIIoloO
-local oOIolIlO=Instance.IoIlOOOO('TextLabel')oOIolIlO.Size=UDim2.IoIlOOOO(0,20,0,26)oOIolIlO.Position=UDim2.
-IoIlOOOO(1,-100,0,28)oOIolIlO.BackgroundTransparency=1 oOIolIlO.Text='\OOollllO{25cf}'oOIolIlO.Font=Enum.Font.
-GothamBold oOIolIlO.TextSize=18 oOIolIlO.TextColor3=Color3.fromRGB(0,255,100)oOIolIlO.
-TextXAlignment=Enum.TextXAlignment.Left oOIolIlO.Parent=loIIoloO local lIlIIoIO=Instance.IoIlOOOO(
-'TextLabel')lIlIIoIO.Size=UDim2.IoIlOOOO(0,80,0,26)lIlIIoIO.Position=UDim2.IoIlOOOO(1,-80,0,28)lIlIIoIO.
-BackgroundTransparency=1 lIlIIoIO.Text='Ping:00'lIlIIoIO.Font=Enum.Font.GothamBold lIlIIoIO.
-TextSize=13 lIlIIoIO.TextColor3=oOlIIOoo.TextValue lIlIIoIO.TextXAlignment=Enum.TextXAlignment.Left
-lIlIIoIO.Parent=loIIoloO local oIloOlIo=Instance.IoIlOOOO('Frame')oIloOlIo.Size=UDim2.IoIlOOOO(1,0,0,1)oIloOlIo.Position=
-UDim2.IoIlOOOO(0,0,0,200)oIloOlIo.BackgroundColor3=oOlIIOoo.Divider oIloOlIo.BorderSizePixel=0 oIloOlIo.Parent
-=loIIoloO local olOOllOI=Instance.IoIlOOOO('Frame')olOOllOI.Size=UDim2.IoIlOOOO(1,-32,0,134)olOOllOI.Position=UDim2
-.IoIlOOOO(0,16,1,-150)olOOllOI.BackgroundTransparency=1 olOOllOI.Parent=IOIOlIol local oIOlOOIO local IOooolOO=
-Instance.IoIlOOOO('TextButton')IOooolOO.Size=UDim2.IoIlOOOO(1,0,0,38)IOooolOO.Position=UDim2.IoIlOOOO(0,0,0
-,0)IOooolOO.BackgroundColor3=oOlIIOoo.SkipBg IOooolOO.Text='Skip Player'IOooolOO.TextColor3=oOlIIOoo.SkipText IOooolOO
-.Font=Enum.Font.GothamBold IOooolOO.TextSize=15 IOooolOO.Parent=olOOllOI Instance.IoIlOOOO('UICorner',
-IOooolOO).CornerRadius=UDim.IoIlOOOO(0,6)IOooolOO.MouseButton1Click:Connect(function()local llIolIll=IIolOoIo.
-Target if llIolIll then IIolOoIo.TimeoutBlacklist[llIolIll.UserId]=true IIolOoIo.Target=nil IIolOoIo.TargetIndex=
-1 IIolOoIo.TrackedTarget=nil IOooolOO.Text='Skipped!'task.wait(0.5)IOooolOO.Text='Skip Player'end
-end)local llIolIll=Instance.IoIlOOOO('TextButton')llIolIll.Size=UDim2.IoIlOOOO(1,0,0,38)llIolIll.Position=
-UDim2.IoIlOOOO(0,0,0,46)llIolIll.BackgroundColor3=oOlIIOoo.ButtonBg llIolIll.Text='Exit'llIolIll.TextColor3=oOlIIOoo.
-ButtonText llIolIll.Font=Enum.Font.GothamBold llIolIll.TextSize=15 llIolIll.Parent=olOOllOI Instance.
-IoIlOOOO('UICorner',llIolIll).CornerRadius=UDim.IoIlOOOO(0,6)llIolIll.MouseButton1Click:Connect(
-function()if oIOlOOIO then oIOlOOIO()end end)local IIIIOoOI=Instance.IoIlOOOO('TextButton')IIIIOoOI.Size=
-UDim2.IoIlOOOO(1,0,0,38)IIIIOoOI.Position=UDim2.IoIlOOOO(0,0,0,92)IIIIOoOI.BackgroundColor3=oOlIIOoo.ButtonBg
-IIIIOoOI.Text='Server oIlIlOIo'IIIIOoOI.TextColor3=oOlIIOoo.ButtonText IIIIOoOI.Font=Enum.Font.GothamBold IIIIOoOI.
-TextSize=15 IIIIOoOI.Parent=olOOllOI Instance.IoIlOOOO('UICorner',IIIIOoOI).CornerRadius=UDim.IoIlOOOO(0,6)
-IIIIOoOI.MouseButton1Click:Connect(function()if isBountyLossCombat()then IIIIOoOI.Text=
-'Bounty Risk!'task.wait(1)IIIIOoOI.Text='Server oIlIlOIo'return end if IIolOoIo.HopState==
-'hopping'then return end IIolOoIo.HopState='hopping'startHopLoop()end)local OlolOOlI=Instance
-.IoIlOOOO('TextLabel')OlolOOlI.Size=UDim2.IoIlOOOO(0,220,0,16)OlolOOlI.Position=UDim2.IoIlOOOO(1,-228,1,-18
-)OlolOOlI.BackgroundTransparency=1 OlolOOlI.Text=lOloOoOl..' \OOollllO{2014} made llllIlIO 5hu_ta'OlolOOlI.TextColor3=
-oOlIIOoo.TextValue OlolOOlI.Font=Enum.Font.GothamBold OlolOOlI.TextSize=11 OlolOOlI.TextXAlignment=Enum.
-TextXAlignment.Right OlolOOlI.Parent=IOIOlIol local oloIIoOo=Instance.IoIlOOOO('TextButton')oloIIoOo.Size=
-UDim2.IoIlOOOO(0,44,0,44)oloIIoOo.Position=UDim2.IoIlOOOO(0,20,0,20)oloIIoOo.BackgroundColor3=oOlIIOoo.
-ToggleBtnBg oloIIoOo.Text='\OOollllO{1f4cb}'oloIIoOo.TextSize=22 oloIIoOo.TextColor3=oOlIIOoo.ToggleBtnText oloIIoOo.
-Font=Enum.Font.GothamBold oloIIoOo.Active=true oloIIoOo.Draggable=true oloIIoOo.Parent=IloOloll Instance
-.IoIlOOOO('UICorner',oloIIoOo).CornerRadius=UDim.IoIlOOOO(1,0)local lIlollOI=Instance.IoIlOOOO('UIStroke',
-oloIIoOo)lIlollOI.Color=oOlIIOoo.ToggleBtnStroke lIlollOI.Thickness=1 oloIIoOo.MouseButton1Click:Connect(
-function()IOIOlIol.Visible=not IOIOlIol.Visible end)local function getStatusText()if IIolOoIo.
-HopState=='waiting'then return'Waiting (InCombat)'end if IIolOoIo.HopState=='hopping'
-then return'Hopping'end if IIolOoIo.Target then if IIolOoIo.TPChase then return'Chasing'end
-return'Target oloIIolO'end return'Idle'end oIOlOOIO=function()IIolOoIo.TPChase=false IIolOoIo.AutoM1=
-false IIolOoIo.AutoCombo=false IIolOoIo.CameraLock=false IIolOoIo.AutoHop=false IIolOoIo.FruitM1=false IIolOoIo.
-Unbreakable=false IIolOoIo.AimPos=nil IIolOoIo.DeathDodge=false IIolOoIo.GunAimbot=false IIolOoIo.HopState=
-'lolloloI'if IIolOoIo.NoClip then applyNoClip(false)end if IIolOoIo.WalkWater then applyWalkWater(
-false)end for IIIollol,oOooooII in ipairs(oOoOIoll)do oOooooII:Disconnect()end oOoOIoll={}for IIIollol,oOooooII in ipairs(OOollllO)
-do pcall(function()oOooooII:Disconnect()end)end OOollllO={}for IIIollol,oOooooII in ipairs(IOolOOOI:GetPlayers()
-)do removeNameESP(oOooooII)end IIolOoIo.Loaded=false local IIIollol=getHRP()if IIIollol then IIIollol.Anchored=
-false end if IOlOllOO then IOlOllOO:Disconnect()end pcall(function()OllllIOO:UnbindFromRenderStep(
-'ABAimLock')end)IloOloll:Destroy()getgenv().AB_Lock=false end local IIIollol=false loIOIolI.
-MouseButton1Click:Connect(function()IIIollol=not IIIollol loIIoloO.Visible=not IIIollol olOOllOI.Visible=not IIIollol
-OlolOOlI.Visible=not IIIollol IOIOlIol.Size=IIIollol and UDim2.IoIlOOOO(0,500,0,36)or UDim2.IoIlOOOO(0,500,0,430)
-IOIOlIol.Position=IIIollol and UDim2.IoIlOOOO(0.5,0,0.5,-172)or UDim2.IoIlOOOO(0.5,0,0.5,0)end)lIOolOll.
-MouseButton1Click:Connect(function()if oIOlOOIO then oIOlOOIO()end end)task.spawn(function()
-while IIolOoIo.Loaded do task.wait(0.2)if not IOIOlIol.Parent then break end local oOooooII=
-getBounty(OoooollI)or 0 oOIIOOlO.Text=getStatusText()loIIloIo.Text=shortNumber(oOooooII)oIIIooOo.Text=tostring(#IOolOOOI:
-GetPlayers())lIOIoOoO.Text=game.JobId~=''and game.JobId or'-'IllollOI.Text=IIolOoIo.Target and IIolOoIo.
-Target.Name or'nil'if IIIOlIII.BountyEarned<0 then IIIOlIII.BountyEarned=0 end lOOIOllo.Text=
-commaFormat(IIIOlIII.BountyEarned)oollOooO.Text=formatTime(os.time()-IIIOlIII.StartTime)local oIIIOllO=math
-.floor((OoooollI:GetNetworkPing()or 0)*1000+0.5)IlOolOIl.Text='OIloOloo:'..tostring(olIolIOO)lIlIIoIO.Text=
-'Ping:'..tostring(oIIIOllO)if olIolIOO<=25 then IIOOOloI.TextColor3=Color3.fromRGB(255,50,50)elseif
-olIolIOO<=50 then IIOOOloI.TextColor3=Color3.fromRGB(255,255,50)else IIOOOloI.TextColor3=Color3.
-fromRGB(50,255,50)end if oIIIOllO<=25 then oOIolIlO.TextColor3=Color3.fromRGB(50,255,50)
-elseif oIIIOllO<=75 then oOIolIlO.TextColor3=Color3.fromRGB(255,255,50)else oOIolIlO.TextColor3=
-Color3.fromRGB(255,50,50)end end end)print('[IIIolOOO '..lOloOoOl..'] Loaded.')
+isBountyLossCombat()then lOOoOIlllO.HopState=oIolIIllII({bit32.bxor(21058,21222),bit32.bxor(25199,25292),bit32.bxor(49069,48913),bit32.bxor(69207,69355),bit32.bxor(53380,53281),bit32.bxor(26361,26203),bit32.bxor(20432,20347)})IOlIOIoOoO.Anchored=false pcall(function()
+IOIloOOolI.PlatformStand=false IOIloOOolI:ChangeState(Enum.HumanoidStateType.Running)end)
+startHopLoop()end end elseif lOOoOIlllO.HopState==oIolIIllII({bit32.bxor(48169,48269),bit32.bxor(62694,62533),bit32.bxor(42480,42316),bit32.bxor(89133,89233),bit32.bxor(84135,83970),bit32.bxor(79746,79648),bit32.bxor(23358,23445)})then lOOoOIlllO.Target=nil lOOoOIlllO.AimPos=nil
+local IOlIOIoOoO=getHRP()if IOlIOIoOoO and IOlIOIoOoO.Anchored then IOlIOIoOoO.Anchored=false local IOIloOOolI=getHum()
+if IOIloOOolI then IOIloOOolI.PlatformStand=false pcall(function()IOIloOOolI:ChangeState(Enum.
+HumanoidStateType.Running)end)end end end end end)task.spawn(function()while lOOoOIlllO.
+Loaded do task.wait(0.1)local IOlIOIoOoO=getChar()local IOIloOOolI=IOlIOIoOoO and IOlIOIoOoO:
+FindFirstChildOfClass(oIolIIllII({bit32.bxor(42925,42793),bit32.bxor(28984,29057),bit32.bxor(65122,65219),bit32.bxor(83322,83415),bit32.bxor(17108,17014),bit32.bxor(99686,99781),bit32.bxor(5983,6138),bit32.bxor(62896,62744)}))local oIIOOOIllo=IOlIOIoOoO and IOlIOIoOoO:FindFirstChild(
+oIolIIllII({bit32.bxor(8015,8139),bit32.bxor(29480,29585),bit32.bxor(18676,18517),bit32.bxor(86793,86948),bit32.bxor(62304,62402),bit32.bxor(53932,53775),bit32.bxor(2504,2413),bit32.bxor(79677,79765),bit32.bxor(40208,40334),bit32.bxor(34463,34364),bit32.bxor(15916,16015),bit32.bxor(41326,41430),bit32.bxor(71912,71796),bit32.bxor(24466,24383),bit32.bxor(53358,53456),bit32.bxor(5292,5140)}))if IOIloOOolI and oIIOOOIllo and IOIloOOolI.Health>0 then if lOOoOIlllO.LastHealth==0 then lOOoOIlllO.
+LastHealth=IOIloOOolI.Health elseif IOIloOOolI.Health<lOOoOIlllO.LastHealth then local oOOooIlOOo=nil local IOIloooolI=
+bit32.bxor(36999,36943) for OlOlOolIOl,lOOIIOIOoo in ipairs(OIoIIIoIOO:GetPlayers())do if lOOIIOIOoo~=IIoOoIlIlI and not isPvpOff(lOOIIOIOoo)then local IOlloIIloO
+=lOOIIOIOoo.Character local IOIIlIlIII=IOlloIIloO and IOlloIIloO:FindFirstChild(oIolIIllII({bit32.bxor(19577,19709),bit32.bxor(31205,31068),bit32.bxor(48867,48706),bit32.bxor(84607,84690),bit32.bxor(14795,14697),bit32.bxor(50523,50680),bit32.bxor(93391,93290),bit32.bxor(81266,81370),bit32.bxor(33599,33697),bit32.bxor(65052,65215),bit32.bxor(54137,54234),bit32.bxor(19475,19627),bit32.bxor(98596,98744),bit32.bxor(91313,91164),bit32.bxor(23802,23620),bit32.bxor(75555,75675)}))local llOoolloIo=IOlloIIloO and IOlloIIloO:
+FindFirstChildOfClass(oIolIIllII({bit32.bxor(99990,99858),bit32.bxor(88309,88140),bit32.bxor(25968,26065),bit32.bxor(40890,40727),bit32.bxor(2561,2723),bit32.bxor(1424,1331),bit32.bxor(92968,93069),bit32.bxor(58721,58825)}))if IOIIlIlIII and llOoolloIo and llOoolloIo.Health>0 then local OlIoOoOlOI=(IOIIlIlIII.
+Position-oIIOOOIllo.Position).Magnitude if OlIoOoOlOI<=IOIloooolI then IOIloooolI=OlIoOoOlOI oOOooIlOOo=lOOIIOIOoo end end end end if oOOooIlOOo
+then lOOoOIlllO.TimeoutBlacklist[oOOooIlOOo.UserId]=nil lOOoOIlllO.FarBlacklist[oOOooIlOOo.UserId]=nil lOOoOIlllO.
+AllyBlacklist[oOOooIlOOo.UserId]=nil lOOoOIlllO.SafeZoneSkip[oOOooIlOOo.UserId]=nil lOOoOIlllO.Target=oOOooIlOOo lOOoOIlllO.
+TrackedTarget=oOOooIlOOo lOOoOIlllO.TrackedSince=tick()lOOoOIlllO.HopState=oIolIIllII({bit32.bxor(96461,96366),bit32.bxor(32139,32033),bit32.bxor(13422,13508)})end end lOOoOIlllO.LastHealth=IOIloOOolI.
+Health elseif IOIloOOolI and IOIloOOolI.Health<=0 then lOOoOIlllO.LastHealth=0 end end end)local IOlIOIoOoO=0
+local IOIloOOolI=0 local oIIOOOIllo=OoolllIloI.Heartbeat:Connect(function()pcall(scanAllyMessages)if
+tick()-IOIloOOolI>1 then IOIloOOolI=tick()local oIIOOOIllo=lOOoOIlllO.Target rebuildTargetList()if lOOoOIlllO.Target then
+if lOOoOIlllO.TrackedTarget~=lOOoOIlllO.Target then lOOoOIlllO.TrackedTarget=lOOoOIlllO.Target lOOoOIlllO.TrackedSince=tick()
+elseif tick()-lOOoOIlllO.TrackedSince>loOoOOoOOo.TargetHoldLimit then lOOoOIlllO.TimeoutBlacklist[lOOoOIlllO.Target.
+UserId]=true lOOoOIlllO.Target=nil lOOoOIlllO.TargetIndex=1 lOOoOIlllO.TrackedTarget=nil end else lOOoOIlllO.
+TrackedTarget=nil end if oIIOOOIllo and lOOoOIlllO.Target and loOoOOoOOo.TargetPriority==oIolIIllII({bit32.bxor(70228,70358),bit32.bxor(63086,63175),bit32.bxor(15215,15298),bit32.bxor(21649,21551),bit32.bxor(20179,20090),bit32.bxor(10889,10806),bit32.bxor(86043,86179)})then for
+oOOooIlOOo,IOIloooolI in ipairs(lOOoOIlllO.TargetList)do if IOIloooolI.Player==oIIOOOIllo then lOOoOIlllO.TargetIndex=oOOooIlOOo lOOoOIlllO.Target=
+oIIOOOIllo break end end end end if lOOoOIlllO.TPChase and not oOIoIoOOOo and lOOoOIlllO.HopState==oIolIIllII({bit32.bxor(65253,65094),bit32.bxor(77706,77600),bit32.bxor(67780,67694)})then local
+oIIOOOIllo=lOOoOIlllO.Target local oOOooIlOOo=oIIOOOIllo and oIIOOOIllo.Character and oIIOOOIllo.Character:FindFirstChildOfClass(
+oIolIIllII({bit32.bxor(3752,3628),bit32.bxor(92730,92803),bit32.bxor(51125,50964),bit32.bxor(88718,88611),bit32.bxor(98681,98779),bit32.bxor(93755,93848),bit32.bxor(33923,33830),bit32.bxor(35566,35398)}))if oIIOOOIllo and oOOooIlOOo and oOOooIlOOo.Health>0 then oOIoIoOOOo=true task.spawn(function()
+chaseLoop(oIIOOOIllo)oOIoIoOOOo=false end)end end if lOOoOIlllO.AutoM1 and lOOoOIlllO.HopState==oIolIIllII({bit32.bxor(86981,86886),bit32.bxor(14689,14795),bit32.bxor(38043,37937)})then local oIIOOOIllo=
+tick()if oIIOOOIllo-IOlIOIoOoO>=0.1 then pcall(autoM1)IOlIOIoOoO=oIIOOOIllo end end end)local oOOooIlOOo=Instance.lIIOOIollI(
+oIolIIllII({bit32.bxor(77049,76902),bit32.bxor(24821,24666),bit32.bxor(69128,69302),bit32.bxor(8805,8908),bit32.bxor(13987,13834),bit32.bxor(65783,65621),bit32.bxor(48737,48874),bit32.bxor(28698,28835),bit32.bxor(74201,74108)}))oOOooIlOOo.Name=oIolIIllII({bit32.bxor(30828,30945),bit32.bxor(77616,77758),bit32.bxor(59287,59150),bit32.bxor(48963,49094)})oOOooIlOOo.ResetOnSpawn=false oOOooIlOOo.Parent=IIoOoIlIlI:WaitForChild(
+oIolIIllII({bit32.bxor(49626,49478),bit32.bxor(92101,92005),bit32.bxor(68684,68833),bit32.bxor(92000,92117),bit32.bxor(69088,68937),bit32.bxor(89449,89559),bit32.bxor(2147,2280),bit32.bxor(22691,22554),bit32.bxor(67993,67900)}))local IOIloooolI=Instance.lIIOOIollI(oIolIIllII({bit32.bxor(20429,20295),bit32.bxor(4495,4401),bit32.bxor(81367,81274),bit32.bxor(74065,74224),bit32.bxor(37327,37222)}))IOIloooolI.Size=UDim2.lIIOOIollI(0,bit32.bxor(9789,10185),0,bit32.bxor(12360,12774))IOIloooolI.
+AnchorPoint=Vector2.lIIOOIollI(0.5,0.5)IOIloooolI.Position=UDim2.lIIOOIollI(0.5,0,0.5,0)IOIloooolI.
+BackgroundColor3=OlloOoOOoo.MainBg IOIloooolI.BackgroundTransparency=0.3 IOIloooolI.BorderSizePixel=0 IOIloooolI.
+Active=true IOIloooolI.Draggable=true IOIloooolI.Visible=false IOIloooolI.Parent=oOOooIlOOo Instance.lIIOOIollI(
+oIolIIllII({bit32.bxor(18223,18358),bit32.bxor(94442,94319),bit32.bxor(66751,66608),bit32.bxor(12409,12506),bit32.bxor(65943,65833),bit32.bxor(19684,19526),bit32.bxor(71596,71429),bit32.bxor(95665,95503)}),IOIloooolI).CornerRadius=UDim.lIIOOIollI(0,10)local OlOlOolIOl=Instance.lIIOOIollI(oIolIIllII({bit32.bxor(26076,25925),bit32.bxor(33795,33926),bit32.bxor(16355,16252),bit32.bxor(32839,33023),bit32.bxor(99569,99407),bit32.bxor(34364,34463),bit32.bxor(95623,95520),bit32.bxor(13889,14056)}),IOIloooolI)OlOlOolIOl
+.Color=OlloOoOOoo.Stroke OlOlOolIOl.Thickness=1 local lOOIIOIOoo=Instance.lIIOOIollI(oIolIIllII({bit32.bxor(23001,22867),bit32.bxor(10462,10336),bit32.bxor(34785,34636),bit32.bxor(7424,7585),bit32.bxor(99803,99698)}))lOOIIOIOoo.Size=UDim2.lIIOOIollI(1,0
+,0,36)lOOIIOIOoo.BackgroundColor3=OlloOoOOoo.TitleBarBg lOOIIOIOoo.BackgroundTransparency=0.3 lOOIIOIOoo.
+BorderSizePixel=0 lOOIIOIOoo.Parent=IOIloooolI Instance.lIIOOIollI(oIolIIllII({bit32.bxor(75535,75670),bit32.bxor(69506,69383),bit32.bxor(98102,98233),bit32.bxor(44502,44405),bit32.bxor(97787,97605),bit32.bxor(8522,8680),bit32.bxor(81443,81546),bit32.bxor(4233,4151)}),lOOIIOIOoo).CornerRadius=UDim.lIIOOIollI(0
+,10)local IOlloIIloO=Instance.lIIOOIollI(oIolIIllII({bit32.bxor(86200,86066),bit32.bxor(31902,31776),bit32.bxor(82833,82748),bit32.bxor(90789,90628),bit32.bxor(26493,26580)}))IOlloIIloO.Size=UDim2.lIIOOIollI(1,0,0,10)IOlloIIloO.Position=UDim2.lIIOOIollI(
+0,0,1,-10)IOlloIIloO.BackgroundColor3=OlloOoOOoo.TitleBarBg IOlloIIloO.BackgroundTransparency=0.3 IOlloIIloO.
+BorderSizePixel=0 IOlloIIloO.Parent=lOOIIOIOoo local IOIIlIlIII=Instance.lIIOOIollI(oIolIIllII({bit32.bxor(71397,71279),bit32.bxor(66598,66712),bit32.bxor(60833,60684),bit32.bxor(10290,10387),bit32.bxor(76242,76155)}))IOIIlIlIII.Size=UDim2.lIIOOIollI(1,-16
+,0,1)IOIIlIlIII.Position=UDim2.lIIOOIollI(0,8,1,-1)IOIIlIlIII.BackgroundColor3=OlloOoOOoo.TitleSep IOIIlIlIII.
+BorderSizePixel=0 IOIIlIlIII.Parent=lOOIIOIOoo local llOoolloIo=Instance.lIIOOIollI(oIolIIllII({bit32.bxor(7265,7417),bit32.bxor(49011,49114),bit32.bxor(32997,32849),bit32.bxor(36415,36487),bit32.bxor(18301,18429),bit32.bxor(98615,98714),bit32.bxor(54802,54972),bit32.bxor(77928,78017),bit32.bxor(28884,28788)}))llOoolloIo.Size=UDim2.lIIOOIollI(
+0.45,-8,1,0)llOoolloIo.Position=UDim2.lIIOOIollI(0,12,0,0)llOoolloIo.BackgroundTransparency=1 llOoolloIo.Text=
+oIolIIllII({bit32.bxor(97750,97627),bit32.bxor(42049,42232),bit32.bxor(74579,74731),bit32.bxor(95349,95446),bit32.bxor(9659,9559),bit32.bxor(49683,49853),bit32.bxor(68357,68518),bit32.bxor(10635,10546),bit32.bxor(55826,55984),bit32.bxor(57477,57405),bit32.bxor(64544,64661),bit32.bxor(99037,98865),bit32.bxor(44261,44117),bit32.bxor(99127,99291)})..getSeaName()llOoolloIo.TextColor3=OlloOoOOoo.TextPrimary llOoolloIo.Font=Enum.Font.
+GothamBold llOoolloIo.TextSize=15 llOoolloIo.TextXAlignment=Enum.TextXAlignment.Left llOoolloIo.
+TextTruncate=Enum.TextTruncate.AtEnd llOoolloIo.Parent=lOOIIOIOoo local OlIoOoOlOI=Instance.lIIOOIollI(oIolIIllII({bit32.bxor(26640,26778),bit32.bxor(64191,64001),bit32.bxor(91728,91901),bit32.bxor(85860,85957),bit32.bxor(62767,62854)}))OlIoOoOlOI.
+Size=UDim2.lIIOOIollI(0.42,0,1,-6)OlIoOoOlOI.Position=UDim2.lIIOOIollI(0.45,0,0,3)OlIoOoOlOI.
+BackgroundTransparency=1 OlIoOoOlOI.Parent=lOOIIOIOoo local oOllOloIlo=Instance.lIIOOIollI(oIolIIllII({bit32.bxor(67257,67132),bit32.bxor(75736,75641),bit32.bxor(36118,36283),bit32.bxor(41451,41280),bit32.bxor(65968,65817),bit32.bxor(12132,12260),bit32.bxor(14209,14124),bit32.bxor(20193,20047),bit32.bxor(98938,99027),bit32.bxor(30534,30694)}))oOllOloIlo.Size=
+UDim2.lIIOOIollI(0,28,0,28)oOllOloIlo.Position=UDim2.lIIOOIollI(1,-28,0.5,-14)oOllOloIlo.BackgroundColor3=Color3
+.fromRGB(bit32.bxor(27082,26882),bit32.bxor(5165,5349),bit32.bxor(13660,13716))oOllOloIlo.BackgroundTransparency=0.3 oOllOloIlo.BorderSizePixel=0 oOllOloIlo.Parent=OlIoOoOlOI
+Instance.lIIOOIollI(oIolIIllII({bit32.bxor(77336,77441),bit32.bxor(39863,39730),bit32.bxor(92107,91972),bit32.bxor(46144,46307),bit32.bxor(67881,67991),bit32.bxor(44362,44520),bit32.bxor(20555,20706),bit32.bxor(71395,71261)}),oOllOloIlo).CornerRadius=UDim.lIIOOIollI(1,0)local lOIOoooooo=Instance.lIIOOIollI(
+oIolIIllII({bit32.bxor(19132,18998),bit32.bxor(53339,53477),bit32.bxor(97771,97606),bit32.bxor(1619,1778),bit32.bxor(4472,4561)}))lOIOoooooo.Size=UDim2.lIIOOIollI(1,-34,1,0)lOIOoooooo.Position=UDim2.lIIOOIollI(0,0,0,0)lOIOoooooo.
+BackgroundTransparency=1 lOIOoooooo.Parent=OlIoOoOlOI local lOIoooOlOo=Instance.lIIOOIollI(oIolIIllII({bit32.bxor(56833,56985),bit32.bxor(79110,79279),bit32.bxor(49758,49898),bit32.bxor(50928,50760),bit32.bxor(3739,3611),bit32.bxor(24590,24739),bit32.bxor(6731,6885),bit32.bxor(59728,59897),bit32.bxor(74593,74689)}))lOIoooOlOo.Size=
+UDim2.lIIOOIollI(1,0,0.5,0)lOIoooOlOo.Position=UDim2.lIIOOIollI(0,0,0,0)lOIoooOlOo.BackgroundTransparency=1 lOIoooOlOo.
+Text=IIoOoIlIlI.DisplayName lOIoooOlOo.TextColor3=OlloOoOOoo.TextPrimary lOIoooOlOo.Font=Enum.Font.GothamBold lOIoooOlOo.
+TextSize=12 lOIoooOlOo.TextXAlignment=Enum.TextXAlignment.Right lOIoooOlOo.TextTruncate=Enum.
+TextTruncate.AtEnd lOIoooOlOo.Parent=lOIOoooooo local loloIIOooO=Instance.lIIOOIollI(oIolIIllII({bit32.bxor(28250,28354),bit32.bxor(14003,13850),bit32.bxor(87684,87600),bit32.bxor(43249,43081),bit32.bxor(97060,97188),bit32.bxor(20461,20288),bit32.bxor(62367,62257),bit32.bxor(73592,73681),bit32.bxor(68066,67906)}))loloIIOooO.Size=UDim2.lIIOOIollI(
+1,0,0.5,0)loloIIOooO.Position=UDim2.lIIOOIollI(0,0,0.5,0)loloIIOooO.BackgroundTransparency=1 loloIIOooO.Text=oIolIIllII({bit32.bxor(7524,7656)})..
+IIoOoIlIlI.Name loloIIOooO.TextColor3=OlloOoOOoo.TextSecondary loloIIOooO.Font=Enum.Font.Gotham loloIIOooO.TextSize=10 loloIIOooO.
+TextXAlignment=Enum.TextXAlignment.Right loloIIOooO.TextTruncate=Enum.TextTruncate.AtEnd
+loloIIOooO.Parent=lOIOoooooo task.spawn(function()local IIOIlooOlI,OlIoOIollI=pcall(function()return OIoIIIoIOO:
+GetUserThumbnailAsync(IIoOoIlIlI.UserId,Enum.ThumbnailType.HeadShot,Enum.ThumbnailSize.
+Size48x48)end)if IIOIlooOlI and OlIoOIollI then oOllOloIlo.Image=OlIoOIollI end end)local IIOIlooOlI=Instance.lIIOOIollI(
+oIolIIllII({bit32.bxor(42066,42186),bit32.bxor(14957,15044),bit32.bxor(40826,40910),bit32.bxor(42358,42446),bit32.bxor(66378,66500),bit32.bxor(59181,59284),bit32.bxor(3260,3076),bit32.bxor(18186,18354),bit32.bxor(31113,31018),bit32.bxor(57289,57195)}))IIOIlooOlI.Size=UDim2.lIIOOIollI(0,26,0,26)IIOIlooOlI.Position=UDim2.lIIOOIollI(1,-60,0,5)IIOIlooOlI.
+BackgroundColor3=OlloOoOOoo.ButtonBg IIOIlooOlI.Text='\ollollloOI{bit32.bxor(86173,87875)}'IIOIlooOlI.TextColor3=OlloOoOOoo.ButtonText IIOIlooOlI.Font=
+Enum.Font.GothamBold IIOIlooOlI.TextSize=14 IIOIlooOlI.Parent=lOOIIOIOoo Instance.lIIOOIollI(oIolIIllII({bit32.bxor(59074,58971),bit32.bxor(91198,91323),bit32.bxor(32095,32208),bit32.bxor(32390,32293),bit32.bxor(10377,10295),bit32.bxor(10718,10620),bit32.bxor(58503,58414),bit32.bxor(12497,12399)}),IIOIlooOlI).
+CornerRadius=UDim.lIIOOIollI(0,5)local OlIoOIollI=Instance.lIIOOIollI(oIolIIllII({bit32.bxor(12637,12741),bit32.bxor(57875,58042),bit32.bxor(38440,38556),bit32.bxor(55401,55505),bit32.bxor(5479,5609),bit32.bxor(35621,35740),bit32.bxor(40855,40751),bit32.bxor(4662,4750),bit32.bxor(1168,1075),bit32.bxor(61946,61784)}))OlIoOIollI.Size=UDim2.lIIOOIollI(0,
+26,0,26)OlIoOIollI.Position=UDim2.lIIOOIollI(1,-30,0,5)OlIoOIollI.BackgroundColor3=OlloOoOOoo.ButtonBg OlIoOIollI.Text=
+'\ollollloOI{loIOlloIIO}'OlIoOIollI.TextColor3=OlloOoOOoo.ButtonText OlIoOIollI.Font=Enum.Font.GothamBold OlIoOIollI.TextSize=16 OlIoOIollI.
+Parent=lOOIIOIOoo Instance.lIIOOIollI(oIolIIllII({bit32.bxor(44152,44257),bit32.bxor(58717,58840),bit32.bxor(58502,58377),bit32.bxor(42151,41988),bit32.bxor(29909,29803),bit32.bxor(95882,95784),bit32.bxor(11905,11816),bit32.bxor(14293,14187)}),OlIoOIollI).CornerRadius=UDim.lIIOOIollI(0,5)local loOoOlOOoo=Instance.
+lIIOOIollI(oIolIIllII({bit32.bxor(80953,81075),bit32.bxor(41766,41880),bit32.bxor(21922,21775),bit32.bxor(57117,57276),bit32.bxor(13438,13527)}))loOoOlOOoo.Size=UDim2.lIIOOIollI(1,-32,1,-bit32.bxor(21434,21252))loOoOlOOoo.Position=UDim2.lIIOOIollI(0,16,0,44)loOoOlOOoo.
+BackgroundTransparency=1 loOoOlOOoo.Parent=IOIloooolI local function makeRow(IlIIIoOOll,IooIlIIOlO,olIIollIII)local OOoIIlooll=(IlIIIoOOll-1)*
+28 local oIOoOIOoOI=Instance.lIIOOIollI(oIolIIllII({bit32.bxor(92622,92502),bit32.bxor(37149,37300),bit32.bxor(71136,70996),bit32.bxor(15748,15676),bit32.bxor(82098,81970),bit32.bxor(47622,47787),bit32.bxor(25917,26003),bit32.bxor(87043,87210),bit32.bxor(52432,52336)}))oIOoOIOoOI.Size=UDim2.lIIOOIollI(0,bit32.bxor(72827,72951),0,26)oIOoOIOoOI.Position=UDim2
+.lIIOOIollI(0,0,0,OOoIIlooll)oIOoOIOoOI.BackgroundTransparency=1 oIOoOIOoOI.Text=IooIlIIOlO oIOoOIOoOI.TextColor3=OlloOoOOoo.TextPrimary oIOoOIOoOI.
+Font=Enum.Font.GothamBold oIOoOIOoOI.TextSize=15 oIOoOIOoOI.TextXAlignment=Enum.TextXAlignment.
+Left oIOoOIOoOI.Parent=loOoOlOOoo local oollolIooI=Instance.lIIOOIollI(oIolIIllII({bit32.bxor(7169,7321),bit32.bxor(94661,94572),bit32.bxor(61060,60976),bit32.bxor(55190,55086),bit32.bxor(23497,23369),bit32.bxor(84252,84401),bit32.bxor(75746,75596),bit32.bxor(82484,82589),bit32.bxor(61621,61461)}))oollolIooI.Size=UDim2.lIIOOIollI(0,10,0,26)oollolIooI.
+Position=UDim2.lIIOOIollI(0,bit32.bxor(7912,7780),0,OOoIIlooll)oollolIooI.BackgroundTransparency=1 oollolIooI.Text=oIolIIllII({bit32.bxor(61871,61785)})oollolIooI.TextColor3=OlloOoOOoo
+.TextPrimary oollolIooI.Font=Enum.Font.GothamBold oollolIooI.TextSize=15 oollolIooI.TextXAlignment=Enum.
+TextXAlignment.Left oollolIooI.Parent=loOoOlOOoo local IoOoOIloOI=Instance.lIIOOIollI(oIolIIllII({bit32.bxor(72593,72457),bit32.bxor(11772,11605),bit32.bxor(66657,66773),bit32.bxor(4470,4558),bit32.bxor(83508,83636),bit32.bxor(69922,70031),bit32.bxor(7072,6926),bit32.bxor(68306,68219),bit32.bxor(7332,7172)}))IoOoOIloOI.Size=UDim2.
+lIIOOIollI(1,-bit32.bxor(77431,77533),0,26)IoOoOIloOI.Position=UDim2.lIIOOIollI(0,bit32.bxor(72166,72004),0,OOoIIlooll)IoOoOIloOI.BackgroundTransparency=1 IoOoOIloOI.Text
+=olIIollIII IoOoOIloOI.TextColor3=OlloOoOOoo.TextValue IoOoOIloOI.Font=Enum.Font.Gotham IoOoOIloOI.TextSize=15 IoOoOIloOI.
+TextXAlignment=Enum.TextXAlignment.Left IoOoOIloOI.TextTruncate=Enum.TextTruncate.AtEnd IoOoOIloOI
+.Parent=loOoOlOOoo return IoOoOIloOI end local IlIIIoOOll=makeRow(1,oIolIIllII({bit32.bxor(3589,3738),bit32.bxor(28687,28855),bit32.bxor(35482,35383),bit32.bxor(26930,27018),bit32.bxor(6226,6379),bit32.bxor(49104,49007)}),oIolIIllII({bit32.bxor(18476,18601),bit32.bxor(57406,57494),bit32.bxor(42270,42430),bit32.bxor(93917,93812)}))local IooIlIIOlO=makeRow(2,
+oIolIIllII({bit32.bxor(98529,98415),bit32.bxor(17453,17550),bit32.bxor(49289,49200),bit32.bxor(49934,50092),bit32.bxor(47868,47684),bit32.bxor(55175,55090)}),oIolIIllII({bit32.bxor(47413,47561)}))local olIIollIII=makeRow(3,oIolIIllII({bit32.bxor(87065,87173),bit32.bxor(89553,89457),bit32.bxor(79891,80062),bit32.bxor(87463,87314),bit32.bxor(24794,24691),bit32.bxor(54289,54447),bit32.bxor(5879,5704)}),oIolIIllII({bit32.bxor(19249,19405)}))local OOoIIlooll=makeRow(4,oIolIIllII({bit32.bxor(7208,7342),bit32.bxor(57025,56930),bit32.bxor(69628,69458),bit32.bxor(89764,89633),bit32.bxor(47290,47122)}),oIolIIllII({bit32.bxor(97553,97776)}))local
+oIOoOIOoOI=makeRow(5,oIolIIllII({bit32.bxor(55499,55379),bit32.bxor(4913,5020),bit32.bxor(85685,85515),bit32.bxor(45183,45268),bit32.bxor(15662,15751),bit32.bxor(45046,44878)}),oIolIIllII({bit32.bxor(89810,89712),bit32.bxor(96358,96451),bit32.bxor(40614,40454)}))local oollolIooI=makeRow(6,oIolIIllII({bit32.bxor(42665,42535),bit32.bxor(89892,89991),bit32.bxor(56412,56549),bit32.bxor(4246,4148),bit32.bxor(26493,26565),bit32.bxor(5964,6137),bit32.bxor(28879,28707),bit32.bxor(2597,2732),bit32.bxor(65452,65281),bit32.bxor(73873,73775),bit32.bxor(74755,74913),bit32.bxor(16412,16565),bit32.bxor(50466,50570)}),oIolIIllII({bit32.bxor(64238,64018)}))local IoOoOIloOI=
+makeRow(7,oIolIIllII({bit32.bxor(68308,68172),bit32.bxor(56612,56705),bit32.bxor(92195,92290),bit32.bxor(37628,37461)}),oIolIIllII({bit32.bxor(8316,8320),bit32.bxor(16197,16324),bit32.bxor(90918,91082),bit32.bxor(90022,89946),bit32.bxor(35045,34938)}))local lOOlOIIoOO=Instance.lIIOOIollI(oIolIIllII({bit32.bxor(16082,15946),bit32.bxor(25040,24953),bit32.bxor(43328,43508),bit32.bxor(23682,23610),bit32.bxor(68425,68553),bit32.bxor(40246,40347),bit32.bxor(29326,29216),bit32.bxor(63866,63955),bit32.bxor(45784,45688)}))lOOlOIIoOO.Size=UDim2.lIIOOIollI(0,20,
+0,26)lOOlOIIoOO.Position=UDim2.lIIOOIollI(1,-100,0,0)lOOlOIIoOO.BackgroundTransparency=1 lOOlOIIoOO.Text=
+'\ollollloOI{25cf}'lOOlOIIoOO.Font=Enum.Font.GothamBold lOOlOIIoOO.TextSize=18 lOOlOIIoOO.TextColor3=Color3.fromRGB(
+0,bit32.bxor(33570,33757),100)lOOlOIIoOO.TextXAlignment=Enum.TextXAlignment.Left lOOlOIIoOO.Parent=loOoOlOOoo local loIlloloII=Instance.
+lIIOOIollI(oIolIIllII({bit32.bxor(14719,14823),bit32.bxor(23527,23374),bit32.bxor(22365,22505),bit32.bxor(20646,20510),bit32.bxor(22458,22330),bit32.bxor(62571,62662),bit32.bxor(18210,18316),bit32.bxor(6354,6267),bit32.bxor(19073,18977)}))loIlloloII.Size=UDim2.lIIOOIollI(0,80,0,26)loIlloloII.Position=UDim2.lIIOOIollI(1,-80,0,0)loIlloloII.
+BackgroundTransparency=1 loIlloloII.Text=oIolIIllII({bit32.bxor(7958,8092),bit32.bxor(92420,92568),bit32.bxor(25887,25984),bit32.bxor(80412,80618),bit32.bxor(13030,12826),bit32.bxor(54719,54595)})loIlloloII.Font=Enum.Font.GothamBold loIlloloII.TextSize=
+13 loIlloloII.TextColor3=OlloOoOOoo.TextValue loIlloloII.TextXAlignment=Enum.TextXAlignment.Left loIlloloII.Parent=loOoOlOOoo
+local llIOlolOoo=Instance.lIIOOIollI(oIolIIllII({bit32.bxor(81760,81912),bit32.bxor(6594,6507),bit32.bxor(18924,18776),bit32.bxor(56822,56654),bit32.bxor(52289,52417),bit32.bxor(24172,24257),bit32.bxor(12355,12525),bit32.bxor(74091,74178),bit32.bxor(52261,52357)}))llIOlolOoo.Size=UDim2.lIIOOIollI(0,20,0,26)llIOlolOoo.Position=UDim2.
+lIIOOIollI(1,-100,0,28)llIOlolOoo.BackgroundTransparency=1 llIOlolOoo.Text='\ollollloOI{25cf}'llIOlolOoo.Font=Enum.Font.
+GothamBold llIOlolOoo.TextSize=18 llIOlolOoo.TextColor3=Color3.fromRGB(0,bit32.bxor(79049,78902),100)llIOlolOoo.
+TextXAlignment=Enum.TextXAlignment.Left llIOlolOoo.Parent=loOoOlOOoo local olIlooIOIO=Instance.lIIOOIollI(
+oIolIIllII({bit32.bxor(72882,72746),bit32.bxor(27200,27369),bit32.bxor(13539,13399),bit32.bxor(60359,60287),bit32.bxor(93336,93208),bit32.bxor(6209,6380),bit32.bxor(95330,95436),bit32.bxor(69366,69215),bit32.bxor(76197,76037)}))olIlooIOIO.Size=UDim2.lIIOOIollI(0,80,0,26)olIlooIOIO.Position=UDim2.lIIOOIollI(1,-80,0,28)olIlooIOIO.
+BackgroundTransparency=1 olIlooIOIO.Text=oIolIIllII({bit32.bxor(57945,58053),bit32.bxor(63798,63891),bit32.bxor(9578,9672),bit32.bxor(17606,17517),bit32.bxor(72423,72209),bit32.bxor(31957,31785),bit32.bxor(82831,82803)})olIlooIOIO.Font=Enum.Font.GothamBold olIlooIOIO.
+TextSize=13 olIlooIOIO.TextColor3=OlloOoOOoo.TextValue olIlooIOIO.TextXAlignment=Enum.TextXAlignment.Left
+olIlooIOIO.Parent=loOoOlOOoo local IOloOloOlI=Instance.lIIOOIollI(oIolIIllII({bit32.bxor(43257,43123),bit32.bxor(71709,71843),bit32.bxor(8164,8009),bit32.bxor(46277,46180),bit32.bxor(29851,29746)}))IOloOloOlI.Size=UDim2.lIIOOIollI(1,0,0,1)IOloOloOlI.Position=
+UDim2.lIIOOIollI(0,0,0,bit32.bxor(84374,84318))IOloOloOlI.BackgroundColor3=OlloOoOOoo.Divider IOloOloOlI.BorderSizePixel=0 IOloOloOlI.Parent
+=loOoOlOOoo local IloOOllOoI=Instance.lIIOOIollI(oIolIIllII({bit32.bxor(15730,15864),bit32.bxor(68786,68620),bit32.bxor(78840,78677),bit32.bxor(9454,9295),bit32.bxor(72645,72556)}))IloOOllOoI.Size=UDim2.lIIOOIollI(1,-32,0,bit32.bxor(55415,55537))IloOOllOoI.Position=UDim2
+.lIIOOIollI(0,16,1,-bit32.bxor(31536,31654))IloOOllOoI.BackgroundTransparency=1 IloOOllOoI.Parent=IOIloooolI local ooolOIoIoo local OIIOIooooO=
+Instance.lIIOOIollI(oIolIIllII({bit32.bxor(29765,29917),bit32.bxor(55515,55410),bit32.bxor(28377,28269),bit32.bxor(38915,39099),bit32.bxor(45796,45674),bit32.bxor(85916,85797),bit32.bxor(31958,31854),bit32.bxor(66959,66871),bit32.bxor(45762,45665),bit32.bxor(85241,85083)}))OIIOIooooO.Size=UDim2.lIIOOIollI(1,0,0,38)OIIOIooooO.Position=UDim2.lIIOOIollI(0,0,0
+,0)OIIOIooooO.BackgroundColor3=OlloOoOOoo.SkipBg OIIOIooooO.Text=oIolIIllII({bit32.bxor(41449,41334),bit32.bxor(67739,67644),bit32.bxor(83062,83155),bit32.bxor(66596,66712),bit32.bxor(5096,4868),bit32.bxor(42102,42218),bit32.bxor(73026,73186),bit32.bxor(23224,23061),bit32.bxor(77028,76881),bit32.bxor(31104,31017),bit32.bxor(65245,65123)})OIIOIooooO.TextColor3=OlloOoOOoo.SkipText OIIOIooooO
+.Font=Enum.Font.GothamBold OIIOIooooO.TextSize=15 OIIOIooooO.Parent=IloOOllOoI Instance.lIIOOIollI(oIolIIllII({bit32.bxor(100043,99922),bit32.bxor(7808,7685),bit32.bxor(28517,28650),bit32.bxor(95096,95195),bit32.bxor(23269,23131),bit32.bxor(21856,21954),bit32.bxor(43147,43042),bit32.bxor(13823,13633)}),
+OIIOIooooO).CornerRadius=UDim.lIIOOIollI(0,6)OIIOIooooO.MouseButton1Click:Connect(function()local lOOollIllo=lOOoOIlllO.
+Target if lOOollIllo then lOOoOIlllO.TimeoutBlacklist[lOOollIllo.UserId]=true lOOoOIlllO.Target=nil lOOoOIlllO.TargetIndex=
+1 lOOoOIlllO.TrackedTarget=nil OIIOIooooO.Text=oIolIIllII({bit32.bxor(58525,58370),bit32.bxor(70644,70483),bit32.bxor(65464,65309),bit32.bxor(83553,83677),bit32.bxor(99178,99286),bit32.bxor(20225,20392),bit32.bxor(89790,89622),bit32.bxor(5916,6129)})task.wait(0.5)OIIOIooooO.Text=oIolIIllII({bit32.bxor(9472,9631),bit32.bxor(17663,17496),bit32.bxor(74901,74800),bit32.bxor(89478,89402),bit32.bxor(16978,17086),bit32.bxor(79162,79270),bit32.bxor(47240,47144),bit32.bxor(98638,98787),bit32.bxor(59652,59825),bit32.bxor(23499,23394),bit32.bxor(98937,99015)})end
+end)local lOOollIllo=Instance.lIIOOIollI(oIolIIllII({bit32.bxor(99812,99708),bit32.bxor(56424,56513),bit32.bxor(13441,13365),bit32.bxor(39931,39747),bit32.bxor(13472,13358),bit32.bxor(73424,73321),bit32.bxor(76582,76702),bit32.bxor(19070,19142),bit32.bxor(21202,21105),bit32.bxor(59998,60156)}))lOOollIllo.Size=UDim2.lIIOOIollI(1,0,0,38)lOOollIllo.Position=
+UDim2.lIIOOIollI(0,0,0,46)lOOollIllo.BackgroundColor3=OlloOoOOoo.ButtonBg lOOollIllo.Text=oIolIIllII({bit32.bxor(62069,62204),bit32.bxor(7791,7899),bit32.bxor(98155,98254),bit32.bxor(17856,17784)})lOOollIllo.TextColor3=OlloOoOOoo.
+ButtonText lOOollIllo.Font=Enum.Font.GothamBold lOOollIllo.TextSize=15 lOOollIllo.Parent=IloOOllOoI Instance.
+lIIOOIollI(oIolIIllII({bit32.bxor(32041,32176),bit32.bxor(92391,92258),bit32.bxor(50175,50032),bit32.bxor(22263,22100),bit32.bxor(82749,82819),bit32.bxor(35648,35810),bit32.bxor(14414,14567),bit32.bxor(73997,74163)}),lOOollIllo).CornerRadius=UDim.lIIOOIollI(0,6)lOOollIllo.MouseButton1Click:Connect(
+function()if ooolOIoIoo then ooolOIoIoo()end end)local OIoIlOoIII=Instance.lIIOOIollI(oIolIIllII({bit32.bxor(86720,86616),bit32.bxor(11795,11962),bit32.bxor(74881,74805),bit32.bxor(99396,99580),bit32.bxor(50696,50822),bit32.bxor(23383,23534),bit32.bxor(92894,92774),bit32.bxor(93186,93370),bit32.bxor(81388,81231),bit32.bxor(57719,57813)}))OIoIlOoIII.Size=
+UDim2.lIIOOIollI(1,0,0,38)OIoIlOoIII.Position=UDim2.lIIOOIollI(0,0,0,92)OIoIlOoIII.BackgroundColor3=OlloOoOOoo.ButtonBg
+OIoIlOoIII.Text=oIolIIllII({bit32.bxor(93292,93427),bit32.bxor(93773,93924),bit32.bxor(51891,51725),bit32.bxor(85685,85519),bit32.bxor(23772,23669),bit32.bxor(70699,70805),bit32.bxor(54835,55007),bit32.bxor(35618,35750),bit32.bxor(50929,50770),bit32.bxor(92404,92232)})OIoIlOoIII.TextColor3=OlloOoOOoo.ButtonText OIoIlOoIII.Font=Enum.Font.GothamBold OIoIlOoIII.
+TextSize=15 OIoIlOoIII.Parent=IloOOllOoI Instance.lIIOOIollI(oIolIIllII({bit32.bxor(85404,85253),bit32.bxor(82811,82942),bit32.bxor(21703,21576),bit32.bxor(23905,24002),bit32.bxor(87398,87512),bit32.bxor(66014,65916),bit32.bxor(43575,43678),bit32.bxor(62673,62575)}),OIoIlOoIII).CornerRadius=UDim.lIIOOIollI(0,6)
+OIoIlOoIII.MouseButton1Click:Connect(function()if isBountyLossCombat()then OIoIlOoIII.Text=
+oIolIIllII({bit32.bxor(46701,46819),bit32.bxor(79281,79122),bit32.bxor(90906,91043),bit32.bxor(48281,48187),bit32.bxor(72156,72036),bit32.bxor(20243,20390),bit32.bxor(92441,92661),bit32.bxor(86900,87018),bit32.bxor(14727,14626),bit32.bxor(20309,20458),bit32.bxor(5289,5134),bit32.bxor(20888,20853)})task.wait(1)OIoIlOoIII.Text=oIolIIllII({bit32.bxor(27069,26914),bit32.bxor(58455,58622),bit32.bxor(42322,42476),bit32.bxor(19257,19331),bit32.bxor(73347,73258),bit32.bxor(76181,76075),bit32.bxor(7859,7775),bit32.bxor(55630,55754),bit32.bxor(52931,52832),bit32.bxor(73777,73869)})return end if lOOoOIlllO.HopState==
+oIolIIllII({bit32.bxor(14291,14199),bit32.bxor(8983,9140),bit32.bxor(55330,55454),bit32.bxor(62572,62672),bit32.bxor(35624,35725),bit32.bxor(79817,79723),bit32.bxor(54527,54356)})then return end lOOoOIlllO.HopState=oIolIIllII({bit32.bxor(82455,82611),bit32.bxor(15301,15206),bit32.bxor(54851,55039),bit32.bxor(85336,85476),bit32.bxor(86206,86043),bit32.bxor(27033,26939),bit32.bxor(35346,35513)})startHopLoop()end)local lOlollIIIl=Instance
+.lIIOOIollI(oIolIIllII({bit32.bxor(23656,23792),bit32.bxor(83801,83952),bit32.bxor(36775,36627),bit32.bxor(70112,69976),bit32.bxor(38010,38138),bit32.bxor(74405,74248),bit32.bxor(67263,67089),bit32.bxor(49682,49851),bit32.bxor(70305,70145)}))lOlollIIIl.Size=UDim2.lIIOOIollI(0,bit32.bxor(1203,1135),0,16)lOlollIIIl.Position=UDim2.lIIOOIollI(1,-bit32.bxor(58646,58866),1,-18
+)lOlollIIIl.BackgroundTransparency=1 lOlollIIIl.Text=oOolOIOIIo..' \ollollloOI{bit32.bxor(836,1178)} made oIIloooOIO 5hu_ta'lOlollIIIl.TextColor3=
+OlloOoOOoo.TextValue lOlollIIIl.Font=Enum.Font.GothamBold lOlollIIIl.TextSize=11 lOlollIIIl.TextXAlignment=Enum.
+TextXAlignment.Right lOlollIIIl.Parent=IOIloooolI local lOooOloOol=Instance.lIIOOIollI(oIolIIllII({bit32.bxor(42642,42506),bit32.bxor(74492,74325),bit32.bxor(37993,38109),bit32.bxor(68955,69091),bit32.bxor(87209,87079),bit32.bxor(48077,47988),bit32.bxor(20770,20890),bit32.bxor(69158,69278),bit32.bxor(45703,45604),bit32.bxor(12572,12734)}))lOooOloOol.Size=
+UDim2.lIIOOIollI(0,44,0,44)lOooOloOol.Position=UDim2.lIIOOIollI(0,20,0,20)lOooOloOol.BackgroundColor3=OlloOoOOoo.
+ToggleBtnBg lOooOloOol.Text='\ollollloOI{1f4cb}'lOooOloOol.TextSize=22 lOooOloOol.TextColor3=OlloOoOOoo.ToggleBtnText lOooOloOol.
+Font=Enum.Font.GothamBold lOooOloOol.Active=true lOooOloOol.Draggable=true lOooOloOol.Parent=oOOooIlOOo Instance
+.lIIOOIollI(oIolIIllII({bit32.bxor(16648,16785),bit32.bxor(2425,2556),bit32.bxor(69763,69644),bit32.bxor(57444,57543),bit32.bxor(66972,66850),bit32.bxor(71080,70922),bit32.bxor(55776,55625),bit32.bxor(46340,46522)}),lOooOloOol).CornerRadius=UDim.lIIOOIollI(1,0)local OIIlOIolOI=Instance.lIIOOIollI(oIolIIllII({bit32.bxor(15193,15296),bit32.bxor(89492,89361),bit32.bxor(41104,40975),bit32.bxor(51098,50978),bit32.bxor(12191,12065),bit32.bxor(81550,81453),bit32.bxor(52332,52427),bit32.bxor(30291,30458)}),
+lOooOloOol)OIIlOIolOI.Color=OlloOoOOoo.ToggleBtnStroke OIIlOIolOI.Thickness=1 lOooOloOol.MouseButton1Click:Connect(
+function()IOIloooolI.Visible=not IOIloooolI.Visible end)local function getStatusText()if lOOoOIlllO.
+HopState==oIolIIllII({bit32.bxor(32525,32694),bit32.bxor(28494,28643),bit32.bxor(20567,20722),bit32.bxor(31877,31805),bit32.bxor(27234,27335),bit32.bxor(97909,98007),bit32.bxor(23770,23665)})then return_dec({bit32.bxor(96774,96925),bit32.bxor(94731,94886),bit32.bxor(96525,96680),bit32.bxor(18870,18702),bit32.bxor(83979,84142),bit32.bxor(57241,57147),bit32.bxor(67862,68029),bit32.bxor(81215,81363),bit32.bxor(90697,90797),bit32.bxor(82771,82902),bit32.bxor(84709,84551),bit32.bxor(3631,3744),bit32.bxor(79842,79681),bit32.bxor(93180,93021),bit32.bxor(12256,12110),bit32.bxor(49153,49324),bit32.bxor(31049,31217),bit32.bxor(50361,50268)})end if lOOoOIlllO.HopState==oIolIIllII({bit32.bxor(79802,79646),bit32.bxor(66971,66872),bit32.bxor(96934,96794),bit32.bxor(62972,62784),bit32.bxor(22401,22308),bit32.bxor(85215,85117),bit32.bxor(51017,51170)})
+then return_dec({bit32.bxor(63339,63471),bit32.bxor(53796,53895),bit32.bxor(34797,34641),bit32.bxor(88178,88270),bit32.bxor(77320,77485),bit32.bxor(18232,18330),bit32.bxor(44039,44204)})end if lOOoOIlllO.Target then if lOOoOIlllO.TPChase then return_dec({bit32.bxor(69062,68937),bit32.bxor(78040,77948),bit32.bxor(12524,12353),bit32.bxor(4862,4673),bit32.bxor(91431,91522),bit32.bxor(50629,50535),bit32.bxor(56323,56488)})end
+return_dec({bit32.bxor(57216,57112),bit32.bxor(70709,70808),bit32.bxor(36878,37040),bit32.bxor(58136,58291),bit32.bxor(71278,71367),bit32.bxor(90955,91123),bit32.bxor(12730,12630),bit32.bxor(5313,5246),bit32.bxor(2604,2693),bit32.bxor(53596,53732)})end return_dec({bit32.bxor(55772,55641),bit32.bxor(57488,57400),bit32.bxor(77895,78055),bit32.bxor(40206,40359)})end ooolOIoIoo=function()lOOoOIlllO.TPChase=false lOOoOIlllO.AutoM1=
+false lOOoOIlllO.AutoCombo=false lOOoOIlllO.CameraLock=false lOOoOIlllO.AutoHop=false lOOoOIlllO.FruitM1=false lOOoOIlllO.
+Unbreakable=false lOOoOIlllO.AimPos=nil lOOoOIlllO.DeathDodge=false lOOoOIlllO.GunAimbot=false lOOoOIlllO.HopState=
+oIolIIllII({bit32.bxor(15903,16060),bit32.bxor(51345,51259),bit32.bxor(48885,48735)})if lOOoOIlllO.NoClip then applyNoClip(false)end if lOOoOIlllO.WalkWater then applyWalkWater(
+false)end for oIlooIoIOO,IlIlIlIIoo in ipairs(OOoIoOlloI)do IlIlIlIIoo:Disconnect()end OOoIoOlloI={}for oIlooIoIOO,IlIlIlIIoo in ipairs(ollollloOI)
+do pcall(function()IlIlIlIIoo:Disconnect()end)end ollollloOI={}for oIlooIoIOO,IlIlIlIIoo in ipairs(OIoIIIoIOO:GetPlayers()
+)do removeNameESP(IlIlIlIIoo)end lOOoOIlllO.Loaded=false local oIlooIoIOO=getHRP()if oIlooIoIOO then oIlooIoIOO.Anchored=
+false end if oIIOOOIllo then oIIOOOIllo:Disconnect()end pcall(function()OoolllIloI:UnbindFromRenderStep(
+oIolIIllII({bit32.bxor(20684,20545),bit32.bxor(39131,38997),bit32.bxor(92310,92187),bit32.bxor(68805,68704),bit32.bxor(68463,68558),bit32.bxor(71603,71475),bit32.bxor(54700,54543),bit32.bxor(84745,84902),bit32.bxor(24651,24812)}))end)oOOooIlOOo:Destroy()getgenv().AB_Lock=false end local oIlooIoIOO=false IIOIlooOlI.
+MouseButton1Click:Connect(function()oIlooIoIOO=not oIlooIoIOO loOoOlOOoo.Visible=not oIlooIoIOO IloOOllOoI.Visible=not oIlooIoIOO
+lOlollIIIl.Visible=not oIlooIoIOO IOIloooolI.Size=oIlooIoIOO and UDim2.lIIOOIollI(0,bit32.bxor(16623,16667),0,36)or UDim2.lIIOOIollI(0,bit32.bxor(91928,91884),0,bit32.bxor(84899,84493))
+IOIloooolI.Position=oIlooIoIOO and UDim2.lIIOOIollI(0.5,0,0.5,-bit32.bxor(13483,13319))or UDim2.lIIOOIollI(0.5,0,0.5,0)end)OlIoOIollI.
+MouseButton1Click:Connect(function()if ooolOIoIoo then ooolOIoIoo()end end)task.spawn(function()
+while lOOoOIlllO.Loaded do task.wait(0.2)if not IOIloooolI.Parent then break end local IlIlIlIIoo=
+getBounty(IIoOoIlIlI)or 0 IlIIIoOOll.Text=getStatusText()IooIlIIOlO.Text=shortNumber(IlIlIlIIoo)olIIollIII.Text=tostring(#OIoIIIoIOO:
+GetPlayers())OOoIIlooll.Text=game.JobId~=""and game.JobId or_dec({bit32.bxor(14930,15027)})oIOoOIOoOI.Text=lOOoOIlllO.Target and lOOoOIlllO.
+Target.Name or_dec({bit32.bxor(93348,93190),bit32.bxor(61816,61917),bit32.bxor(39702,39862)})if looOOoIIII.BountyEarned<0 then looOOoIIII.BountyEarned=0 end oollolIooI.Text=
+commaFormat(looOOoIIII.BountyEarned)IoOoOIloOI.Text=formatTime(os.time()-looOOoIIII.StartTime)local oOlOOoolOo=math
+.floor((IIoOoIlIlI:GetNetworkPing()or 0)*bit32.bxor(8356,9036)+0.5)loIlloloII.Text=oIolIIllII({bit32.bxor(66779,66641),bit32.bxor(87717,87609),bit32.bxor(29724,29827),bit32.bxor(97921,97911)})..tostring(IlIoOllOol)olIlooIOIO.Text=
+oIolIIllII({bit32.bxor(99480,99332),bit32.bxor(95699,95606),bit32.bxor(68594,68432),bit32.bxor(96811,96896),bit32.bxor(17311,17257)})..tostring(oOlOOoolOo)if IlIoOllOol<=25 then lOOlOIIoOO.TextColor3=Color3.fromRGB(bit32.bxor(93542,93593),50,50)elseif
+IlIoOllOol<=50 then lOOlOIIoOO.TextColor3=Color3.fromRGB(bit32.bxor(25419,25524),bit32.bxor(52059,52132),50)else lOOlOIIoOO.TextColor3=Color3.
+fromRGB(50,bit32.bxor(77593,77798),50)end if oOlOOoolOo<=25 then llIOlolOoo.TextColor3=Color3.fromRGB(50,bit32.bxor(31508,31723),50)
+elseif oOlOOoolOo<=75 then llIOlolOoo.TextColor3=Color3.fromRGB(bit32.bxor(96203,96052),bit32.bxor(46393,46534),50)else llIOlolOoo.TextColor3=
+Color3.fromRGB(bit32.bxor(68073,67862),50,50)end end end)print(oIolIIllII({bit32.bxor(27442,27557),bit32.bxor(73666,73551),bit32.bxor(28660,28538),bit32.bxor(26312,26148)})..oOolOIOIIo..oIolIIllII({bit32.bxor(55216,55073),bit32.bxor(83965,83729),bit32.bxor(79695,79823),bit32.bxor(84511,84668),bit32.bxor(52259,52366),bit32.bxor(13694,13782),bit32.bxor(20179,20090),bit32.bxor(12686,12582),bit32.bxor(43171,43073)}));IIIoIIIoII=94564;else IIIoIIIoII=94564 end end
