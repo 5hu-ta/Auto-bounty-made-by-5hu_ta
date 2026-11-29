@@ -435,7 +435,7 @@ do task.wait(d.FruitM1Interval)if not p.FruitM1 then continue end if p.HopState
 ~='off'then continue end pcall(fruitM1Tick)end end)local function priorityScore(
 aa,ab)local ac=aa.Character local ad=ac and ac:FindFirstChild('HumanoidRootPart'
 )local ae=ac and ac:FindFirstChildOfClass('Humanoid')if not(ad and ae)then
-return math.huge end if inKillOnSight(aa)then return-1e9 end local af=ab and(ad.
+return math.huge end if inKillOnSight(aa)then return-1E9 end local af=ab and(ad.
 Position-ab).Magnitude or math.huge local ag=d.TargetPriority if ag=='Weakest'
 then return ae.Health end if ag=='HighestLevel'then return-(getLevel(aa)or 0)end
 if ag=='HighestBounty'then return-(getBounty(aa)or 0)end return af end
@@ -579,15 +579,15 @@ TextXAlignment=Enum.TextXAlignment.Left ah.Parent=R local ai=Instance.new(
 BackgroundTransparency=1 ai.Text='Ping:00'ai.Font=Enum.Font.GothamBold ai.
 TextSize=13 ai.TextColor3=f.TextValue ai.TextXAlignment=Enum.TextXAlignment.Left
 ai.Parent=R local aj=Instance.new('Frame')aj.Size=UDim2.new(1,0,0,1)aj.Position=
-UDim2.new(0,0,0,28*7+4)aj.BackgroundColor3=f.Divider aj.BorderSizePixel=0 aj.
-Parent=R local ak=Instance.new('Frame')ak.Size=UDim2.new(1,-32,0,134)ak.Position
-=UDim2.new(0,16,1,-150)ak.BackgroundTransparency=1 ak.Parent=af local al local
-am=Instance.new('TextButton')am.Size=UDim2.new(1,0,0,38)am.Position=UDim2.new(0,
-0,0,0)am.BackgroundColor3=f.SkipBg am.Text='Skip Player'am.TextColor3=f.SkipText
-am.Font=Enum.Font.GothamBold am.TextSize=15 am.Parent=ak Instance.new('UICorner'
-,am).CornerRadius=UDim.new(0,6)am.MouseButton1Click:Connect(function()local an=p
-.Target if an then p.TimeoutBlacklist[an.UserId]=true p.Target=nil p.TargetIndex
-=1 p.TrackedTarget=nil am.Text='Skipped!'task.wait(0.5)am.Text='Skip Player'end
+UDim2.new(0,0,0,200)aj.BackgroundColor3=f.Divider aj.BorderSizePixel=0 aj.Parent
+=R local ak=Instance.new('Frame')ak.Size=UDim2.new(1,-32,0,134)ak.Position=UDim2
+.new(0,16,1,-150)ak.BackgroundTransparency=1 ak.Parent=af local al local am=
+Instance.new('TextButton')am.Size=UDim2.new(1,0,0,38)am.Position=UDim2.new(0,0,0
+,0)am.BackgroundColor3=f.SkipBg am.Text='Skip Player'am.TextColor3=f.SkipText am
+.Font=Enum.Font.GothamBold am.TextSize=15 am.Parent=ak Instance.new('UICorner',
+am).CornerRadius=UDim.new(0,6)am.MouseButton1Click:Connect(function()local an=p.
+Target if an then p.TimeoutBlacklist[an.UserId]=true p.Target=nil p.TargetIndex=
+1 p.TrackedTarget=nil am.Text='Skipped!'task.wait(0.5)am.Text='Skip Player'end
 end)local an=Instance.new('TextButton')an.Size=UDim2.new(1,0,0,38)an.Position=
 UDim2.new(0,0,0,46)an.BackgroundColor3=f.ButtonBg an.Text='Exit'an.TextColor3=f.
 ButtonText an.Font=Enum.Font.GothamBold an.TextSize=15 an.Parent=ak Instance.
