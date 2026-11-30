@@ -1,6 +1,6 @@
 local a='v1.3(Beta'..' release)'local b=getgenv().AB_Config or{}local c={
 AutoJoinTeam=b.AutoJoinTeam or'Pir'..'ates',LevelTolerance=0.25,ComboOrder={
-'Figh'..'ting','Fr'..'uit','Gun','Sw'..'ord'},SkillKeys=b.SkillKeys or{Fighting={'Z','X','C'
+'Figh'..'ting','Fruit','Gun','Sword'},SkillKeys=b.SkillKeys or{Fighting={'Z','X','C'
 },Fruit={'Z','X','C','V','F'},Gun={'Z','X'},Sword={'Z','X'}},Theme=b.Theme or
 'dark',ChaseSpeed=250,SkillInterval=0.22,EquipWait=0.3,SkillMaxRange=300,
 AimPosUpdateRate=0.03,TargetPriority='Nea'..'rest',KillOnSightList={},AntiAFK=true,
@@ -56,21 +56,21 @@ local function getHRP()return getChar()and getChar():FindFirstChild(
 FindFirstChildOfClass('Huma'..'noid')end local function safeSetCFrame(w,x)w.CFrame=x
 w.AssemblyLinearVelocity=Vector3.zero w.AssemblyAngularVelocity=Vector3.zero end
 local function getRemotes()local w=h:FindFirstChild('Rem'..'otes')if not w then
-return nil,nil end return w:FindFirstChild('Com'..'mF_'),w:FindFirstChild('Co'..'mmE')
+return nil,nil end return w:FindFirstChild('CommF_'),w:FindFirstChild('CommE')
 end local function commaFormat(w)w=math.floor(tonumber(w)or 0)local x=tostring(w
-)local y repeat x,y=x:gsub('^(-?%d+)'..'(%d%d%d)','%1'..',%2')until y==0 return x end
+)local y repeat x,y=x:gsub('^(-?%d+)'..'(%d%d%d)','%1,%2')until y==0 return x end
 local function shortNumber(w)w=tonumber(w)or 0 if w>=1e9 then return string.
-format('%.'..'1fB',w/1e9)end if w>=1e6 then return string.format('%.'..'1fM',w/1e6)end
-if w>=1e3 then return string.format('%.'..'1fK',w/1e3)end return tostring(math.
+format('%.1fB',w/1e9)end if w>=1e6 then return string.format('%.1fM',w/1e6)end
+if w>=1e3 then return string.format('%.1fK',w/1e3)end return tostring(math.
 floor(w))end local function formatTime(w)local x=math.floor(w/3600)local y=math.
 floor((w%3600)/60)local z=w%60 if x>0 then return string.format('%dH %'..'dM %dS',x,
 y,z)end return string.format('%dM'..' %dS',y,z)end local function getBounty(w)local
 x=w:FindFirstChild('leade'..'rstats')if x then local y=x:FindFirstChild(
 'Bounty'..'/Honor')if y and y:IsA('Valu'..'eBase')then return y.Value end end local y=w:
-FindFirstChild('Data')local z=y and y:FindFirstChild('Bou'..'nty')if z and z:IsA(
+FindFirstChild('Data')local z=y and y:FindFirstChild('Bounty')if z and z:IsA(
 'Valu'..'eBase')then return z.Value end return 0 end local function getLevel(w)local
-x=w:FindFirstChild('Data')local y=x and x:FindFirstChild('Le'..'vel')if y then
-return y.Value end return w:GetAttribute('Le'..'vel')end local function getBeli(w)
+x=w:FindFirstChild('Data')local y=x and x:FindFirstChild('Level')if y then
+return y.Value end return w:GetAttribute('Level')end local function getBeli(w)
 local x=w:FindFirstChild('Data')local y=x and x:FindFirstChild('Beli')if y then
 return y.Value end return 0 end task.spawn(function()local w=n:WaitForChild(
 'Allian'..'ceUtil',5)if not w then return end local function hookRemote(x,y)if not x
@@ -126,10 +126,10 @@ Labels={},RiskLabels={},LastScan=0,ScanInterval=2}local function isVisibleChain(
 x)local y=x while y and y~=game do if y:IsA('GuiO'..'bject')and not y.Visible then
 return false end if y:IsA('LayerCo'..'llector')and not y.Enabled then return false
 end y=y.Parent end return true end local function textMatchesInCombat(x)if type(
-x)~='str'..'ing'or#x==0 then return false end local y=x:lower()return y:find(
-'in c'..'ombat',1,true)~=nil or(y:find('com'..'bat',1,true)~=nil and#y<40)or x:find(
+x)~='string'or#x==0 then return false end local y=x:lower()return y:find(
+'in c'..'ombat',1,true)~=nil or(y:find('combat',1,true)~=nil and#y<40)or x:find(
 '\u{6226}\u{95d8}\u{4e2d}',1,true)~=nil or x:find('\u{4ea4}\u{6226}\u{4e2d}',1,
-true)~=nil end local function textMatchesBountyRisk(x)if type(x)~='str'..'ing'or#x==
+true)~=nil end local function textMatchesBountyRisk(x)if type(x)~='string'or#x==
 0 then return false end local y=x:lower()return y:find('at '..'risk',1,true)~=nil or
 y:find('bounty '..'at risk',1,true)~=nil or y:find('honor '..'at risk',1,true)~=nil or(x
 :find('\u{8cde}\u{91d1}',1,true)~=nil and(x:find('\u{5371}\u{967a}',1,true)~=nil
@@ -173,7 +173,7 @@ return end removeNameESP(z)local function setup(A)local B=A:WaitForChild('Head',
 5)if not(B and C and D)then return end local E=B:FindFirstChild('ABNa'..'meESP')if E
 then E:Destroy()end local F=Instance.new('Billbo'..'ardGui')F.Name='ABNa'..'meESP'F.Size
 =UDim2.new(0,200,0,30)F.StudsOffset=Vector3.new(0,3,0)F.AlwaysOnTop=true F.
-Adornee=B F.Parent=B local G=Instance.new('Fr'..'ame')G.Size=UDim2.new(0,24,0,24)G.
+Adornee=B F.Parent=B local G=Instance.new('Frame')G.Size=UDim2.new(0,24,0,24)G.
 Position=UDim2.new(0,0,0.5,-12)G.BackgroundTransparency=1 G.Parent=F local H=
 Instance.new('Image'..'Label')H.Size=UDim2.new(1,0,1,0)H.BackgroundTransparency=1 H.
 BorderSizePixel=0 H.Parent=G Instance.new('UICo'..'rner',H).CornerRadius=UDim.new(1,
@@ -187,8 +187,8 @@ ThumbnailSize.Size48x48)end)if J and K and H and H.Parent then H.Image=K end end
 )local function update()if not(D and n.Character and n.Character:FindFirstChild(
 'Humanoid'..'RootPart'))then return end local J=n.Character.HumanoidRootPart local K
 =(J.Position-D.Position).Magnitude I.Text=string.format(
-[[<font color='rgb(255,'..'255,255)'>%s</font> <font color='rgb(0,'..'255,0)'>%.0fm</font>
-<font color='rgb(0,2'..'55,255)'>[%d/%d]</font>]]
+[[<font color='rgb(255,255,255)'>%s</font> <font color='rgb(0,255,0)'>%.0fm</font>
+<font color='rgb(0,255,255)'>[%d/%d]</font>]]
 ,z.Name,K,math.floor(C.Health),math.max(1,math.floor(C.MaxHealth)))end update()
 local J=y[z]or{}table.insert(J,C.HealthChanged:Connect(update))table.insert(J,j.
 RenderStepped:Connect(update))y[z]=J end local A=y[z]or{}table.insert(A,z.
@@ -233,8 +233,8 @@ hookPlayer(C)end g.PlayerAdded:Connect(hookPlayer)local B=false local function
 doHopOnce()local C=h local D=C:FindFirstChild('__Serve'..'rBrowser')if not D then
 return false end local E=false for F=1,100 do if E then break end if not p.
 Loaded or p.HopState~='hop'..'ping'then break end local G,H=pcall(function()return D
-:InvokeServer(F)end)if G and type(H)=='ta'..'ble'then for I,J in pairs(H)do if type(
-J)=='ta'..'ble'and type(J.Bounty)=='num'..'ber'and J.Bounty>=p.HopMinBounty then local K
+:InvokeServer(F)end)if G and type(H)=='table'then for I,J in pairs(H)do if type(
+J)=='table'and type(J.Bounty)=='number'and J.Bounty>=p.HopMinBounty then local K
 =pcall(function()D:InvokeServer('tele'..'port',I)end)if K then E=true break end end
 end end task.wait(0.1)end return E end local function startHopLoop()if B then
 return end B=true task.spawn(function()while p.Loaded and p.HopState=='hop'..'ping'
@@ -262,14 +262,14 @@ false C.FogEnd=9e9 pcall(function()settings().Rendering.QualityLevel=1 end)for E
 ,F in pairs(game:GetDescendants())do if F:IsA('Part')or F:IsA('UnionOp'..'eration')
 or F:IsA('Mesh'..'Part')or F:IsA('CornerW'..'edgePart')or F:IsA('Trus'..'sPart')then pcall(
 function()F.Material=Enum.Material.Plastic F.Reflectance=0 end)elseif F:IsA(
-'De'..'cal')then pcall(function()F.Transparency=1 end)elseif F:IsA('Particl'..'eEmitter'
-)or F:IsA('Tr'..'ail')then pcall(function()F.Lifetime=NumberRange.new(0)end)elseif F
+'Decal')then pcall(function()F.Transparency=1 end)elseif F:IsA('Particl'..'eEmitter'
+)or F:IsA('Trail')then pcall(function()F.Lifetime=NumberRange.new(0)end)elseif F
 :IsA('Expl'..'osion')then pcall(function()F.BlastPressure=1 F.BlastRadius=1 end)end
 end for E,F in pairs(C:GetDescendants())do if F:IsA('BlurE'..'ffect')or F:IsA(
 'SunRay'..'sEffect')or F:IsA('ColorCorre'..'ctionEffect')or F:IsA('Bloom'..'Effect')or F:
 IsA('DepthOfFi'..'eldEffect')then pcall(function()F.Enabled=false end)end end for E,
 F in pairs(workspace:GetDescendants())do if F:IsA('Force'..'Field')or F:IsA(
-'Spar'..'kles')or F:IsA('Sm'..'oke')or F:IsA('Fire')then pcall(function()F:Destroy()end)
+'Spar'..'kles')or F:IsA('Smoke')or F:IsA('Fire')then pcall(function()F:Destroy()end)
 end end end task.spawn(function()task.wait(0.5)while p.Loaded do pcall(
 forceFPSBoost)task.wait(60)end end)local C,D=0,0 j.RenderStepped:Connect(
 function()C=C+1 end)task.spawn(function()while p.Loaded do task.wait(1)D=C C=0
@@ -306,24 +306,24 @@ return E(F,o(I))end end end end if not G then return E(F,...)end if H==
 'Invoke'..'Server'then local J=I[1]if(J=='X'or J=='C')and typeof(I[2])=='Vec'..'tor3'
 then I[2]=G return E(F,o(I))end return E(F,...)end if H=='FireS'..'erver'then if
 typeof(I[1])=='Vec'..'tor3'then I[1]=G elseif typeof(I[2])=='Vec'..'tor3'then I[2]=G
-elseif typeof(I[2])=='CFr'..'ame'then I[2]=CFrame.new(G)end return E(F,o(I))end
+elseif typeof(I[2])=='CFrame'then I[2]=CFrame.new(G)end return E(F,o(I))end
 return E(F,...)end))end)j:BindToRenderStep('ABAi'..'mLock',Enum.RenderPriority.
 Camera.Value+1,function()if not p.CameraLock then return end local E=p.Target if
 not E or not E.Character then return end local F=E.Character:FindFirstChild(
 'Head')if not F then return end local G=workspace.CurrentCamera if not G then
 return end G.CFrame=CFrame.lookAt(G.CFrame.Position,F.Position)end)local E={[
-'Com'..'bat']=true,['Dark'..' Step']=true,['Electr'..'ic Claw']=true,['Dragon'..' Talon']=true,[
+'Combat']=true,['Dark'..' Step']=true,['Electr'..'ic Claw']=true,['Dragon'..' Talon']=true,[
 'Super'..'human']=true,['Death'..' Step']=true,['Sharkma'..'n Karate']=true,['Godh'..'uman']=
 true,['Sangui'..'ne Art']=true}local function getToolType(F)local G=F:GetAttribute(
-'Weapo'..'nType')or F:GetAttribute('Item'..'Type')if type(G)=='str'..'ing'then local H=G:
-lower()if H:find('sw'..'ord')then return'Sw'..'ord'end if H:find('gun')then return'Gun'
-end if H:find('me'..'lee')or H:find('figh'..'ting')then return'Figh'..'ting'end if H:find(
-'fr'..'uit')then return'Fr'..'uit'end end if F:GetAttribute('Swor'..'dType')then return
-'Sw'..'ord'end if F:GetAttribute('Gun'..'Type')then return'Gun'end if F:GetAttribute(
-'Frui'..'tType')then return'Fr'..'uit'end if E[F.Name]then return'Figh'..'ting'end if F:
-FindFirstChild('Sword'..'Remote')then return'Sw'..'ord'end if F:FindFirstChild(
+'Weapo'..'nType')or F:GetAttribute('Item'..'Type')if type(G)=='string'then local H=G:
+lower()if H:find('sword')then return'Sword'end if H:find('gun')then return'Gun'
+end if H:find('melee')or H:find('figh'..'ting')then return'Figh'..'ting'end if H:find(
+'fruit')then return'Fruit'end end if F:GetAttribute('Swor'..'dType')then return
+'Sword'end if F:GetAttribute('Gun'..'Type')then return'Gun'end if F:GetAttribute(
+'Frui'..'tType')then return'Fruit'end if E[F.Name]then return'Figh'..'ting'end if F:
+FindFirstChild('Sword'..'Remote')then return'Sword'end if F:FindFirstChild(
 'GunR'..'emote')then return'Gun'end if F:FindFirstChild('Fruit'..'Remote')then return
-'Fr'..'uit'end return nil end local function findToolByType(F)local G=n.Character if
+'Fruit'end return nil end local function findToolByType(F)local G=n.Character if
 G then for H,I in ipairs(G:GetChildren())do if I:IsA('Tool')and getToolType(I)==
 F then return I,true end end end local H=n:FindFirstChild('Back'..'pack')if not H
 then return nil end for I,J in ipairs(H:GetChildren())do if J:IsA('Tool')and
@@ -398,14 +398,14 @@ end local function getEquippedTool()local aa=getChar()if not aa then return nil
 end for ab,ac in ipairs(aa:GetChildren())do if ac:IsA('Tool')then return ac end
 end for ab,ac in ipairs(aa:GetDescendants())do if ac:IsA('Tool')then return ac
 end end return nil end local function getRange()local aa=getChar()if aa and(aa:
-FindFirstChild('Bud'..'dha')or(getHRP()and getHRP():FindFirstChild('Bud'..'dha')))then
+FindFirstChild('Buddha')or(getHRP()and getHRP():FindFirstChild('Buddha')))then
 return d.BuddhaFastRange end return p.AttackRange end local function autoM1()
 local aa=getChar()local ab=getHRP()if not(aa and ab)then return end local ac=
 getEquippedTool()if not ac then return end local ad=getRange()local ae={}local
 af=nil for ag,G in ipairs(g:GetPlayers())do if G~=n and isAttackable(G)then
 local H=G.Character local I=H and H:FindFirstChild('Humanoid'..'RootPart')local J=H
 and H:FindFirstChild('Head')local K=H and H:FindFirstChildOfClass('Huma'..'noid')if
-H and I and J and K and K.Health>0 and not H:GetAttribute('IsB'..'oat')then if(I.
+H and I and J and K and K.Health>0 and not H:GetAttribute('IsBoat')then if(I.
 Position-ab.Position).Magnitude<=ad then table.insert(ae,{H,J})if not af then af
 =J end end end end end if not af then return end if ac:FindFirstChild(
 'LeftCli'..'ckRemote')then local ag=1 for G,H in ipairs(ae)do local I=H[1]:
@@ -424,7 +424,7 @@ aa end local function getNearestEnemyHRP()local aa=getHRP()if not aa then return
 nil end local ab,ac=nil,math.huge for ad,ae in ipairs(g:GetPlayers())do if ae~=n
 and isAttackable(ae)then local af=ae.Character local ag=af and af:
 FindFirstChild('Humanoid'..'RootPart')local G=af and af:FindFirstChildOfClass(
-'Huma'..'noid')if ag and G and G.Health>0 and not af:GetAttribute('IsB'..'oat')then
+'Huma'..'noid')if ag and G and G.Health>0 and not af:GetAttribute('IsBoat')then
 local H=(ag.Position-aa.Position).Magnitude if H<ac then ac=H ab=ag end end end
 end return ab end local function fruitM1Tick()local aa=getChar()local ab=getHRP(
 )if not(aa and ab)then return end local ac=collectLeftClickRemotes()local ad=
@@ -446,7 +446,7 @@ not isInSafeZone(ad)then p.SafeZoneSkip[ac]=nil end end local ac=aa.Position for
 ad,ae in ipairs(g:GetPlayers())do if ae~=n and not p.FarBlacklist[ae.UserId]and
 isAttackable(ae)then local af=ae.Character local ag=af and af:FindFirstChild(
 'Humanoid'..'RootPart')local G=af and af:FindFirstChildOfClass('Huma'..'noid')if ag and
-G and G.Health>0 and not af:GetAttribute('IsB'..'oat')then local H=(ag.Position-ac).
+G and G.Health>0 and not af:GetAttribute('IsBoat')then local H=(ag.Position-ac).
 Magnitude if H<=p.MaxTargetDistance or inKillOnSight(ae)then table.insert(ab,{
 Player=ae,Distance=H,Score=priorityScore(ae,ac)})end end end end table.sort(ab,
 function(ad,ae)return ad.Score<ae.Score end)end p.TargetList=ab if#ab==0 or p.
@@ -508,29 +508,29 @@ ad=p.Target local ae=ad and ad.Character and ad.Character:FindFirstChildOfClass(
 chaseLoop(ad)F=false end)end end if p.AutoM1 and p.HopState=='off'then local ad=
 tick()if ad-ab>=0.1 then pcall(autoM1)ab=ad end end end)local ae=Instance.new(
 'Scre'..'enGui')ae.Name='ABUI'ae.ResetOnSpawn=false ae.Parent=n:WaitForChild(
-'Play'..'erGui')local af=Instance.new('Fr'..'ame')af.Size=UDim2.new(0,500,0,430)af.
+'Play'..'erGui')local af=Instance.new('Frame')af.Size=UDim2.new(0,500,0,430)af.
 AnchorPoint=Vector2.new(0.5,0.5)af.Position=UDim2.new(0.5,0,0.5,0)af.
 BackgroundColor3=f.MainBg af.BackgroundTransparency=0.3 af.BorderSizePixel=0 af.
 Active=true af.Draggable=true af.Visible=false af.Parent=ae Instance.new(
 'UICo'..'rner',af).CornerRadius=UDim.new(0,10)local ag=Instance.new('UISt'..'roke',af)ag
-.Color=f.Stroke ag.Thickness=1 local G=Instance.new('Fr'..'ame')G.Size=UDim2.new(1,0
+.Color=f.Stroke ag.Thickness=1 local G=Instance.new('Frame')G.Size=UDim2.new(1,0
 ,0,36)G.BackgroundColor3=f.TitleBarBg G.BackgroundTransparency=0.3 G.
 BorderSizePixel=0 G.Parent=af Instance.new('UICo'..'rner',G).CornerRadius=UDim.new(0
-,10)local H=Instance.new('Fr'..'ame')H.Size=UDim2.new(1,0,0,10)H.Position=UDim2.new(
+,10)local H=Instance.new('Frame')H.Size=UDim2.new(1,0,0,10)H.Position=UDim2.new(
 0,0,1,-10)H.BackgroundColor3=f.TitleBarBg H.BackgroundTransparency=0.3 H.
-BorderSizePixel=0 H.Parent=G local I=Instance.new('Fr'..'ame')I.Size=UDim2.new(1,-16
+BorderSizePixel=0 H.Parent=G local I=Instance.new('Frame')I.Size=UDim2.new(1,-16
 ,0,1)I.Position=UDim2.new(0,8,1,-1)I.BackgroundColor3=f.TitleSep I.
 BorderSizePixel=0 I.Parent=G local J=Instance.new('Text'..'Label')J.Size=UDim2.new(
 0.45,-8,1,0)J.Position=UDim2.new(0,12,0,0)J.BackgroundTransparency=1 J.Text=
 'Auto bo'..'unty | '..getSeaName()J.TextColor3=f.TextPrimary J.Font=Enum.Font.
 GothamBold J.TextSize=15 J.TextXAlignment=Enum.TextXAlignment.Left J.
-TextTruncate=Enum.TextTruncate.AtEnd J.Parent=G local K=Instance.new('Fr'..'ame')K.
+TextTruncate=Enum.TextTruncate.AtEnd J.Parent=G local K=Instance.new('Frame')K.
 Size=UDim2.new(0.42,0,1,-6)K.Position=UDim2.new(0.45,0,0,3)K.
 BackgroundTransparency=1 K.Parent=G local L=Instance.new('Image'..'Label')L.Size=
 UDim2.new(0,28,0,28)L.Position=UDim2.new(1,-28,0.5,-14)L.BackgroundColor3=Color3
 .fromRGB(200,200,200)L.BackgroundTransparency=0.3 L.BorderSizePixel=0 L.Parent=K
 Instance.new('UICo'..'rner',L).CornerRadius=UDim.new(1,0)local M=Instance.new(
-'Fr'..'ame')M.Size=UDim2.new(1,-34,1,0)M.Position=UDim2.new(0,0,0,0)M.
+'Frame')M.Size=UDim2.new(1,-34,1,0)M.Position=UDim2.new(0,0,0,0)M.
 BackgroundTransparency=1 M.Parent=K local N=Instance.new('Text'..'Label')N.Size=
 UDim2.new(1,0,0.5,0)N.Position=UDim2.new(0,0,0,0)N.BackgroundTransparency=1 N.
 Text=n.DisplayName N.TextColor3=f.TextPrimary N.Font=Enum.Font.GothamBold N.
@@ -549,7 +549,7 @@ CornerRadius=UDim.new(0,5)local Q=Instance.new('TextB'..'utton')Q.Size=UDim2.new
 26,0,26)Q.Position=UDim2.new(1,-30,0,5)Q.BackgroundColor3=f.ButtonBg Q.Text=
 '\u{d7}'Q.TextColor3=f.ButtonText Q.Font=Enum.Font.GothamBold Q.TextSize=16 Q.
 Parent=G Instance.new('UICo'..'rner',Q).CornerRadius=UDim.new(0,5)local R=Instance.
-new('Fr'..'ame')R.Size=UDim2.new(1,-32,1,-190)R.Position=UDim2.new(0,16,0,44)R.
+new('Frame')R.Size=UDim2.new(1,-32,1,-190)R.Position=UDim2.new(0,16,0,44)R.
 BackgroundTransparency=1 R.Parent=af local function makeRow(S,T,U)local V=(S-1)*
 28 local W=Instance.new('Text'..'Label')W.Size=UDim2.new(0,140,0,26)W.Position=UDim2
 .new(0,0,0,V)W.BackgroundTransparency=1 W.Text=T W.TextColor3=f.TextPrimary W.
@@ -561,15 +561,15 @@ TextXAlignment.Left X.Parent=R local Y=Instance.new('Text'..'Label')Y.Size=UDim2
 new(1,-170,0,26)Y.Position=UDim2.new(0,162,0,V)Y.BackgroundTransparency=1 Y.Text
 =U Y.TextColor3=f.TextValue Y.Font=Enum.Font.Gotham Y.TextSize=15 Y.
 TextXAlignment=Enum.TextXAlignment.Left Y.TextTruncate=Enum.TextTruncate.AtEnd Y
-.Parent=R return Y end local S=makeRow(1,'Sta'..'tus','Idle')local T=makeRow(2,
-'Bou'..'nty','0')local U=makeRow(3,'Pla'..'yers','0')local V=makeRow(4,'Jo'..'bId','-')local
-W=makeRow(5,'Tar'..'get','nil')local X=makeRow(6,'Bounty'..' Earned','0')local Y=
-makeRow(7,'Time','0M'..' 0S')local Z=Instance.new('Text'..'Label')Z.Size=UDim2.new(0,20,
+.Parent=R return Y end local S=makeRow(1,'Status','Idle')local T=makeRow(2,
+'Bounty','0')local U=makeRow(3,'Pla'..'yers','0')local V=makeRow(4,'JobId','-')local
+W=makeRow(5,'Target','nil')local X=makeRow(6,'Bounty'..' Earned','0')local Y=
+makeRow(7,'Time','0M 0S')local Z=Instance.new('Text'..'Label')Z.Size=UDim2.new(0,20,
 0,26)Z.Position=UDim2.new(1,-100,0,0)Z.BackgroundTransparency=1 Z.Text=
 '\u{25cf}'Z.Font=Enum.Font.GothamBold Z.TextSize=18 Z.TextColor3=Color3.fromRGB(
 0,255,100)Z.TextXAlignment=Enum.TextXAlignment.Left Z.Parent=R local _=Instance.
 new('Text'..'Label')_.Size=UDim2.new(0,80,0,26)_.Position=UDim2.new(1,-80,0,0)_.
-BackgroundTransparency=1 _.Text='FPS'..':00'_.Font=Enum.Font.GothamBold _.TextSize=
+BackgroundTransparency=1 _.Text='FPS:00'_.Font=Enum.Font.GothamBold _.TextSize=
 13 _.TextColor3=f.TextValue _.TextXAlignment=Enum.TextXAlignment.Left _.Parent=R
 local ah=Instance.new('Text'..'Label')ah.Size=UDim2.new(0,20,0,26)ah.Position=UDim2.
 new(1,-100,0,28)ah.BackgroundTransparency=1 ah.Text='\u{25cf}'ah.Font=Enum.Font.
@@ -578,9 +578,9 @@ TextXAlignment=Enum.TextXAlignment.Left ah.Parent=R local ai=Instance.new(
 'Text'..'Label')ai.Size=UDim2.new(0,80,0,26)ai.Position=UDim2.new(1,-80,0,28)ai.
 BackgroundTransparency=1 ai.Text='Pin'..'g:00'ai.Font=Enum.Font.GothamBold ai.
 TextSize=13 ai.TextColor3=f.TextValue ai.TextXAlignment=Enum.TextXAlignment.Left
-ai.Parent=R local aj=Instance.new('Fr'..'ame')aj.Size=UDim2.new(1,0,0,1)aj.Position=
+ai.Parent=R local aj=Instance.new('Frame')aj.Size=UDim2.new(1,0,0,1)aj.Position=
 UDim2.new(0,0,0,200)aj.BackgroundColor3=f.Divider aj.BorderSizePixel=0 aj.Parent
-=R local ak=Instance.new('Fr'..'ame')ak.Size=UDim2.new(1,-32,0,134)ak.Position=UDim2
+=R local ak=Instance.new('Frame')ak.Size=UDim2.new(1,-32,0,134)ak.Position=UDim2
 .new(0,16,1,-150)ak.BackgroundTransparency=1 ak.Parent=af local al local am=
 Instance.new('TextB'..'utton')am.Size=UDim2.new(1,0,0,38)am.Position=UDim2.new(0,0,0
 ,0)am.BackgroundColor3=f.SkipBg am.Text='Skip '..'Player'am.TextColor3=f.SkipText am
@@ -630,7 +630,7 @@ GetPlayers())V.Text=game.JobId~=''and game.JobId or'-'W.Text=p.Target and p.
 Target.Name or'nil'if q.BountyEarned<0 then q.BountyEarned=0 end X.Text=
 commaFormat(q.BountyEarned)Y.Text=formatTime(os.time()-q.StartTime)local au=math
 .floor((n:GetNetworkPing()or 0)*1000+0.5)_.Text='FPS:'..tostring(D)ai.Text=
-'Pi'..'ng:'..tostring(au)if D<=25 then Z.TextColor3=Color3.fromRGB(255,50,50)elseif
+'Ping:'..tostring(au)if D<=25 then Z.TextColor3=Color3.fromRGB(255,50,50)elseif
 D<=50 then Z.TextColor3=Color3.fromRGB(255,255,50)else Z.TextColor3=Color3.
 fromRGB(50,255,50)end if au<=25 then ah.TextColor3=Color3.fromRGB(50,255,50)
 elseif au<=75 then ah.TextColor3=Color3.fromRGB(255,255,50)else ah.TextColor3=
