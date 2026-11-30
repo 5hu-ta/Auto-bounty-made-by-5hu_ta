@@ -1,9 +1,9 @@
-local a='v1.3(Beta'..' release)'local b=getgenv().AB_Config or{}local c={
-AutoJoinTeam=b.AutoJoinTeam or'Pir'..'ates',LevelTolerance=0.25,ComboOrder={
-'Figh'..'ting','Fruit','Gun','Sword'},SkillKeys=b.SkillKeys or{Fighting={'Z','X','C'
+local a='v1.3(Beta release)'local b=getgenv().AB_Config or{}local c={
+AutoJoinTeam=b.AutoJoinTeam or'Pirates',LevelTolerance=0.25,ComboOrder={
+'Fighting','Fruit','Gun','Sword'},SkillKeys=b.SkillKeys or{Fighting={'Z','X','C'
 },Fruit={'Z','X','C','V','F'},Gun={'Z','X'},Sword={'Z','X'}},Theme=b.Theme or
 'dark',ChaseSpeed=250,SkillInterval=0.22,EquipWait=0.3,SkillMaxRange=300,
-AimPosUpdateRate=0.03,TargetPriority='Nea'..'rest',KillOnSightList={},AntiAFK=true,
+AimPosUpdateRate=0.03,TargetPriority='Nearest',KillOnSightList={},AntiAFK=true,
 AutoRejoin=true,DebugLog=false,SkillCooldowns={Fighting={0.5,1.2,1.8},Fruit={1,2
 ,3,5,6},Gun={1.5,3},Sword={0.5,1.5}},AutoTPThreshold=1000,AutoTPCooldown=5,
 TargetHoldLimit=120,HopCountdown=5,RiseHeight=10000,RiseSpeed=250,
@@ -29,13 +29,13 @@ fromRGB(210,210,225),ButtonText=Color3.fromRGB(20,20,30),SkipBg=Color3.fromRGB(
 local function getSeaName()local g=game.PlaceId if g==2753915549 or g==
 85211729168715 then return'Firs'..'t Sea'end if g==4442272183 or g==79091703265657
 then return'Secon'..'d Sea'end if g==7449423635 or g==100117331123089 then return
-'Thir'..'d Sea'end return'Unkno'..'wn Sea'end local g=game:GetService('Pla'..'yers')local h=
+'Thir'..'d Sea'end return'Unkno'..'wn Sea'end local g=game:GetService('Players')local h=
 game:GetService('Replicat'..'edStorage')local i=game:GetService('TweenS'..'ervice')local
 j=game:GetService('RunSe'..'rvice')local k=game:GetService('VirtualIn'..'putManager')
 local l=game:GetService('Telepor'..'tService')local m=game:GetService('Virtu'..'alUser')
 local n=g.LocalPlayer local o=unpack or table.unpack if getgenv().AB_Lock then
 local p=n:FindFirstChild('Play'..'erGui')if p and p:FindFirstChild('ABUI')then warn(
-'[AB '..a..'] Already'..' running.')return end getgenv().AB_Lock=false end getgenv()
+'[AB '..a..'] Already running.')return end getgenv().AB_Lock=false end getgenv()
 .AB_Lock=true do local p=n:FindFirstChild('Play'..'erGui')if p then for q,r in
 ipairs(p:GetChildren())do if r.Name:match('^AB')then pcall(function()r:Destroy()
 end)end end end end local p={Loaded=true,StartupTime=tick(),TPChase=true,AutoM1=
@@ -53,18 +53,18 @@ s=nil local t={}local u={}local v={}local function log(...)if d.DebugLog then
 print('[AB '..a..']',...)end end local function getChar()return n.Character end
 local function getHRP()return getChar()and getChar():FindFirstChild(
 'Humanoid'..'RootPart')end local function getHum()return getChar()and getChar():
-FindFirstChildOfClass('Huma'..'noid')end local function safeSetCFrame(w,x)w.CFrame=x
+FindFirstChildOfClass('Humanoid')end local function safeSetCFrame(w,x)w.CFrame=x
 w.AssemblyLinearVelocity=Vector3.zero w.AssemblyAngularVelocity=Vector3.zero end
-local function getRemotes()local w=h:FindFirstChild('Rem'..'otes')if not w then
+local function getRemotes()local w=h:FindFirstChild('Remotes')if not w then
 return nil,nil end return w:FindFirstChild('CommF_'),w:FindFirstChild('CommE')
 end local function commaFormat(w)w=math.floor(tonumber(w)or 0)local x=tostring(w
-)local y repeat x,y=x:gsub('^(-?%d+)'..'(%d%d%d)','%1,%2')until y==0 return x end
+)local y repeat x,y=x:gsub('^(-?%d+)(%d%d%d)','%1,%2')until y==0 return x end
 local function shortNumber(w)w=tonumber(w)or 0 if w>=1e9 then return string.
 format('%.1fB',w/1e9)end if w>=1e6 then return string.format('%.1fM',w/1e6)end
 if w>=1e3 then return string.format('%.1fK',w/1e3)end return tostring(math.
 floor(w))end local function formatTime(w)local x=math.floor(w/3600)local y=math.
 floor((w%3600)/60)local z=w%60 if x>0 then return string.format('%dH %'..'dM %dS',x,
-y,z)end return string.format('%dM'..' %dS',y,z)end local function getBounty(w)local
+y,z)end return string.format('%dM %dS',y,z)end local function getBounty(w)local
 x=w:FindFirstChild('leade'..'rstats')if x then local y=x:FindFirstChild(
 'Bounty'..'/Honor')if y and y:IsA('Valu'..'eBase')then return y.Value end end local y=w:
 FindFirstChild('Data')local z=y and y:FindFirstChild('Bounty')if z and z:IsA(
@@ -89,18 +89,18 @@ AssemblyLinearVelocity=Vector3.zero end)end local function setupDeathDodge(w)if
 not w then return end local x=w.ChildAdded:Connect(function(x)if not p.
 DeathDodge then return end if x.Name=='Triden'..'tGrabZ'then task.spawn(function()
 dodgeDeath(1.3)end)end end)table.insert(u,x)local y=w:FindFirstChildOfClass(
-'Huma'..'noid')if y then local z=y.AnimationPlayed:Connect(function(z)if not p.
+'Humanoid')if y then local z=y.AnimationPlayed:Connect(function(z)if not p.
 DeathDodge then return end local A=z.Animation if A and(z.Name=='Saddi_Z'..'_Attack'
-or(A.AnimationId and A.AnimationId:find('Sad'..'di_Z')))then task.spawn(function()
+or(A.AnimationId and A.AnimationId:find('Saddi_Z')))then task.spawn(function()
 dodgeDeath(1)end)end end)table.insert(u,z)end end n.CharacterAdded:Connect(
 function(w)task.wait(1)if p.DeathDodge then setupDeathDodge(w)end end)if n.
 Character then task.spawn(function()task.wait(1)if p.DeathDodge then
 setupDeathDodge(n.Character)end end)end local function applyNoClip(w)if s then s
 :Disconnect()s=nil end p.NoClip=w if not w then local x=getChar()if x then for y
-,z in ipairs(x:GetDescendants())do if z:IsA('Base'..'Part')then pcall(function()z.
+,z in ipairs(x:GetDescendants())do if z:IsA('BasePart')then pcall(function()z.
 CanCollide=true end)end end end return end s=j.Stepped:Connect(function()local x
 =getChar()if not x then return end for y,z in ipairs(x:GetDescendants())do if z:
-IsA('Base'..'Part')then pcall(function()z.CanCollide=false end)end end end)end
+IsA('BasePart')then pcall(function()z.CanCollide=false end)end end end)end
 local function applyWalkWater(w)p.WalkWater=w local x=workspace:FindFirstChild(
 'Map')local y=x and x:FindFirstChild('WaterBa'..'se-Plane')if not y then return end
 pcall(function()y.Size=w and Vector3.new(1000,112,1000)or Vector3.new(1000,80,
@@ -130,7 +130,7 @@ x)~='string'or#x==0 then return false end local y=x:lower()return y:find(
 'in c'..'ombat',1,true)~=nil or(y:find('combat',1,true)~=nil and#y<40)or x:find(
 '\u{6226}\u{95d8}\u{4e2d}',1,true)~=nil or x:find('\u{4ea4}\u{6226}\u{4e2d}',1,
 true)~=nil end local function textMatchesBountyRisk(x)if type(x)~='string'or#x==
-0 then return false end local y=x:lower()return y:find('at '..'risk',1,true)~=nil or
+0 then return false end local y=x:lower()return y:find('at risk',1,true)~=nil or
 y:find('bounty '..'at risk',1,true)~=nil or y:find('honor '..'at risk',1,true)~=nil or(x
 :find('\u{8cde}\u{91d1}',1,true)~=nil and(x:find('\u{5371}\u{967a}',1,true)~=nil
 or x:find('\u{30ea}\u{30b9}\u{30af}',1,true)~=nil))end local function
@@ -169,14 +169,14 @@ local function removeNameESP(z)if z.Character and z.Character:FindFirstChild(
 Destroy()end end if y[z]then for A,B in ipairs(y[z])do pcall(function()B:
 Disconnect()end)end y[z]=nil end end local function addNameESP(z)if z==n then
 return end removeNameESP(z)local function setup(A)local B=A:WaitForChild('Head',
-5)local C=A:WaitForChild('Huma'..'noid',5)local D=A:WaitForChild('Humanoid'..'RootPart',
+5)local C=A:WaitForChild('Humanoid',5)local D=A:WaitForChild('Humanoid'..'RootPart',
 5)if not(B and C and D)then return end local E=B:FindFirstChild('ABNa'..'meESP')if E
 then E:Destroy()end local F=Instance.new('Billbo'..'ardGui')F.Name='ABNa'..'meESP'F.Size
 =UDim2.new(0,200,0,30)F.StudsOffset=Vector3.new(0,3,0)F.AlwaysOnTop=true F.
 Adornee=B F.Parent=B local G=Instance.new('Frame')G.Size=UDim2.new(0,24,0,24)G.
 Position=UDim2.new(0,0,0.5,-12)G.BackgroundTransparency=1 G.Parent=F local H=
 Instance.new('Image'..'Label')H.Size=UDim2.new(1,0,1,0)H.BackgroundTransparency=1 H.
-BorderSizePixel=0 H.Parent=G Instance.new('UICo'..'rner',H).CornerRadius=UDim.new(1,
+BorderSizePixel=0 H.Parent=G Instance.new('UICorner',H).CornerRadius=UDim.new(1,
 0)local I=Instance.new('Text'..'Label')I.AnchorPoint=Vector2.new(0,0.5)I.Position=
 UDim2.new(0,30,0.5,0)I.Size=UDim2.new(1,-30,1,0)I.BackgroundTransparency=1 I.
 TextColor3=Color3.new(1,1,1)I.TextStrokeTransparency=0.5 I.Font=Enum.Font.
@@ -200,7 +200,7 @@ B.UserId]if D and D.expires>C then return D.inSafe end local E=false local F=B.
 Character local G=F and F:FindFirstChild('Humanoid'..'RootPart')local H=workspace:
 FindFirstChild('_World'..'Origin')if G and H then local I=H:FindFirstChild(
 'Safe'..'Zones')or H for J,K in ipairs(I:GetChildren())do local L=K:FindFirstChild(
-'Mesh')if L and K:IsA('Base'..'Part')then if(G.Position-K.Position).Magnitude<=K.
+'Mesh')if L and K:IsA('BasePart')then if(G.Position-K.Position).Magnitude<=K.
 Size.X*L.Scale.X/2 then E=true break end end end end z[B.UserId]={inSafe=E,
 expires=C+A}return E end local function isPvpOff(B)return B:GetAttribute(
 'PvpDi'..'sabled')==true end local function isLevelEligible(B)if B==n then return
@@ -220,11 +220,11 @@ end end if p.RequireLevelRange and not isLevelEligible(B)and not inKillOnSight(B
 )then return false end return true end local function isEnemyWithinRange(B)local
 C=getHRP()if not C then return false end for D,E in ipairs(g:GetPlayers())do if
 E~=n and isAttackable(E)then local F=E.Character local G=F and F:FindFirstChild(
-'Humanoid'..'RootPart')local H=F and F:FindFirstChildOfClass('Huma'..'noid')if G and H
+'Humanoid'..'RootPart')local H=F and F:FindFirstChildOfClass('Humanoid')if G and H
 and H.Health>0 then if(G.Position-C.Position).Magnitude<=B then return true end
 end end end return false end local function hookPlayer(B)if B==n then return end
 local C={}local function hookChar(D)for E,F in ipairs(C)do F:Disconnect()end C={
-}local E=D:WaitForChild('Huma'..'noid',5)if not E then return end table.insert(C,E.
+}local E=D:WaitForChild('Humanoid',5)if not E then return end table.insert(C,E.
 Died:Connect(function()local F=getHRP()local G=D:FindFirstChild(
 'Humanoid'..'RootPart')if F and G and(F.Position-G.Position).Magnitude<=2000 then q.
 TotalKills=q.TotalKills+1 end end))end B.CharacterAdded:Connect(hookChar)if B.
@@ -232,19 +232,19 @@ Character then hookChar(B.Character)end end for B,C in ipairs(g:GetPlayers())do
 hookPlayer(C)end g.PlayerAdded:Connect(hookPlayer)local B=false local function
 doHopOnce()local C=h local D=C:FindFirstChild('__Serve'..'rBrowser')if not D then
 return false end local E=false for F=1,100 do if E then break end if not p.
-Loaded or p.HopState~='hop'..'ping'then break end local G,H=pcall(function()return D
+Loaded or p.HopState~='hopping'then break end local G,H=pcall(function()return D
 :InvokeServer(F)end)if G and type(H)=='table'then for I,J in pairs(H)do if type(
 J)=='table'and type(J.Bounty)=='number'and J.Bounty>=p.HopMinBounty then local K
-=pcall(function()D:InvokeServer('tele'..'port',I)end)if K then E=true break end end
+=pcall(function()D:InvokeServer('teleport',I)end)if K then E=true break end end
 end end task.wait(0.1)end return E end local function startHopLoop()if B then
-return end B=true task.spawn(function()while p.Loaded and p.HopState=='hop'..'ping'
+return end B=true task.spawn(function()while p.Loaded and p.HopState=='hopping'
 do local C=doHopOnce()if C then p.HopState='off'p.StartupTime=tick()q.LastBounty
 =0 task.wait(3)else task.wait(1)end end B=false end)end task.spawn(function()
 task.wait(1)q.StartBounty=getBounty(n)q.LastBounty=q.StartBounty while p.Loaded
 do task.wait(1)local C=getBounty(n)or 0 if q.LastBounty==0 then q.LastBounty=C
 end if tick()-p.StartupTime<d.HopGraceSeconds then q.LastBounty=C continue end
 if C<q.LastBounty then local D=q.LastBounty-C q.BountyEarned=math.max(0,q.
-BountyEarned-D)q.LastBounty=C if p.HopState~='hop'..'ping'then p.HopState='hop'..'ping'
+BountyEarned-D)q.LastBounty=C if p.HopState~='hopping'then p.HopState='hopping'
 startHopLoop()end elseif C>q.LastBounty then q.BountyEarned=q.BountyEarned+(C-q.
 LastBounty)q.LastBounty=C end end end)task.spawn(function()task.wait(2)for C=1,5
 do if not p.Loaded then return end local D=false local E=workspace:
@@ -254,13 +254,13 @@ FindFirstChild('Map')if E then for F,G in ipairs({'Circle'..'Island',
 end end if D then return end task.wait(2)end end)task.spawn(function()if not d.
 AutoJoinTeam then return end task.wait(2)for C=1,15 do if not p.Loaded or n.Team
 then return end local D=getRemotes()if D then pcall(function()D:InvokeServer(
-'Set'..'Team',d.AutoJoinTeam)end)task.wait(0.3)if n.Team then return end end task.
-wait(2)end end)local function forceFPSBoost()local C=game:GetService('Ligh'..'ting')
-local D=workspace:FindFirstChildOfClass('Ter'..'rain')if D then D.WaterWaveSize=0 D.
+'SetTeam',d.AutoJoinTeam)end)task.wait(0.3)if n.Team then return end end task.
+wait(2)end end)local function forceFPSBoost()local C=game:GetService('Lighting')
+local D=workspace:FindFirstChildOfClass('Terrain')if D then D.WaterWaveSize=0 D.
 WaterWaveSpeed=0 D.WaterReflectance=0 D.WaterTransparency=0 end C.GlobalShadows=
 false C.FogEnd=9e9 pcall(function()settings().Rendering.QualityLevel=1 end)for E
 ,F in pairs(game:GetDescendants())do if F:IsA('Part')or F:IsA('UnionOp'..'eration')
-or F:IsA('Mesh'..'Part')or F:IsA('CornerW'..'edgePart')or F:IsA('Trus'..'sPart')then pcall(
+or F:IsA('MeshPart')or F:IsA('CornerW'..'edgePart')or F:IsA('Trus'..'sPart')then pcall(
 function()F.Material=Enum.Material.Plastic F.Reflectance=0 end)elseif F:IsA(
 'Decal')then pcall(function()F.Transparency=1 end)elseif F:IsA('Particl'..'eEmitter'
 )or F:IsA('Trail')then pcall(function()F.Lifetime=NumberRange.new(0)end)elseif F
@@ -269,7 +269,7 @@ end for E,F in pairs(C:GetDescendants())do if F:IsA('BlurE'..'ffect')or F:IsA(
 'SunRay'..'sEffect')or F:IsA('ColorCorre'..'ctionEffect')or F:IsA('Bloom'..'Effect')or F:
 IsA('DepthOfFi'..'eldEffect')then pcall(function()F.Enabled=false end)end end for E,
 F in pairs(workspace:GetDescendants())do if F:IsA('Force'..'Field')or F:IsA(
-'Spar'..'kles')or F:IsA('Smoke')or F:IsA('Fire')then pcall(function()F:Destroy()end)
+'Sparkles')or F:IsA('Smoke')or F:IsA('Fire')then pcall(function()F:Destroy()end)
 end end end task.spawn(function()task.wait(0.5)while p.Loaded do pcall(
 forceFPSBoost)task.wait(60)end end)local C,D=0,0 j.RenderStepped:Connect(
 function()C=C+1 end)task.spawn(function()while p.Loaded do task.wait(1)D=C C=0
@@ -279,17 +279,17 @@ and E:FindFirstChild('WaterBa'..'se-Plane')if F and F.Size.Y<100 then pcall(func
 ()F.Size=Vector3.new(1000,112,1000)end)end end end end)task.spawn(function()
 while p.Loaded do local E=getChar()if E then local F,G=getRemotes()if G then
 pcall(function()G:FireServer('Ken',true)end)end if F then pcall(function()if not
-E:HasTag('Buso')then F:InvokeServer('Buy'..'Haki','Buso')elseif not E:
-FindFirstChild('Has'..'Buso')then F:InvokeServer('Buso')end end)end if G and
+E:HasTag('Buso')then F:InvokeServer('BuyHaki','Buso')elseif not E:
+FindFirstChild('HasBuso')then F:InvokeServer('Buso')end end)end if G and
 isEnemyWithinRange(d.V3ActivationRange)then pcall(function()G:FireServer(
-'Activat'..'eAbility')end)end pcall(function()local H=n:FindFirstChild('Back'..'pack')
+'Activat'..'eAbility')end)end pcall(function()local H=n:FindFirstChild('Backpack')
 local I=H and H:FindFirstChild('Awak'..'ening')local J=E:FindFirstChild('RaceE'..'nergy'
 )local K=E:FindFirstChild('RaceTra'..'nsformed')if I and J and K and J.Value>=1 and
 not K.Value then I.RemoteFunction:InvokeServer({true})end end)end task.wait(0.5)
 end end)local function getNearestAttackableHRPPos()local E=getHRP()if not E then
 return nil end local F,G=nil,math.huge for H,I in ipairs(g:GetPlayers())do if
 isAttackable(I)then local J=I.Character local K=J and J:FindFirstChild(
-'Humanoid'..'RootPart')local L=J and J:FindFirstChildOfClass('Huma'..'noid')if K and L
+'Humanoid'..'RootPart')local L=J and J:FindFirstChildOfClass('Humanoid')if K and L
 and L.Health>0 then local M=(K.Position-E.Position).Magnitude if M<G then G=M F=
 K.Position end end end end return F end task.spawn(function()while p.Loaded do
 task.wait(d.AimPosUpdateRate)local E=p.CameraLock or p.AutoCombo or p.AutoM1 or
@@ -303,9 +303,9 @@ and H=='FireS'..'erver'then if tostring(F):find('ShootG'..'unEvent')then local J
 Target if J and J.Character then local K=J.Character:FindFirstChild('Upper'..'Torso'
 )or J.Character:FindFirstChild('Humanoid'..'RootPart')if K then I[1]=G I[2]={K}
 return E(F,o(I))end end end end if not G then return E(F,...)end if H==
-'Invoke'..'Server'then local J=I[1]if(J=='X'or J=='C')and typeof(I[2])=='Vec'..'tor3'
+'Invoke'..'Server'then local J=I[1]if(J=='X'or J=='C')and typeof(I[2])=='Vector3'
 then I[2]=G return E(F,o(I))end return E(F,...)end if H=='FireS'..'erver'then if
-typeof(I[1])=='Vec'..'tor3'then I[1]=G elseif typeof(I[2])=='Vec'..'tor3'then I[2]=G
+typeof(I[1])=='Vector3'then I[1]=G elseif typeof(I[2])=='Vector3'then I[2]=G
 elseif typeof(I[2])=='CFrame'then I[2]=CFrame.new(G)end return E(F,o(I))end
 return E(F,...)end))end)j:BindToRenderStep('ABAi'..'mLock',Enum.RenderPriority.
 Camera.Value+1,function()if not p.CameraLock then return end local E=p.Target if
@@ -313,23 +313,23 @@ not E or not E.Character then return end local F=E.Character:FindFirstChild(
 'Head')if not F then return end local G=workspace.CurrentCamera if not G then
 return end G.CFrame=CFrame.lookAt(G.CFrame.Position,F.Position)end)local E={[
 'Combat']=true,['Dark'..' Step']=true,['Electr'..'ic Claw']=true,['Dragon'..' Talon']=true,[
-'Super'..'human']=true,['Death'..' Step']=true,['Sharkma'..'n Karate']=true,['Godh'..'uman']=
+'Super'..'human']=true,['Death'..' Step']=true,['Sharkma'..'n Karate']=true,['Godhuman']=
 true,['Sangui'..'ne Art']=true}local function getToolType(F)local G=F:GetAttribute(
-'Weapo'..'nType')or F:GetAttribute('Item'..'Type')if type(G)=='string'then local H=G:
+'Weapo'..'nType')or F:GetAttribute('ItemType')if type(G)=='string'then local H=G:
 lower()if H:find('sword')then return'Sword'end if H:find('gun')then return'Gun'
-end if H:find('melee')or H:find('figh'..'ting')then return'Figh'..'ting'end if H:find(
+end if H:find('melee')or H:find('fighting')then return'Fighting'end if H:find(
 'fruit')then return'Fruit'end end if F:GetAttribute('Swor'..'dType')then return
-'Sword'end if F:GetAttribute('Gun'..'Type')then return'Gun'end if F:GetAttribute(
-'Frui'..'tType')then return'Fruit'end if E[F.Name]then return'Figh'..'ting'end if F:
+'Sword'end if F:GetAttribute('GunType')then return'Gun'end if F:GetAttribute(
+'Frui'..'tType')then return'Fruit'end if E[F.Name]then return'Fighting'end if F:
 FindFirstChild('Sword'..'Remote')then return'Sword'end if F:FindFirstChild(
 'GunR'..'emote')then return'Gun'end if F:FindFirstChild('Fruit'..'Remote')then return
 'Fruit'end return nil end local function findToolByType(F)local G=n.Character if
 G then for H,I in ipairs(G:GetChildren())do if I:IsA('Tool')and getToolType(I)==
-F then return I,true end end end local H=n:FindFirstChild('Back'..'pack')if not H
+F then return I,true end end end local H=n:FindFirstChild('Backpack')if not H
 then return nil end for I,J in ipairs(H:GetChildren())do if J:IsA('Tool')and
 getToolType(J)==F then return J,false end end return nil end local function
 equipTool(F)local G=getChar()if not G then return false end local H=G:
-FindFirstChildOfClass('Huma'..'noid')if not H then return false end return pcall(
+FindFirstChildOfClass('Humanoid')if not H then return false end return pcall(
 function()H:EquipTool(F)end)end local function fireKey(F)local G=Enum.KeyCode[F]
 if not G then return end pcall(function()k:SendKeyEvent(true,G,false,game)task.
 wait(0.03)k:SendKeyEvent(false,G,false,game)end)end local function
@@ -342,13 +342,13 @@ end local H=workspace.CurrentCamera if not H then return end local I,J=H:
 WorldToViewportPoint(G.Position)if not J then return end pcall(function()k:
 SendMouseMoveEvent(I.X,I.Y,game)end)end task.spawn(function()while p.Loaded do
 task.wait(0.08)local F=p.Target if not F or not F.Character then continue end
-local G=F.Character:FindFirstChildOfClass('Huma'..'noid')local H=F.Character:
+local G=F.Character:FindFirstChildOfClass('Humanoid')local H=F.Character:
 FindFirstChild('Humanoid'..'RootPart')local I=getHRP()if not(G and G.Health>0 and H
 and I)then continue end if not isAttackable(F)then continue end if(H.Position-I.
 Position).Magnitude>d.SkillMaxRange then continue end local J=d.ComboOrder local
 K=#J if K==0 then continue end local L=J[p.ComboIndex]local M,N=findToolByType(L
 )if not M then p.ComboIndex=(p.ComboIndex%K)+1 continue end p.ComboIndex=(p.
-ComboIndex%K)+1 p.CurrentComboWeapon=L if L=='Figh'..'ting'and(H.Position-I.Position
+ComboIndex%K)+1 p.CurrentComboWeapon=L if L=='Fighting'and(H.Position-I.Position
 ).Magnitude>80 then continue end if not N then if not equipTool(M)then continue
 end task.wait(d.EquipWait)end local O=p.Target if not O or not O.Character then
 continue end local P=d.SkillKeys[L]or{'Z','X','C','V','F'}local Q=d.
@@ -363,13 +363,13 @@ local N=d.OrbitSpeedPercent/10 local O=N local P=(math.random()>0.5)and 1 or-1
 local Q=tick()+math.random(2,5)local R,S=false,0 while p.TPChase and p.Target==G
 and p.Loaded do local T=getHRP()local U=G.Character local V=U and U:
 FindFirstChild('Humanoid'..'RootPart')local W=U and U:FindFirstChildOfClass(
-'Huma'..'noid')if not(T and V and W)or W.Health<=0 then break end local X=V.Position
+'Humanoid')if not(T and V and W)or W.Health<=0 then break end local X=V.Position
 local Y=T.Position local Z=(X-Y).Magnitude local _=p.ChaseSpeed if Z<=d.
 CloseChaseRange then _=p.ChaseSpeed*d.CloseChaseMultiplier end if not R and Z>p.
 MaxTargetDistance then local aa=false for ab,ac in ipairs(g:GetPlayers())do if
 ac~=n and ac~=G then local ad=ac.Character and ac.Character:FindFirstChild(
 'Humanoid'..'RootPart')local ae=ac.Character and ac.Character:FindFirstChildOfClass(
-'Huma'..'noid')if ad and ae and ae.Health>0 and(ad.Position-Y).Magnitude<=1500 then
+'Humanoid')if ad and ae and ae.Health>0 and(ad.Position-Y).Magnitude<=1500 then
 aa=true break end end end if not aa then R=true S=tick()+3 T.Anchored=true else
 p.Target=nil break end end if R then if Z<=p.MaxTargetDistance then R=false T.
 Anchored=false safeSetCFrame(T,CFrame.new(T.Position.X,math.max(T.Position.Y,p.
@@ -404,27 +404,27 @@ local aa=getChar()local ab=getHRP()if not(aa and ab)then return end local ac=
 getEquippedTool()if not ac then return end local ad=getRange()local ae={}local
 af=nil for ag,G in ipairs(g:GetPlayers())do if G~=n and isAttackable(G)then
 local H=G.Character local I=H and H:FindFirstChild('Humanoid'..'RootPart')local J=H
-and H:FindFirstChild('Head')local K=H and H:FindFirstChildOfClass('Huma'..'noid')if
+and H:FindFirstChild('Head')local K=H and H:FindFirstChildOfClass('Humanoid')if
 H and I and J and K and K.Health>0 and not H:GetAttribute('IsBoat')then if(I.
 Position-ab.Position).Magnitude<=ad then table.insert(ae,{H,J})if not af then af
 =J end end end end end if not af then return end if ac:FindFirstChild(
 'LeftCli'..'ckRemote')then local ag=1 for G,H in ipairs(ae)do local I=H[1]:
 FindFirstChild('Humanoid'..'RootPart')if I then local J=(I.Position-ab.Position).
 Unit pcall(function()ac.LeftClickRemote:FireServer(J,ag)end)ag=ag+1 end end
-return end local ag=h:FindFirstChild('Mod'..'ules')local G=ag and ag:FindFirstChild(
+return end local ag=h:FindFirstChild('Modules')local G=ag and ag:FindFirstChild(
 'Net')if not G then return end local H=G:FindFirstChild('RE/Regis'..'terAttack')
 local I=G:FindFirstChild('RE/Regi'..'sterHit')if not(H and I)then return end pcall(
 function()H:FireServer(0.1)I:FireServer(af,ae)end)end local function
 collectLeftClickRemotes()local aa={}local ab=getChar()if ab then for ac,ad in
 ipairs(ab:GetDescendants())do if ad:IsA('Remot'..'eEvent')and ad.Name==
 'LeftCli'..'ckRemote'then aa[ad]=true end end end local ac=n:FindFirstChild(
-'Back'..'pack')if ac then for ad,ae in ipairs(ac:GetDescendants())do if ae:IsA(
+'Backpack')if ac then for ad,ae in ipairs(ac:GetDescendants())do if ae:IsA(
 'Remot'..'eEvent')and ae.Name=='LeftCli'..'ckRemote'then aa[ae]=true end end end return
 aa end local function getNearestEnemyHRP()local aa=getHRP()if not aa then return
 nil end local ab,ac=nil,math.huge for ad,ae in ipairs(g:GetPlayers())do if ae~=n
 and isAttackable(ae)then local af=ae.Character local ag=af and af:
 FindFirstChild('Humanoid'..'RootPart')local G=af and af:FindFirstChildOfClass(
-'Huma'..'noid')if ag and G and G.Health>0 and not af:GetAttribute('IsBoat')then
+'Humanoid')if ag and G and G.Health>0 and not af:GetAttribute('IsBoat')then
 local H=(ag.Position-aa.Position).Magnitude if H<ac then ac=H ab=ag end end end
 end return ab end local function fruitM1Tick()local aa=getChar()local ab=getHRP(
 )if not(aa and ab)then return end local ac=collectLeftClickRemotes()local ad=
@@ -434,9 +434,9 @@ function()af:FireServer(ae,1)end)end end end task.spawn(function()while p.Loaded
 do task.wait(d.FruitM1Interval)if not p.FruitM1 then continue end if p.HopState
 ~='off'then continue end pcall(fruitM1Tick)end end)local function priorityScore(
 aa,ab)local ac=aa.Character local ad=ac and ac:FindFirstChild('Humanoid'..'RootPart'
-)local ae=ac and ac:FindFirstChildOfClass('Huma'..'noid')if not(ad and ae)then
+)local ae=ac and ac:FindFirstChildOfClass('Humanoid')if not(ad and ae)then
 return math.huge end if inKillOnSight(aa)then return-1E9 end local af=ab and(ad.
-Position-ab).Magnitude or math.huge local ag=d.TargetPriority if ag=='Wea'..'kest'
+Position-ab).Magnitude or math.huge local ag=d.TargetPriority if ag=='Weakest'
 then return ae.Health end if ag=='Highes'..'tLevel'then return-(getLevel(aa)or 0)end
 if ag=='Highes'..'tBounty'then return-(getBounty(aa)or 0)end return af end
 local function rebuildTargetList()local aa=getHRP()local ab={}if aa then for ac,
@@ -445,7 +445,7 @@ for ac in pairs(p.SafeZoneSkip)do local ad=g:GetPlayerByUserId(ac)if not ad or
 not isInSafeZone(ad)then p.SafeZoneSkip[ac]=nil end end local ac=aa.Position for
 ad,ae in ipairs(g:GetPlayers())do if ae~=n and not p.FarBlacklist[ae.UserId]and
 isAttackable(ae)then local af=ae.Character local ag=af and af:FindFirstChild(
-'Humanoid'..'RootPart')local G=af and af:FindFirstChildOfClass('Huma'..'noid')if ag and
+'Humanoid'..'RootPart')local G=af and af:FindFirstChildOfClass('Humanoid')if ag and
 G and G.Health>0 and not af:GetAttribute('IsBoat')then local H=(ag.Position-ac).
 Magnitude if H<=p.MaxTargetDistance or inKillOnSight(ae)then table.insert(ab,{
 Player=ae,Distance=H,Score=priorityScore(ae,ac)})end end end end table.sort(ab,
@@ -469,27 +469,27 @@ AutoM1,p.AutoCombo,p.FruitM1=false,false,false,false ac.Jump=true pcall(function
 task.wait(0.5)p.TPChase,p.AutoM1,p.AutoCombo,p.FruitM1=ad,ae,af,ag aa=false end
 end end end end)task.spawn(function()while p.Loaded do task.wait(0.2)if tick()-p
 .StartupTime<d.HopGraceSeconds then continue end if p.HopState=='off'and not p.
-Target then p.HopState='wai'..'ting'p.HopStartTime=tick()end if p.HopState==
-'wai'..'ting'then local ab=getHRP()local ac=getHum()if ab and ac then local ad=
+Target then p.HopState='waiting'p.HopStartTime=tick()end if p.HopState==
+'waiting'then local ab=getHRP()local ac=getHum()if ab and ac then local ad=
 workspace:FindFirstChild('Map')local ae=ad and ad:FindFirstChild(
 'WaterBa'..'se-Plane')local af if ae then af=ae.Position.Y+(ae.Size.Y/2)+d.
 WaterSurfaceMargin else af=ab.Position.Y end if not ab.Anchored then pcall(
 function()ac:ChangeState(Enum.HumanoidStateType.Physics)ac.PlatformStand=true
 end)ab.Anchored=true end ab.CFrame=CFrame.new(ab.Position.X,af,ab.Position.Z)ab.
 AssemblyLinearVelocity=Vector3.zero if not isInCombat()and not
-isBountyLossCombat()then p.HopState='hop'..'ping'ab.Anchored=false pcall(function()
+isBountyLossCombat()then p.HopState='hopping'ab.Anchored=false pcall(function()
 ac.PlatformStand=false ac:ChangeState(Enum.HumanoidStateType.Running)end)
-startHopLoop()end end elseif p.HopState=='hop'..'ping'then p.Target=nil p.AimPos=nil
+startHopLoop()end end elseif p.HopState=='hopping'then p.Target=nil p.AimPos=nil
 local ab=getHRP()if ab and ab.Anchored then ab.Anchored=false local ac=getHum()
 if ac then ac.PlatformStand=false pcall(function()ac:ChangeState(Enum.
 HumanoidStateType.Running)end)end end end end end)task.spawn(function()while p.
 Loaded do task.wait(0.1)local ab=getChar()local ac=ab and ab:
-FindFirstChildOfClass('Huma'..'noid')local ad=ab and ab:FindFirstChild(
+FindFirstChildOfClass('Humanoid')local ad=ab and ab:FindFirstChild(
 'Humanoid'..'RootPart')if ac and ad and ac.Health>0 then if p.LastHealth==0 then p.
 LastHealth=ac.Health elseif ac.Health<p.LastHealth then local ae=nil local af=
 200 for ag,G in ipairs(g:GetPlayers())do if G~=n and not isPvpOff(G)then local H
 =G.Character local I=H and H:FindFirstChild('Humanoid'..'RootPart')local J=H and H:
-FindFirstChildOfClass('Huma'..'noid')if I and J and J.Health>0 then local K=(I.
+FindFirstChildOfClass('Humanoid')if I and J and J.Health>0 then local K=(I.
 Position-ad.Position).Magnitude if K<=af then af=K ae=G end end end end if ae
 then p.TimeoutBlacklist[ae.UserId]=nil p.FarBlacklist[ae.UserId]=nil p.
 AllyBlacklist[ae.UserId]=nil p.SafeZoneSkip[ae.UserId]=nil p.Target=ae p.
@@ -500,11 +500,11 @@ tick()-ac>1 then ac=tick()local ad=p.Target rebuildTargetList()if p.Target then
 if p.TrackedTarget~=p.Target then p.TrackedTarget=p.Target p.TrackedSince=tick()
 elseif tick()-p.TrackedSince>d.TargetHoldLimit then p.TimeoutBlacklist[p.Target.
 UserId]=true p.Target=nil p.TargetIndex=1 p.TrackedTarget=nil end else p.
-TrackedTarget=nil end if ad and p.Target and d.TargetPriority=='Nea'..'rest'then for
+TrackedTarget=nil end if ad and p.Target and d.TargetPriority=='Nearest'then for
 ae,af in ipairs(p.TargetList)do if af.Player==ad then p.TargetIndex=ae p.Target=
 ad break end end end end if p.TPChase and not F and p.HopState=='off'then local
 ad=p.Target local ae=ad and ad.Character and ad.Character:FindFirstChildOfClass(
-'Huma'..'noid')if ad and ae and ae.Health>0 then F=true task.spawn(function()
+'Humanoid')if ad and ae and ae.Health>0 then F=true task.spawn(function()
 chaseLoop(ad)F=false end)end end if p.AutoM1 and p.HopState=='off'then local ad=
 tick()if ad-ab>=0.1 then pcall(autoM1)ab=ad end end end)local ae=Instance.new(
 'Scre'..'enGui')ae.Name='ABUI'ae.ResetOnSpawn=false ae.Parent=n:WaitForChild(
@@ -512,10 +512,10 @@ tick()if ad-ab>=0.1 then pcall(autoM1)ab=ad end end end)local ae=Instance.new(
 AnchorPoint=Vector2.new(0.5,0.5)af.Position=UDim2.new(0.5,0,0.5,0)af.
 BackgroundColor3=f.MainBg af.BackgroundTransparency=0.3 af.BorderSizePixel=0 af.
 Active=true af.Draggable=true af.Visible=false af.Parent=ae Instance.new(
-'UICo'..'rner',af).CornerRadius=UDim.new(0,10)local ag=Instance.new('UISt'..'roke',af)ag
+'UICorner',af).CornerRadius=UDim.new(0,10)local ag=Instance.new('UIStroke',af)ag
 .Color=f.Stroke ag.Thickness=1 local G=Instance.new('Frame')G.Size=UDim2.new(1,0
 ,0,36)G.BackgroundColor3=f.TitleBarBg G.BackgroundTransparency=0.3 G.
-BorderSizePixel=0 G.Parent=af Instance.new('UICo'..'rner',G).CornerRadius=UDim.new(0
+BorderSizePixel=0 G.Parent=af Instance.new('UICorner',G).CornerRadius=UDim.new(0
 ,10)local H=Instance.new('Frame')H.Size=UDim2.new(1,0,0,10)H.Position=UDim2.new(
 0,0,1,-10)H.BackgroundColor3=f.TitleBarBg H.BackgroundTransparency=0.3 H.
 BorderSizePixel=0 H.Parent=G local I=Instance.new('Frame')I.Size=UDim2.new(1,-16
@@ -529,7 +529,7 @@ Size=UDim2.new(0.42,0,1,-6)K.Position=UDim2.new(0.45,0,0,3)K.
 BackgroundTransparency=1 K.Parent=G local L=Instance.new('Image'..'Label')L.Size=
 UDim2.new(0,28,0,28)L.Position=UDim2.new(1,-28,0.5,-14)L.BackgroundColor3=Color3
 .fromRGB(200,200,200)L.BackgroundTransparency=0.3 L.BorderSizePixel=0 L.Parent=K
-Instance.new('UICo'..'rner',L).CornerRadius=UDim.new(1,0)local M=Instance.new(
+Instance.new('UICorner',L).CornerRadius=UDim.new(1,0)local M=Instance.new(
 'Frame')M.Size=UDim2.new(1,-34,1,0)M.Position=UDim2.new(0,0,0,0)M.
 BackgroundTransparency=1 M.Parent=K local N=Instance.new('Text'..'Label')N.Size=
 UDim2.new(1,0,0.5,0)N.Position=UDim2.new(0,0,0,0)N.BackgroundTransparency=1 N.
@@ -544,11 +544,11 @@ GetUserThumbnailAsync(n.UserId,Enum.ThumbnailType.HeadShot,Enum.ThumbnailSize.
 Size48x48)end)if P and Q then L.Image=Q end end)local P=Instance.new(
 'TextB'..'utton')P.Size=UDim2.new(0,26,0,26)P.Position=UDim2.new(1,-60,0,5)P.
 BackgroundColor3=f.ButtonBg P.Text='\u{2014}'P.TextColor3=f.ButtonText P.Font=
-Enum.Font.GothamBold P.TextSize=14 P.Parent=G Instance.new('UICo'..'rner',P).
+Enum.Font.GothamBold P.TextSize=14 P.Parent=G Instance.new('UICorner',P).
 CornerRadius=UDim.new(0,5)local Q=Instance.new('TextB'..'utton')Q.Size=UDim2.new(0,
 26,0,26)Q.Position=UDim2.new(1,-30,0,5)Q.BackgroundColor3=f.ButtonBg Q.Text=
 '\u{d7}'Q.TextColor3=f.ButtonText Q.Font=Enum.Font.GothamBold Q.TextSize=16 Q.
-Parent=G Instance.new('UICo'..'rner',Q).CornerRadius=UDim.new(0,5)local R=Instance.
+Parent=G Instance.new('UICorner',Q).CornerRadius=UDim.new(0,5)local R=Instance.
 new('Frame')R.Size=UDim2.new(1,-32,1,-190)R.Position=UDim2.new(0,16,0,44)R.
 BackgroundTransparency=1 R.Parent=af local function makeRow(S,T,U)local V=(S-1)*
 28 local W=Instance.new('Text'..'Label')W.Size=UDim2.new(0,140,0,26)W.Position=UDim2
@@ -562,7 +562,7 @@ new(1,-170,0,26)Y.Position=UDim2.new(0,162,0,V)Y.BackgroundTransparency=1 Y.Text
 =U Y.TextColor3=f.TextValue Y.Font=Enum.Font.Gotham Y.TextSize=15 Y.
 TextXAlignment=Enum.TextXAlignment.Left Y.TextTruncate=Enum.TextTruncate.AtEnd Y
 .Parent=R return Y end local S=makeRow(1,'Status','Idle')local T=makeRow(2,
-'Bounty','0')local U=makeRow(3,'Pla'..'yers','0')local V=makeRow(4,'JobId','-')local
+'Bounty','0')local U=makeRow(3,'Players','0')local V=makeRow(4,'JobId','-')local
 W=makeRow(5,'Target','nil')local X=makeRow(6,'Bounty'..' Earned','0')local Y=
 makeRow(7,'Time','0M 0S')local Z=Instance.new('Text'..'Label')Z.Size=UDim2.new(0,20,
 0,26)Z.Position=UDim2.new(1,-100,0,0)Z.BackgroundTransparency=1 Z.Text=
@@ -576,7 +576,7 @@ new(1,-100,0,28)ah.BackgroundTransparency=1 ah.Text='\u{25cf}'ah.Font=Enum.Font.
 GothamBold ah.TextSize=18 ah.TextColor3=Color3.fromRGB(0,255,100)ah.
 TextXAlignment=Enum.TextXAlignment.Left ah.Parent=R local ai=Instance.new(
 'Text'..'Label')ai.Size=UDim2.new(0,80,0,26)ai.Position=UDim2.new(1,-80,0,28)ai.
-BackgroundTransparency=1 ai.Text='Pin'..'g:00'ai.Font=Enum.Font.GothamBold ai.
+BackgroundTransparency=1 ai.Text='Ping:00'ai.Font=Enum.Font.GothamBold ai.
 TextSize=13 ai.TextColor3=f.TextValue ai.TextXAlignment=Enum.TextXAlignment.Left
 ai.Parent=R local aj=Instance.new('Frame')aj.Size=UDim2.new(1,0,0,1)aj.Position=
 UDim2.new(0,0,0,200)aj.BackgroundColor3=f.Divider aj.BorderSizePixel=0 aj.Parent
@@ -584,21 +584,21 @@ UDim2.new(0,0,0,200)aj.BackgroundColor3=f.Divider aj.BorderSizePixel=0 aj.Parent
 .new(0,16,1,-150)ak.BackgroundTransparency=1 ak.Parent=af local al local am=
 Instance.new('TextB'..'utton')am.Size=UDim2.new(1,0,0,38)am.Position=UDim2.new(0,0,0
 ,0)am.BackgroundColor3=f.SkipBg am.Text='Skip '..'Player'am.TextColor3=f.SkipText am
-.Font=Enum.Font.GothamBold am.TextSize=15 am.Parent=ak Instance.new('UICo'..'rner',
+.Font=Enum.Font.GothamBold am.TextSize=15 am.Parent=ak Instance.new('UICorner',
 am).CornerRadius=UDim.new(0,6)am.MouseButton1Click:Connect(function()local an=p.
 Target if an then p.TimeoutBlacklist[an.UserId]=true p.Target=nil p.TargetIndex=
-1 p.TrackedTarget=nil am.Text='Skip'..'ped!'task.wait(0.5)am.Text='Skip '..'Player'end
+1 p.TrackedTarget=nil am.Text='Skipped!'task.wait(0.5)am.Text='Skip '..'Player'end
 end)local an=Instance.new('TextB'..'utton')an.Size=UDim2.new(1,0,0,38)an.Position=
 UDim2.new(0,0,0,46)an.BackgroundColor3=f.ButtonBg an.Text='Exit'an.TextColor3=f.
 ButtonText an.Font=Enum.Font.GothamBold an.TextSize=15 an.Parent=ak Instance.
-new('UICo'..'rner',an).CornerRadius=UDim.new(0,6)an.MouseButton1Click:Connect(
+new('UICorner',an).CornerRadius=UDim.new(0,6)an.MouseButton1Click:Connect(
 function()if al then al()end end)local ao=Instance.new('TextB'..'utton')ao.Size=
 UDim2.new(1,0,0,38)ao.Position=UDim2.new(0,0,0,92)ao.BackgroundColor3=f.ButtonBg
 ao.Text='Serve'..'r Hop'ao.TextColor3=f.ButtonText ao.Font=Enum.Font.GothamBold ao.
-TextSize=15 ao.Parent=ak Instance.new('UICo'..'rner',ao).CornerRadius=UDim.new(0,6)
+TextSize=15 ao.Parent=ak Instance.new('UICorner',ao).CornerRadius=UDim.new(0,6)
 ao.MouseButton1Click:Connect(function()if isBountyLossCombat()then ao.Text=
 'Bounty'..' Risk!'task.wait(1)ao.Text='Serve'..'r Hop'return end if p.HopState==
-'hop'..'ping'then return end p.HopState='hop'..'ping'startHopLoop()end)local ap=Instance
+'hopping'then return end p.HopState='hopping'startHopLoop()end)local ap=Instance
 .new('Text'..'Label')ap.Size=UDim2.new(0,220,0,16)ap.Position=UDim2.new(1,-228,1,-18
 )ap.BackgroundTransparency=1 ap.Text=a..' \u{2014} made by 5hu_ta'ap.TextColor3=
 f.TextValue ap.Font=Enum.Font.GothamBold ap.TextSize=11 ap.TextXAlignment=Enum.
@@ -606,11 +606,11 @@ TextXAlignment.Right ap.Parent=af local aq=Instance.new('TextB'..'utton')aq.Size
 UDim2.new(0,44,0,44)aq.Position=UDim2.new(0,20,0,20)aq.BackgroundColor3=f.
 ToggleBtnBg aq.Text='\u{1f4cb}'aq.TextSize=22 aq.TextColor3=f.ToggleBtnText aq.
 Font=Enum.Font.GothamBold aq.Active=true aq.Draggable=true aq.Parent=ae Instance
-.new('UICo'..'rner',aq).CornerRadius=UDim.new(1,0)local ar=Instance.new('UISt'..'roke',
+.new('UICorner',aq).CornerRadius=UDim.new(1,0)local ar=Instance.new('UIStroke',
 aq)ar.Color=f.ToggleBtnStroke ar.Thickness=1 aq.MouseButton1Click:Connect(
 function()af.Visible=not af.Visible end)local function getStatusText()if p.
-HopState=='wai'..'ting'then return'Waiting ('..'InCombat)'end if p.HopState=='hop'..'ping'
-then return'Hop'..'ping'end if p.Target then if p.TPChase then return'Cha'..'sing'end
+HopState=='waiting'then return'Waiting (InCombat)'end if p.HopState=='hopping'
+then return'Hopping'end if p.Target then if p.TPChase then return'Chasing'end
 return'Targe'..'t set'end return'Idle'end al=function()p.TPChase=false p.AutoM1=
 false p.AutoCombo=false p.CameraLock=false p.AutoHop=false p.FruitM1=false p.
 Unbreakable=false p.AimPos=nil p.DeathDodge=false p.GunAimbot=false p.HopState=
@@ -634,4 +634,4 @@ commaFormat(q.BountyEarned)Y.Text=formatTime(os.time()-q.StartTime)local au=math
 D<=50 then Z.TextColor3=Color3.fromRGB(255,255,50)else Z.TextColor3=Color3.
 fromRGB(50,255,50)end if au<=25 then ah.TextColor3=Color3.fromRGB(50,255,50)
 elseif au<=75 then ah.TextColor3=Color3.fromRGB(255,255,50)else ah.TextColor3=
-Color3.fromRGB(255,50,50)end end end)print('[AB '..a..'] Lo'..'aded.')
+Color3.fromRGB(255,50,50)end end end)print('[AB '..a..'] Loaded.')
