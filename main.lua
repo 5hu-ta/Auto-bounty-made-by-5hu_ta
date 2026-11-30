@@ -1,3 +1,4 @@
+local success, err = pcall(function()
 local a='v1.3(Beta release)'local b=getgenv().AB_Config or{}local c={
 AutoJoinTeam=b.AutoJoinTeam or'Pirates',LevelTolerance=0.25,ComboOrder={
 'Fighting','Fruit','Gun','Sword'},SkillKeys=b.SkillKeys or{Fighting={'Z','X','C'
@@ -635,3 +636,7 @@ D<=50 then Z.TextColor3=Color3.fromRGB(255,255,50)else Z.TextColor3=Color3.
 fromRGB(50,255,50)end if au<=25 then ah.TextColor3=Color3.fromRGB(50,255,50)
 elseif au<=75 then ah.TextColor3=Color3.fromRGB(255,255,50)else ah.TextColor3=
 Color3.fromRGB(255,50,50)end end end)print('[AB '..a..'] Loaded.')
+end)
+if not success then
+    warn("[Auto-Bounty SafeExecution Error]:", err)
+end
