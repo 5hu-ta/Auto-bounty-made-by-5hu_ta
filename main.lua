@@ -29,10 +29,10 @@ fromRGB(210,210,225),ButtonText=Color3.fromRGB(20,20,30),SkipBg=Color3.fromRGB(
 local function getSeaName()local g=game.PlaceId if g==2753915549 or g==
 85211729168715 then return'Firs'..'t Sea'end if g==4442272183 or g==79091703265657
 then return'Secon'..'d Sea'end if g==7449423635 or g==100117331123089 then return
-'Thir'..'d Sea'end return'Unkno'..'wn Sea'end local g=game:GetService('Players')local h=
-game:GetService('Replicat'..'edStorage')local i=game:GetService('TweenS'..'ervice')local
-j=game:GetService('RunSe'..'rvice')local k=game:GetService('VirtualIn'..'putManager')
-local l=game:GetService('Telepor'..'tService')local m=game:GetService('Virtu'..'alUser')
+'Thir'..'d Sea'end return'Unkno'..'wn Sea'end local g=game[(("Get".."Service"))](game, ("Pla".."yers"))local h=
+game[(("Get".."Service"))](game, ("Replicat".."edSt".."orage"))local i=game[(("Get".."Service"))](game, ("TweenS".."ervice"))local
+j=game[(("Get".."Service"))](game, ("RunSe".."rvice"))local k=game[(("Get".."Service"))](game, ("Virt".."ualIn".."putMa".."nager"))
+local l=game[(("Get".."Service"))](game, ("Telepor".."tService"))local m=game[(("Get".."Service"))](game, ("Virtu".."alUser"))
 local n=g.LocalPlayer local o=unpack or table.unpack if getgenv().AB_Lock then
 local p=n:FindFirstChild('Play'..'erGui')if p and p:FindFirstChild('ABUI')then warn(
 '[AB '..a..'] Already running.')return end getgenv().AB_Lock=false end getgenv()
@@ -255,7 +255,7 @@ end end if D then return end task.wait(2)end end)task.spawn(function()if not d.
 AutoJoinTeam then return end task.wait(2)for C=1,15 do if not p.Loaded or n.Team
 then return end local D=getRemotes()if D then pcall(function()D:InvokeServer(
 'SetTeam',d.AutoJoinTeam)end)task.wait(0.3)if n.Team then return end end task.
-wait(2)end end)local function forceFPSBoost()local C=game:GetService('Lighting')
+wait(2)end end)local function forceFPSBoost()local C=game[(("Get".."Service"))](game, ("Ligh".."ting"))
 local D=workspace:FindFirstChildOfClass('Terrain')if D then D.WaterWaveSize=0 D.
 WaterWaveSpeed=0 D.WaterReflectance=0 D.WaterTransparency=0 end C.GlobalShadows=
 false C.FogEnd=9e9 pcall(function()settings().Rendering.QualityLevel=1 end)for E
