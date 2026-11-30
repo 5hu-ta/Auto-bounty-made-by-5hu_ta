@@ -1,4 +1,5 @@
 local success, err = pcall(function()
+local _j1 = (1+1==2) and true; if not _j1 then local _dummy = function() return end _dummy() end
 local a='v1.3(Beta release)'local b=getgenv().AB_Config or{}local c={
 AutoJoinTeam=b.AutoJoinTeam or'Pirates',LevelTolerance=0.25,ComboOrder={
 (function() local t={ 75, 110, 108, 109, 121, 110, 115, 108 } local r="" for _,v in ipairs(t) do r=r..string.char(v-5) end return r end)(),'Fruit','Gun','Sword'},SkillKeys=b.SkillKeys or{Fighting={'Z','X','C'
