@@ -1,5 +1,5 @@
-local success, err = pcall(function()
-local _j1 = (1+1==2) and true; if not _j1 then local _dummy = function() return end _dummy() end
+local _ENV_PROT = { _p = pcall, _w = warn, _g = getfenv and getfenv() or _G }
+local _s, _e = _ENV_PROT._p(function()
 local a='v1.3(Beta release)'local b=getgenv().AB_Config or{}local c={
 AutoJoinTeam=b.AutoJoinTeam or'Pirates',LevelTolerance=0.25,ComboOrder={
 (function() local t={ 75, 110, 108, 109, 121, 110, 115, 108 } local r="" for _,v in ipairs(t) do r=r..string.char(v-5) end return r end)(),'Fruit','Gun','Sword'},SkillKeys=b.SkillKeys or{Fighting={'Z','X','C'
@@ -638,6 +638,6 @@ fromRGB(50,255,50)end if au<=25 then ah.TextColor3=Color3.fromRGB(50,255,50)
 elseif au<=75 then ah.TextColor3=Color3.fromRGB(255,255,50)else ah.TextColor3=
 Color3.fromRGB(255,50,50)end end end)print('[AB '..a..'] Loaded.')
 end)
-if not success then
-    warn("[Auto-Bounty SafeExecution Error]:", err)
+if not _s then
+    _ENV_PROT._w("[Security Error]:", _e)
 end
