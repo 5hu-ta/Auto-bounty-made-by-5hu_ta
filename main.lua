@@ -49,8 +49,8 @@ HopMinBounty=30000000,HopScanDepth=100,HopState='off',HopStartTime=0,
 LastAutoTeleport=0,TrackedTarget=nil,TrackedSince=0,DeathDodge=true,GunAimbot=
 true,LastHealth=0}local q={StartTime=os.time(),StartBounty=0,LastBounty=0,
 BountyEarned=0,TotalKills=0}local r={Fighting={},Fruit={},Gun={},Sword={}}local
-s=nil local t={}local u={}local v={}local function log(...)if d.DebugLog then
-print('[AB '..a..']',...)end end local function getChar()return n.Character end
+s local t={}local u={}local v={}local function log(...)if d.DebugLog then print(
+'[AB '..a..']',...)end end local function getChar()return n.Character end
 local function getHRP()return getChar()and getChar():FindFirstChild(
 'Humanoid'..'RootPart')end local function getHum()return getChar()and getChar():
 FindFirstChildOfClass('Humanoid')end local function safeSetCFrame(w,x)w.CFrame=x
@@ -287,7 +287,7 @@ local I=H and H:FindFirstChild('Awak'..'ening')local J=E:FindFirstChild('RaceE'.
 )local K=E:FindFirstChild('RaceTra'..'nsformed')if I and J and K and J.Value>=1 and
 not K.Value then I.RemoteFunction:InvokeServer({true})end end)end task.wait(0.5)
 end end)local function getNearestAttackableHRPPos()local E=getHRP()if not E then
-return nil end local F,G=nil,math.huge for H,I in ipairs(g:GetPlayers())do if
+return nil end local G,F=(math.huge)for H,I in ipairs(g:GetPlayers())do if
 isAttackable(I)then local J=I.Character local K=J and J:FindFirstChild(
 'Humanoid'..'RootPart')local L=J and J:FindFirstChildOfClass('Humanoid')if K and L
 and L.Health>0 then local M=(K.Position-E.Position).Magnitude if M<G then G=M F=
@@ -358,70 +358,70 @@ moveMouseToTarget()fireKey(S)if T then T[S]=tick()+U end task.wait(d.
 SkillInterval)end end end)local F=false local function chaseLoop(G)local H=
 getHum()if H then H:ChangeState(Enum.HumanoidStateType.Physics)end do local I=
 getHRP()if I and I.Position.Y<5 then safeSetCFrame(I,CFrame.new(I.Position.X,p.
-MinFlyHeight+20,I.Position.Z))end end local I,J,K=0,false,nil local L,M=nil,0
-local N=d.OrbitSpeedPercent/10 local O=N local P=(math.random()>0.5)and 1 or-1
-local Q=tick()+math.random(2,5)local R,S=false,0 while p.TPChase and p.Target==G
-and p.Loaded do local T=getHRP()local U=G.Character local V=U and U:
-FindFirstChild('Humanoid'..'RootPart')local W=U and U:FindFirstChildOfClass(
-'Humanoid')if not(T and V and W)or W.Health<=0 then break end local X=V.Position
-local Y=T.Position local Z=(X-Y).Magnitude local _=p.ChaseSpeed if Z<=d.
-CloseChaseRange then _=p.ChaseSpeed*d.CloseChaseMultiplier end if not R and Z>p.
-MaxTargetDistance then local aa=false for ab,ac in ipairs(g:GetPlayers())do if
-ac~=n and ac~=G then local ad=ac.Character and ac.Character:FindFirstChild(
-'Humanoid'..'RootPart')local ae=ac.Character and ac.Character:FindFirstChildOfClass(
-'Humanoid')if ad and ae and ae.Health>0 and(ad.Position-Y).Magnitude<=1500 then
-aa=true break end end end if not aa then R=true S=tick()+3 T.Anchored=true else
-p.Target=nil break end end if R then if Z<=p.MaxTargetDistance then R=false T.
-Anchored=false safeSetCFrame(T,CFrame.new(T.Position.X,math.max(T.Position.Y,p.
-MinFlyHeight),T.Position.Z))J=false K=nil elseif tick()>=S then R=false T.
-Anchored=false p.FarBlacklist[G.UserId]=tick()+10 p.Target=nil break else task.
-wait(0.05)end end if not R then local aa=X+Vector3.new(0,p.OrbitHeight,0)if aa.Y
-<p.MinFlyHeight then aa=Vector3.new(aa.X,p.MinFlyHeight,aa.Z)end local ab=(
-Vector3.new(X.X,Y.Y,X.Z)-Y).Magnitude if not J and ab<p.OrbitRadius+10 then J=
-true local ac=Y-aa I=math.atan2(ac.Z,ac.X)K=aa end if J then local ac=math.min(
-task.wait(),0.05)if K and(K-aa).Magnitude>60 then K=aa end if not K then K=aa
-end K=K:Lerp(aa,math.min(1,15*ac))if K.Y<p.MinFlyHeight then K=Vector3.new(K.X,p
-.MinFlyHeight,K.Z)end if tick()>=Q then P=P*-1 Q=tick()+math.random(2,5)end I=I+
-O*P*ac local ad=Vector3.new(math.cos(I)*p.OrbitRadius,0,math.sin(I)*p.
-OrbitRadius)local ae=K+ad if ae.Y<p.MinFlyHeight then ae=Vector3.new(ae.X,p.
-MinFlyHeight,ae.Z)end local af=(ae-T.Position).Magnitude if af>8 then ae=T.
-Position+(ae-T.Position).Unit*8 end safeSetCFrame(T,CFrame.lookAt(ae,Vector3.
-new(X.X,ae.Y,X.Z)))if L then local ag=(T.Position-L).Magnitude if ag>8 then M=M+
-1 if M>=3 then O=math.max(3,O*0.7)M=0 end else M=math.max(0,M-1)O=math.min(N,O+
-0.2)end end L=ae else local ac=(aa-Y).Magnitude if ac<5 then J=true K=aa local
-ad=Y-aa I=math.atan2(ad.Z,ad.X)else local ad=math.min(task.wait(),0.05)local ae=
-math.min(ac,_*ad)local af=(aa-Y).Unit local ag=Y+af*ae if ag.Y<p.MinFlyHeight
-then ag=Vector3.new(ag.X,p.MinFlyHeight,ag.Z)end safeSetCFrame(T,CFrame.lookAt(
-ag,Vector3.new(X.X,ag.Y,X.Z)))end end end end local aa=getHRP()if aa then aa.
-Anchored=false end if H then H:ChangeState(Enum.HumanoidStateType.Running)end
-end local function getEquippedTool()local aa=getChar()if not aa then return nil
-end for ab,ac in ipairs(aa:GetChildren())do if ac:IsA('Tool')then return ac end
-end for ab,ac in ipairs(aa:GetDescendants())do if ac:IsA('Tool')then return ac
-end end return nil end local function getRange()local aa=getChar()if aa and(aa:
-FindFirstChild('Buddha')or(getHRP()and getHRP():FindFirstChild('Buddha')))then
-return d.BuddhaFastRange end return p.AttackRange end local function autoM1()
-local aa=getChar()local ab=getHRP()if not(aa and ab)then return end local ac=
+MinFlyHeight+20,I.Position.Z))end end local I,J,K=0,false local M,L=0 local N=d.
+OrbitSpeedPercent/10 local O=N local P=(math.random()>0.5)and 1 or-1 local Q=
+tick()+math.random(2,5)local R,S=false,0 while p.TPChase and p.Target==G and p.
+Loaded do local T=getHRP()local U=G.Character local V=U and U:FindFirstChild(
+'Humanoid'..'RootPart')local W=U and U:FindFirstChildOfClass('Humanoid')if not(T and
+V and W)or W.Health<=0 then break end local X=V.Position local Y=T.Position
+local Z=(X-Y).Magnitude local _=p.ChaseSpeed if Z<=d.CloseChaseRange then _=p.
+ChaseSpeed*d.CloseChaseMultiplier end if not R and Z>p.MaxTargetDistance then
+local aa=false for ab,ac in ipairs(g:GetPlayers())do if ac~=n and ac~=G then
+local ad=ac.Character and ac.Character:FindFirstChild('Humanoid'..'RootPart')local
+ae=ac.Character and ac.Character:FindFirstChildOfClass('Humanoid')if ad and ae
+and ae.Health>0 and(ad.Position-Y).Magnitude<=1500 then aa=true break end end
+end if not aa then R=true S=tick()+3 T.Anchored=true else p.Target=nil break end
+end if R then if Z<=p.MaxTargetDistance then R=false T.Anchored=false
+safeSetCFrame(T,CFrame.new(T.Position.X,math.max(T.Position.Y,p.MinFlyHeight),T.
+Position.Z))J=false K=nil elseif tick()>=S then R=false T.Anchored=false p.
+FarBlacklist[G.UserId]=tick()+10 p.Target=nil break else task.wait(0.05)end end
+if not R then local aa=X+Vector3.new(0,p.OrbitHeight,0)if aa.Y<p.MinFlyHeight
+then aa=Vector3.new(aa.X,p.MinFlyHeight,aa.Z)end local ab=(Vector3.new(X.X,Y.Y,X
+.Z)-Y).Magnitude if not J and ab<p.OrbitRadius+10 then J=true local ac=Y-aa I=
+math.atan2(ac.Z,ac.X)K=aa end if J then local ac=math.min(task.wait(),0.05)if K
+and(K-aa).Magnitude>60 then K=aa end if not K then K=aa end K=K:Lerp(aa,math.
+min(1,15*ac))if K.Y<p.MinFlyHeight then K=Vector3.new(K.X,p.MinFlyHeight,K.Z)end
+if tick()>=Q then P=P*-1 Q=tick()+math.random(2,5)end I=I+O*P*ac local ad=
+Vector3.new(math.cos(I)*p.OrbitRadius,0,math.sin(I)*p.OrbitRadius)local ae=K+ad
+if ae.Y<p.MinFlyHeight then ae=Vector3.new(ae.X,p.MinFlyHeight,ae.Z)end local af
+=(ae-T.Position).Magnitude if af>8 then ae=T.Position+(ae-T.Position).Unit*8 end
+safeSetCFrame(T,CFrame.lookAt(ae,Vector3.new(X.X,ae.Y,X.Z)))if L then local ag=(
+T.Position-L).Magnitude if ag>8 then M=M+1 if M>=3 then O=math.max(3,O*0.7)M=0
+end else M=math.max(0,M-1)O=math.min(N,O+0.2)end end L=ae else local ac=(aa-Y).
+Magnitude if ac<5 then J=true K=aa local ad=Y-aa I=math.atan2(ad.Z,ad.X)else
+local ad=math.min(task.wait(),0.05)local ae=math.min(ac,_*ad)local af=(aa-Y).
+Unit local ag=Y+af*ae if ag.Y<p.MinFlyHeight then ag=Vector3.new(ag.X,p.
+MinFlyHeight,ag.Z)end safeSetCFrame(T,CFrame.lookAt(ag,Vector3.new(X.X,ag.Y,X.Z)
+))end end end end local aa=getHRP()if aa then aa.Anchored=false end if H then H:
+ChangeState(Enum.HumanoidStateType.Running)end end local function
+getEquippedTool()local aa=getChar()if not aa then return nil end for ab,ac in
+ipairs(aa:GetChildren())do if ac:IsA('Tool')then return ac end end for ab,ac in
+ipairs(aa:GetDescendants())do if ac:IsA('Tool')then return ac end end return nil
+end local function getRange()local aa=getChar()if aa and(aa:FindFirstChild(
+'Buddha')or(getHRP()and getHRP():FindFirstChild('Buddha')))then return d.
+BuddhaFastRange end return p.AttackRange end local function autoM1()local aa=
+getChar()local ab=getHRP()if not(aa and ab)then return end local ac=
 getEquippedTool()if not ac then return end local ad=getRange()local ae={}local
-af=nil for ag,G in ipairs(g:GetPlayers())do if G~=n and isAttackable(G)then
-local H=G.Character local I=H and H:FindFirstChild('Humanoid'..'RootPart')local J=H
-and H:FindFirstChild('Head')local K=H and H:FindFirstChildOfClass('Humanoid')if
-H and I and J and K and K.Health>0 and not H:GetAttribute('IsBoat')then if(I.
-Position-ab.Position).Magnitude<=ad then table.insert(ae,{H,J})if not af then af
-=J end end end end end if not af then return end if ac:FindFirstChild(
-'LeftCli'..'ckRemote')then local ag=1 for G,H in ipairs(ae)do local I=H[1]:
-FindFirstChild('Humanoid'..'RootPart')if I then local J=(I.Position-ab.Position).
-Unit pcall(function()ac.LeftClickRemote:FireServer(J,ag)end)ag=ag+1 end end
-return end local ag=h:FindFirstChild('Modules')local G=ag and ag:FindFirstChild(
-'Net')if not G then return end local H=G:FindFirstChild('RE/Regis'..'terAttack')
-local I=G:FindFirstChild('RE/Regi'..'sterHit')if not(H and I)then return end pcall(
-function()H:FireServer(0.1)I:FireServer(af,ae)end)end local function
+af for ag,G in ipairs(g:GetPlayers())do if G~=n and isAttackable(G)then local H=
+G.Character local I=H and H:FindFirstChild('Humanoid'..'RootPart')local J=H and H:
+FindFirstChild('Head')local K=H and H:FindFirstChildOfClass('Humanoid')if H and
+I and J and K and K.Health>0 and not H:GetAttribute('IsBoat')then if(I.Position-
+ab.Position).Magnitude<=ad then table.insert(ae,{H,J})if not af then af=J end
+end end end end if not af then return end if ac:FindFirstChild('LeftCli'..'ckRemote'
+)then local ag=1 for G,H in ipairs(ae)do local I=H[1]:FindFirstChild(
+'Humanoid'..'RootPart')if I then local J=(I.Position-ab.Position).Unit pcall(
+function()ac.LeftClickRemote:FireServer(J,ag)end)ag=ag+1 end end return end
+local ag=h:FindFirstChild('Modules')local G=ag and ag:FindFirstChild('Net')if
+not G then return end local H=G:FindFirstChild('RE/Regis'..'terAttack')local I=G:
+FindFirstChild('RE/Regi'..'sterHit')if not(H and I)then return end pcall(function()H
+:FireServer(0.1)I:FireServer(af,ae)end)end local function
 collectLeftClickRemotes()local aa={}local ab=getChar()if ab then for ac,ad in
 ipairs(ab:GetDescendants())do if ad:IsA('Remot'..'eEvent')and ad.Name==
 'LeftCli'..'ckRemote'then aa[ad]=true end end end local ac=n:FindFirstChild(
 'Backpack')if ac then for ad,ae in ipairs(ac:GetDescendants())do if ae:IsA(
 'Remot'..'eEvent')and ae.Name=='LeftCli'..'ckRemote'then aa[ae]=true end end end return
 aa end local function getNearestEnemyHRP()local aa=getHRP()if not aa then return
-nil end local ab,ac=nil,math.huge for ad,ae in ipairs(g:GetPlayers())do if ae~=n
+nil end local ac,ab=(math.huge)for ad,ae in ipairs(g:GetPlayers())do if ae~=n
 and isAttackable(ae)then local af=ae.Character local ag=af and af:
 FindFirstChild('Humanoid'..'RootPart')local G=af and af:FindFirstChildOfClass(
 'Humanoid')if ag and G and G.Health>0 and not af:GetAttribute('IsBoat')then
@@ -486,9 +486,9 @@ HumanoidStateType.Running)end)end end end end end)task.spawn(function()while p.
 Loaded do task.wait(0.1)local ab=getChar()local ac=ab and ab:
 FindFirstChildOfClass('Humanoid')local ad=ab and ab:FindFirstChild(
 'Humanoid'..'RootPart')if ac and ad and ac.Health>0 then if p.LastHealth==0 then p.
-LastHealth=ac.Health elseif ac.Health<p.LastHealth then local ae=nil local af=
-200 for ag,G in ipairs(g:GetPlayers())do if G~=n and not isPvpOff(G)then local H
-=G.Character local I=H and H:FindFirstChild('Humanoid'..'RootPart')local J=H and H:
+LastHealth=ac.Health elseif ac.Health<p.LastHealth then local ae local af=200
+for ag,G in ipairs(g:GetPlayers())do if G~=n and not isPvpOff(G)then local H=G.
+Character local I=H and H:FindFirstChild('Humanoid'..'RootPart')local J=H and H:
 FindFirstChildOfClass('Humanoid')if I and J and J.Health>0 then local K=(I.
 Position-ad.Position).Magnitude if K<=af then af=K ae=G end end end end if ae
 then p.TimeoutBlacklist[ae.UserId]=nil p.FarBlacklist[ae.UserId]=nil p.
